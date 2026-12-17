@@ -465,24 +465,6 @@
       "family": "gem_sm",
       "state": "disabled"
     },
-    "sym_sort_by_item_type_sm_off": {
-      "file": "sym_sort_by_item_type_sm_off.png",
-      "draw": "whole",
-      "w": 50, "h": 50,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available",
-      "family": "sym_sort_by_item_type_sm",
-      "state": "off"
-    },
-    "sym_sort_by_item_type_sm_on": {
-      "file": "sym_sort_by_item_type_sm_on.png",
-      "draw": "whole",
-      "w": 50, "h": 50,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
-      "family": "sym_sort_by_item_type_sm",
-      "state": "on"
-    },
     "sym_recharge_equipment_sm_off": {
       "file": "sym_recharge_equipment_sm_off.png",
       "draw": "whole",
@@ -537,24 +519,6 @@
       "family": "sym_enter_coordinates_sm",
       "state": "on"
     },
-    "sym_sort_by_item_type_off": {
-      "file": "sym_sort_by_item_type_off.png",
-      "draw": "whole",
-      "w": 64, "h": 64,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available",
-      "family": "sym_sort_by_item_type",
-      "state": "off"
-    },
-    "sym_sort_by_item_type_on": {
-      "file": "sym_sort_by_item_type_on.png",
-      "draw": "whole",
-      "w": 64, "h": 64,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
-      "family": "sym_sort_by_item_type",
-      "state": "on"
-    },
     "sym_sell_all_off": {
       "file": "sym_sell_all_off.png",
       "draw": "whole",
@@ -571,24 +535,6 @@
       "design": { "pad": 4 },
       "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
       "family": "sym_sell_all",
-      "state": "on"
-    },
-    "sym_auto_combine_off": {
-      "file": "sym_auto_combine_off.png",
-      "draw": "whole",
-      "w": 64, "h": 64,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available",
-      "family": "sym_auto_combine",
-      "state": "off"
-    },
-    "sym_auto_combine_on": {
-      "file": "sym_auto_combine_on.png",
-      "draw": "whole",
-      "w": 64, "h": 64,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
-      "family": "sym_auto_combine",
       "state": "on"
     },
     "sym_recharge_equipment_off": {
@@ -697,24 +643,6 @@
       "design": { "pad": 4 },
       "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
       "family": "sym_move_page_down_sm",
-      "state": "on"
-    },
-    "sym_protect_pack_sm_off": {
-      "file": "sym_protect_pack_sm_off.png",
-      "draw": "whole",
-      "w": 50, "h": 50,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available",
-      "family": "sym_protect_pack_sm",
-      "state": "off"
-    },
-    "sym_protect_pack_sm_on": {
-      "file": "sym_protect_pack_sm_on.png",
-      "draw": "whole",
-      "w": 50, "h": 50,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
-      "family": "sym_protect_pack_sm",
       "state": "on"
     },
     "sym_auto_combine_sm_off": {
@@ -1112,24 +1040,6 @@
       "design": { "pad": 12, "margins": [8, 8, 32, 8] },
       "family": "drop_green",
       "state": "open"
-    },
-    "drop_arrow_down": {
-      "file": "drop_arrow_down.png",
-      "draw": "nine-slice",
-      "w": 280, "h": 45,
-      "margins": [11, 11, 45, 11],
-      "design": { "pad": 0, "margins": [8, 8, 32, 8] },
-      "family": "drop_arrow",
-      "state": "down"
-    },
-    "drop_arrow_up": {
-      "file": "drop_arrow_up.png",
-      "draw": "nine-slice",
-      "w": 280, "h": 45,
-      "margins": [11, 11, 45, 11],
-      "design": { "pad": 0, "margins": [8, 8, 32, 8] },
-      "family": "drop_arrow",
-      "state": "up"
     },
     "input": {
       "file": "input.png",
@@ -1731,14 +1641,6 @@
       "family": "slot_selected",
       "state": null
     },
-    "slot_protected": {
-      "file": "slot_protected.png",
-      "draw": "whole",
-      "w": 95, "h": 95,
-      "design": { "pad": 14 },
-      "family": "slot_protected",
-      "state": null
-    },
     "slot_drop": {
       "file": "slot_drop.png",
       "draw": "whole",
@@ -2274,24 +2176,6 @@
       "design": { "pad": 4 },
       "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
       "family": "sym_spells_xs",
-      "state": "on"
-    },
-    "sym_quests_xs_off": {
-      "file": "sym_quests_xs_off.png",
-      "draw": "whole",
-      "w": 48, "h": 48,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available",
-      "family": "sym_quests_xs",
-      "state": "off"
-    },
-    "sym_quests_xs_on": {
-      "file": "sym_quests_xs_on.png",
-      "draw": "whole",
-      "w": 48, "h": 48,
-      "design": { "pad": 4 },
-      "tint": "color times 0.5 while its gem is not available, and times 0.78 while its gem is a toggle that is on and held",
-      "family": "sym_quests_xs",
       "state": "on"
     },
     "sym_shortcut_menu_xs_off": {
@@ -2970,14 +2854,6 @@
       "w": 16, "h": 16,
       "design": { "pad": 0 },
       "family": "mark_autocast_paused",
-      "state": null
-    },
-    "mark_blocked": {
-      "file": "mark_blocked.png",
-      "draw": "whole",
-      "w": 36, "h": 36,
-      "design": { "pad": 0 },
-      "family": "mark_blocked",
       "state": null
     },
     "vitals_orient": {

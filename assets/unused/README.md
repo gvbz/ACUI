@@ -10,5 +10,12 @@ These pieces were drawn for the interface and are not used by it at present. The
 - `targetbar_vial_health`
 - `vitals_frame`
 - `frame_full`: the full window frame; every window has the thin frame
+- `sym_sort_by_item_type`, `sym_sort_by_item_type_sm`: the signs of a sort gem; packs are sorted from the item menu
+- `sym_auto_combine`: the large version; the interface uses the small one
+- `sym_protect_pack_sm`: packs are protected from their menu
+- `sym_quests_xs`: the target window has no Quests gem
+- `drop_arrow`: the `drop` pictures have their arrow drawn in
+- `mark_blocked`
+- `slot_protected`: a protected item shows `mark_protected`
 
 Each sign has an off and an on picture.
