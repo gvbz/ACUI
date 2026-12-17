@@ -72,8 +72,11 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `books` | [100%](../../layouts/windows/quests/books.json), [80%](../../layouts/windows/quests/books_80.json), [120%](../../layouts/windows/quests/books_120.json) | [80%](../../layouts/windows/quests/books_80.png), [100%](../../layouts/windows/quests/books_100.png), [120%](../../layouts/windows/quests/books_120.png) |
+| `books_filled` | [100%](../../layouts/windows/quests/books_filled.json), [80%](../../layouts/windows/quests/books_filled_80.json), [120%](../../layouts/windows/quests/books_filled_120.json) | [80%](../../layouts/windows/quests/books_filled_80.png), [100%](../../layouts/windows/quests/books_filled_100.png), [120%](../../layouts/windows/quests/books_filled_120.png) |
 | `contracts` | [100%](../../layouts/windows/quests/contracts.json), [80%](../../layouts/windows/quests/contracts_80.json), [120%](../../layouts/windows/quests/contracts_120.json) | [80%](../../layouts/windows/quests/contracts_80.png), [100%](../../layouts/windows/quests/contracts_100.png), [120%](../../layouts/windows/quests/contracts_120.png) |
+| `contracts_filled` | [100%](../../layouts/windows/quests/contracts_filled.json), [80%](../../layouts/windows/quests/contracts_filled_80.json), [120%](../../layouts/windows/quests/contracts_filled_120.json) | [80%](../../layouts/windows/quests/contracts_filled_80.png), [100%](../../layouts/windows/quests/contracts_filled_100.png), [120%](../../layouts/windows/quests/contracts_filled_120.png) |
 | `journal` | [100%](../../layouts/windows/quests/journal.json), [80%](../../layouts/windows/quests/journal_80.json), [120%](../../layouts/windows/quests/journal_120.json) | [80%](../../layouts/windows/quests/journal_80.png), [100%](../../layouts/windows/quests/journal_100.png), [120%](../../layouts/windows/quests/journal_120.png) |
+| `journal_filled` | [100%](../../layouts/windows/quests/journal_filled.json), [80%](../../layouts/windows/quests/journal_filled_80.json), [120%](../../layouts/windows/quests/journal_filled_120.json) | [80%](../../layouts/windows/quests/journal_filled_80.png), [100%](../../layouts/windows/quests/journal_filled_100.png), [120%](../../layouts/windows/quests/journal_filled_120.png) |
 
 ## From the game
 

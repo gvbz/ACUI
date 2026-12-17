@@ -51,6 +51,7 @@ What the client draws for this window, element by element, in [`layouts/windows/
 |---|---|---|
 | `empty` | [100%](../../layouts/windows/salvage/empty.json), [80%](../../layouts/windows/salvage/empty_80.json), [120%](../../layouts/windows/salvage/empty_120.json) | [80%](../../layouts/windows/salvage/empty_80.png), [100%](../../layouts/windows/salvage/empty_100.png), [120%](../../layouts/windows/salvage/empty_120.png) |
 | `items` | [100%](../../layouts/windows/salvage/items.json), [80%](../../layouts/windows/salvage/items_80.json), [120%](../../layouts/windows/salvage/items_120.json) | [80%](../../layouts/windows/salvage/items_80.png), [100%](../../layouts/windows/salvage/items_100.png), [120%](../../layouts/windows/salvage/items_120.png) |
+| `items_filled` | [100%](../../layouts/windows/salvage/items_filled.json), [80%](../../layouts/windows/salvage/items_filled_80.json), [120%](../../layouts/windows/salvage/items_filled_120.json) | [80%](../../layouts/windows/salvage/items_filled_80.png), [100%](../../layouts/windows/salvage/items_filled_100.png), [120%](../../layouts/windows/salvage/items_filled_120.png) |
 
 ## From the game
 

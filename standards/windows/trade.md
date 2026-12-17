@@ -53,6 +53,7 @@ What the client draws for this window, element by element, in [`layouts/windows/
 
 | State | Layout files | Pictures |
 |---|---|---|
+| `items_filled` | [100%](../../layouts/windows/trade/items_filled.json), [80%](../../layouts/windows/trade/items_filled_80.json), [120%](../../layouts/windows/trade/items_filled_120.json) | [80%](../../layouts/windows/trade/items_filled_80.png), [100%](../../layouts/windows/trade/items_filled_100.png), [120%](../../layouts/windows/trade/items_filled_120.png) |
 | `other_accepted` | [100%](../../layouts/windows/trade/other_accepted.json), [80%](../../layouts/windows/trade/other_accepted_80.json), [120%](../../layouts/windows/trade/other_accepted_120.json) | [80%](../../layouts/windows/trade/other_accepted_80.png), [100%](../../layouts/windows/trade/other_accepted_100.png), [120%](../../layouts/windows/trade/other_accepted_120.png) |
 | `you_accepted` | [100%](../../layouts/windows/trade/you_accepted.json), [80%](../../layouts/windows/trade/you_accepted_80.json), [120%](../../layouts/windows/trade/you_accepted_120.json) | [80%](../../layouts/windows/trade/you_accepted_80.png), [100%](../../layouts/windows/trade/you_accepted_100.png), [120%](../../layouts/windows/trade/you_accepted_120.png) |
 

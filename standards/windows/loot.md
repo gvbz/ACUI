@@ -57,6 +57,7 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `chest` | [100%](../../layouts/windows/loot/chest.json), [80%](../../layouts/windows/loot/chest_80.json), [120%](../../layouts/windows/loot/chest_120.json) | [80%](../../layouts/windows/loot/chest_80.png), [100%](../../layouts/windows/loot/chest_100.png), [120%](../../layouts/windows/loot/chest_120.png) |
+| `chest_filled` | [100%](../../layouts/windows/loot/chest_filled.json), [80%](../../layouts/windows/loot/chest_filled_80.json), [120%](../../layouts/windows/loot/chest_filled_120.json) | [80%](../../layouts/windows/loot/chest_filled_80.png), [100%](../../layouts/windows/loot/chest_filled_100.png), [120%](../../layouts/windows/loot/chest_filled_120.png) |
 
 ## From the game
 

@@ -72,8 +72,12 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `atlas` | [100%](../../layouts/windows/world/atlas.json), [80%](../../layouts/windows/world/atlas_80.json), [120%](../../layouts/windows/world/atlas_120.json) | [80%](../../layouts/windows/world/atlas_80.png), [100%](../../layouts/windows/world/atlas_100.png), [120%](../../layouts/windows/world/atlas_120.png) |
+| `atlas_filled` | [100%](../../layouts/windows/world/atlas_filled.json), [80%](../../layouts/windows/world/atlas_filled_80.json), [120%](../../layouts/windows/world/atlas_filled_120.json) | [80%](../../layouts/windows/world/atlas_filled_80.png), [100%](../../layouts/windows/world/atlas_filled_100.png), [120%](../../layouts/windows/world/atlas_filled_120.png) |
 | `house` | [100%](../../layouts/windows/world/house.json), [80%](../../layouts/windows/world/house_80.json), [120%](../../layouts/windows/world/house_120.json) | [80%](../../layouts/windows/world/house_80.png), [100%](../../layouts/windows/world/house_100.png), [120%](../../layouts/windows/world/house_120.png) |
+| `house_filled` | [100%](../../layouts/windows/world/house_filled.json), [80%](../../layouts/windows/world/house_filled_80.json), [120%](../../layouts/windows/world/house_filled_120.json) | [80%](../../layouts/windows/world/house_filled_80.png), [100%](../../layouts/windows/world/house_filled_100.png), [120%](../../layouts/windows/world/house_filled_120.png) |
+| `house_paid` | [100%](../../layouts/windows/world/house_paid.json), [80%](../../layouts/windows/world/house_paid_80.json), [120%](../../layouts/windows/world/house_paid_120.json) | [80%](../../layouts/windows/world/house_paid_80.png), [100%](../../layouts/windows/world/house_paid_100.png), [120%](../../layouts/windows/world/house_paid_120.png) |
 | `map` | [100%](../../layouts/windows/world/map.json), [80%](../../layouts/windows/world/map_80.json), [120%](../../layouts/windows/world/map_120.json) | [80%](../../layouts/windows/world/map_80.png), [100%](../../layouts/windows/world/map_100.png), [120%](../../layouts/windows/world/map_120.png) |
+| `map_filled` | [100%](../../layouts/windows/world/map_filled.json), [80%](../../layouts/windows/world/map_filled_80.json), [120%](../../layouts/windows/world/map_filled_120.json) | [80%](../../layouts/windows/world/map_filled_80.png), [100%](../../layouts/windows/world/map_filled_100.png), [120%](../../layouts/windows/world/map_filled_120.png) |
 
 ## From the game
 

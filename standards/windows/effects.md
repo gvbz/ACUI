@@ -48,7 +48,9 @@ What the client draws for this window, element by element, in [`layouts/windows/
 
 | State | Layout files | Pictures |
 |---|---|---|
+| `harmful` | [100%](../../layouts/windows/effects/harmful.json), [80%](../../layouts/windows/effects/harmful_80.json), [120%](../../layouts/windows/effects/harmful_120.json) | [80%](../../layouts/windows/effects/harmful_80.png), [100%](../../layouts/windows/effects/harmful_100.png), [120%](../../layouts/windows/effects/harmful_120.png) |
 | `list` | [100%](../../layouts/windows/effects/list.json), [80%](../../layouts/windows/effects/list_80.json), [120%](../../layouts/windows/effects/list_120.json) | [80%](../../layouts/windows/effects/list_80.png), [100%](../../layouts/windows/effects/list_100.png), [120%](../../layouts/windows/effects/list_120.png) |
+| `list_filled` | [100%](../../layouts/windows/effects/list_filled.json), [80%](../../layouts/windows/effects/list_filled_80.json), [120%](../../layouts/windows/effects/list_filled_120.json) | [80%](../../layouts/windows/effects/list_filled_80.png), [100%](../../layouts/windows/effects/list_filled_100.png), [120%](../../layouts/windows/effects/list_filled_120.png) |
 | `selected` | [100%](../../layouts/windows/effects/selected.json), [80%](../../layouts/windows/effects/selected_80.json), [120%](../../layouts/windows/effects/selected_120.json) | [80%](../../layouts/windows/effects/selected_80.png), [100%](../../layouts/windows/effects/selected_100.png), [120%](../../layouts/windows/effects/selected_120.png) |
 
 ## From the game

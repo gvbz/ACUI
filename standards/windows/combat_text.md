@@ -56,6 +56,7 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `health_bars` | [100%](../../layouts/windows/combat_text/health_bars.json), [80%](../../layouts/windows/combat_text/health_bars_80.json), [120%](../../layouts/windows/combat_text/health_bars_120.json) | [80%](../../layouts/windows/combat_text/health_bars_80.png), [100%](../../layouts/windows/combat_text/health_bars_100.png), [120%](../../layouts/windows/combat_text/health_bars_120.png) |
+| `numbers` | [100%](../../layouts/windows/combat_text/numbers.json), [80%](../../layouts/windows/combat_text/numbers_80.json), [120%](../../layouts/windows/combat_text/numbers_120.json) | [80%](../../layouts/windows/combat_text/numbers_80.png), [100%](../../layouts/windows/combat_text/numbers_100.png), [120%](../../layouts/windows/combat_text/numbers_120.png) |
 
 ## From the game
 

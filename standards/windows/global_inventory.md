@@ -23,7 +23,7 @@ The item table: a 40 column for the item icons, then `Character` 150, `Item Name
 
 ### Characters tab
 
-A table from 52 down to 16 above `Remove` (104 wide, 16 above the bottom): `Character` 300, `Items` 140 in green (`#79D279`), `Updated` in grey (`Now`, `Imported`, or an age such as `12 min ago`).
+A table from 52 down to 16 above `Remove` (104 wide, 16 above the bottom): `Character` 300, `Items` 140 in green (`#79D279`), `Updated` in grey (`Now`, `Imported`, or an age such as `12 min ago`). Head 29 and rows of 32, as the item table's.
 
 ### Settings tab
 
@@ -62,7 +62,9 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `characters` | [100%](../../layouts/windows/global_inventory/characters.json), [80%](../../layouts/windows/global_inventory/characters_80.json), [120%](../../layouts/windows/global_inventory/characters_120.json) | [80%](../../layouts/windows/global_inventory/characters_80.png), [100%](../../layouts/windows/global_inventory/characters_100.png), [120%](../../layouts/windows/global_inventory/characters_120.png) |
+| `characters_filled` | [100%](../../layouts/windows/global_inventory/characters_filled.json), [80%](../../layouts/windows/global_inventory/characters_filled_80.json), [120%](../../layouts/windows/global_inventory/characters_filled_120.json) | [80%](../../layouts/windows/global_inventory/characters_filled_80.png), [100%](../../layouts/windows/global_inventory/characters_filled_100.png), [120%](../../layouts/windows/global_inventory/characters_filled_120.png) |
 | `inventory` | [100%](../../layouts/windows/global_inventory/inventory.json), [80%](../../layouts/windows/global_inventory/inventory_80.json), [120%](../../layouts/windows/global_inventory/inventory_120.json) | [80%](../../layouts/windows/global_inventory/inventory_80.png), [100%](../../layouts/windows/global_inventory/inventory_100.png), [120%](../../layouts/windows/global_inventory/inventory_120.png) |
+| `inventory_filled` | [100%](../../layouts/windows/global_inventory/inventory_filled.json), [80%](../../layouts/windows/global_inventory/inventory_filled_80.json), [120%](../../layouts/windows/global_inventory/inventory_filled_120.json) | [80%](../../layouts/windows/global_inventory/inventory_filled_80.png), [100%](../../layouts/windows/global_inventory/inventory_filled_100.png), [120%](../../layouts/windows/global_inventory/inventory_filled_120.png) |
 | `settings` | [100%](../../layouts/windows/global_inventory/settings.json), [80%](../../layouts/windows/global_inventory/settings_80.json), [120%](../../layouts/windows/global_inventory/settings_120.json) | [80%](../../layouts/windows/global_inventory/settings_80.png), [100%](../../layouts/windows/global_inventory/settings_100.png), [120%](../../layouts/windows/global_inventory/settings_120.png) |
 
 ## From the game

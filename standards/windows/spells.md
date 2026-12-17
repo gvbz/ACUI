@@ -72,7 +72,9 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `components` | [100%](../../layouts/windows/spells/components.json), [80%](../../layouts/windows/spells/components_80.json), [120%](../../layouts/windows/spells/components_120.json) | [80%](../../layouts/windows/spells/components_80.png), [100%](../../layouts/windows/spells/components_100.png), [120%](../../layouts/windows/spells/components_120.png) |
+| `components_filled` | [100%](../../layouts/windows/spells/components_filled.json), [80%](../../layouts/windows/spells/components_filled_80.json), [120%](../../layouts/windows/spells/components_filled_120.json) | [80%](../../layouts/windows/spells/components_filled_80.png), [100%](../../layouts/windows/spells/components_filled_100.png), [120%](../../layouts/windows/spells/components_filled_120.png) |
 | `spellbook` | [100%](../../layouts/windows/spells/spellbook.json), [80%](../../layouts/windows/spells/spellbook_80.json), [120%](../../layouts/windows/spells/spellbook_120.json) | [80%](../../layouts/windows/spells/spellbook_80.png), [100%](../../layouts/windows/spells/spellbook_100.png), [120%](../../layouts/windows/spells/spellbook_120.png) |
+| `spellbook_filled` | [100%](../../layouts/windows/spells/spellbook_filled.json), [80%](../../layouts/windows/spells/spellbook_filled_80.json), [120%](../../layouts/windows/spells/spellbook_filled_120.json) | [80%](../../layouts/windows/spells/spellbook_filled_80.png), [100%](../../layouts/windows/spells/spellbook_filled_100.png), [120%](../../layouts/windows/spells/spellbook_filled_120.png) |
 
 ## From the game
 

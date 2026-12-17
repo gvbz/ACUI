@@ -57,7 +57,9 @@ What the client draws for this window, element by element, in [`layouts/windows/
 
 | State | Layout files | Pictures |
 |---|---|---|
+| `no_rules` | [100%](../../layouts/windows/autopack/no_rules.json), [80%](../../layouts/windows/autopack/no_rules_80.json), [120%](../../layouts/windows/autopack/no_rules_120.json) | [80%](../../layouts/windows/autopack/no_rules_80.png), [100%](../../layouts/windows/autopack/no_rules_100.png), [120%](../../layouts/windows/autopack/no_rules_120.png) |
 | `rule_selected` | [100%](../../layouts/windows/autopack/rule_selected.json), [80%](../../layouts/windows/autopack/rule_selected_80.json), [120%](../../layouts/windows/autopack/rule_selected_120.json) | [80%](../../layouts/windows/autopack/rule_selected_80.png), [100%](../../layouts/windows/autopack/rule_selected_100.png), [120%](../../layouts/windows/autopack/rule_selected_120.png) |
+| `rules_filled` | [100%](../../layouts/windows/autopack/rules_filled.json), [80%](../../layouts/windows/autopack/rules_filled_80.json), [120%](../../layouts/windows/autopack/rules_filled_120.json) | [80%](../../layouts/windows/autopack/rules_filled_80.png), [100%](../../layouts/windows/autopack/rules_filled_100.png), [120%](../../layouts/windows/autopack/rules_filled_120.png) |
 
 ## From the game
 

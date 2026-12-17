@@ -64,8 +64,11 @@ What the client draws for this window, element by element, in [`layouts/windows/
 | State | Layout files | Pictures |
 |---|---|---|
 | `buying` | [100%](../../layouts/windows/vendor/buying.json), [80%](../../layouts/windows/vendor/buying_80.json), [120%](../../layouts/windows/vendor/buying_120.json) | [80%](../../layouts/windows/vendor/buying_80.png), [100%](../../layouts/windows/vendor/buying_100.png), [120%](../../layouts/windows/vendor/buying_120.png) |
+| `buying_filled` | [100%](../../layouts/windows/vendor/buying_filled.json), [80%](../../layouts/windows/vendor/buying_filled_80.json), [120%](../../layouts/windows/vendor/buying_filled_120.json) | [80%](../../layouts/windows/vendor/buying_filled_80.png), [100%](../../layouts/windows/vendor/buying_filled_100.png), [120%](../../layouts/windows/vendor/buying_filled_120.png) |
 | `items` | [100%](../../layouts/windows/vendor/items.json), [80%](../../layouts/windows/vendor/items_80.json), [120%](../../layouts/windows/vendor/items_120.json) | [80%](../../layouts/windows/vendor/items_80.png), [100%](../../layouts/windows/vendor/items_100.png), [120%](../../layouts/windows/vendor/items_120.png) |
+| `items_filled` | [100%](../../layouts/windows/vendor/items_filled.json), [80%](../../layouts/windows/vendor/items_filled_80.json), [120%](../../layouts/windows/vendor/items_filled_120.json) | [80%](../../layouts/windows/vendor/items_filled_80.png), [100%](../../layouts/windows/vendor/items_filled_100.png), [120%](../../layouts/windows/vendor/items_filled_120.png) |
 | `selling` | [100%](../../layouts/windows/vendor/selling.json), [80%](../../layouts/windows/vendor/selling_80.json), [120%](../../layouts/windows/vendor/selling_120.json) | [80%](../../layouts/windows/vendor/selling_80.png), [100%](../../layouts/windows/vendor/selling_100.png), [120%](../../layouts/windows/vendor/selling_120.png) |
+| `selling_filled` | [100%](../../layouts/windows/vendor/selling_filled.json), [80%](../../layouts/windows/vendor/selling_filled_80.json), [120%](../../layouts/windows/vendor/selling_filled_120.json) | [80%](../../layouts/windows/vendor/selling_filled_80.png), [100%](../../layouts/windows/vendor/selling_filled_100.png), [120%](../../layouts/windows/vendor/selling_filled_120.png) |
 
 ## From the game
 
