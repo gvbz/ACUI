@@ -1,0 +1,190 @@
+{
+  "set": 140,
+  "about": "Each piece gives its file; how it is drawn (nine-slice: the margins, in the order left, top, right, bottom, stay fixed and the rest stretches; whole: drawn as it is; tile: repeated); its family and state (state is null for a piece with one picture); for some pieces a tint the interface applies when it draws them; and for a chain tile its link, the length of one chain link along the tile, which holds a whole number of links. w, h, margins and link are pixels of the files in this folder, the padding included; design gives pad and margins in pixels at 100%, the margins counted from the art's edge without the pad. pad is the transparent room baked around the art on every side: the piece is drawn over its box grown by pad on every side, so its box is the picture less twice the pad.",
+  "pieces": {
+    "toolbar_use": {
+      "file": "toolbar_use.png",
+      "draw": "whole",
+      "w": 32, "h": 43,
+      "design": { "pad": 0 },
+      "family": "toolbar_use",
+      "state": "ready"
+    },
+    "toolbar_use_pressed": {
+      "file": "toolbar_use_pressed.png",
+      "draw": "whole",
+      "w": 32, "h": 43,
+      "design": { "pad": 0 },
+      "family": "toolbar_use",
+      "state": "pressed"
+    },
+    "toolbar_examine": {
+      "file": "toolbar_examine.png",
+      "draw": "whole",
+      "w": 31, "h": 43,
+      "design": { "pad": 0 },
+      "family": "toolbar_examine",
+      "state": "ready"
+    },
+    "toolbar_examine_pressed": {
+      "file": "toolbar_examine_pressed.png",
+      "draw": "whole",
+      "w": 31, "h": 43,
+      "design": { "pad": 0 },
+      "family": "toolbar_examine",
+      "state": "pressed"
+    },
+    "toolbar_ground_peace_closed": {
+      "file": "toolbar_ground_peace_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_peace",
+      "state": "closed"
+    },
+    "toolbar_ground_peace_open": {
+      "file": "toolbar_ground_peace_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_peace",
+      "state": "open"
+    },
+    "toolbar_ground_peace_pressed_closed": {
+      "file": "toolbar_ground_peace_pressed_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_peace",
+      "state": "pressed_closed"
+    },
+    "toolbar_ground_peace_pressed_open": {
+      "file": "toolbar_ground_peace_pressed_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_peace",
+      "state": "pressed_open"
+    },
+    "toolbar_ground_melee_closed": {
+      "file": "toolbar_ground_melee_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_melee",
+      "state": "closed"
+    },
+    "toolbar_ground_melee_open": {
+      "file": "toolbar_ground_melee_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_melee",
+      "state": "open"
+    },
+    "toolbar_ground_melee_pressed_closed": {
+      "file": "toolbar_ground_melee_pressed_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_melee",
+      "state": "pressed_closed"
+    },
+    "toolbar_ground_melee_pressed_open": {
+      "file": "toolbar_ground_melee_pressed_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_melee",
+      "state": "pressed_open"
+    },
+    "toolbar_ground_missile_closed": {
+      "file": "toolbar_ground_missile_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_missile",
+      "state": "closed"
+    },
+    "toolbar_ground_missile_open": {
+      "file": "toolbar_ground_missile_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_missile",
+      "state": "open"
+    },
+    "toolbar_ground_missile_pressed_closed": {
+      "file": "toolbar_ground_missile_pressed_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_missile",
+      "state": "pressed_closed"
+    },
+    "toolbar_ground_missile_pressed_open": {
+      "file": "toolbar_ground_missile_pressed_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_missile",
+      "state": "pressed_open"
+    },
+    "toolbar_ground_magic_closed": {
+      "file": "toolbar_ground_magic_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_magic",
+      "state": "closed"
+    },
+    "toolbar_ground_magic_open": {
+      "file": "toolbar_ground_magic_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_magic",
+      "state": "open"
+    },
+    "toolbar_ground_magic_pressed_closed": {
+      "file": "toolbar_ground_magic_pressed_closed.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_magic",
+      "state": "pressed_closed"
+    },
+    "toolbar_ground_magic_pressed_open": {
+      "file": "toolbar_ground_magic_pressed_open.png",
+      "draw": "whole",
+      "w": 490, "h": 97,
+      "design": { "pad": 0 },
+      "family": "toolbar_ground_magic",
+      "state": "pressed_open"
+    },
+    "mark_spirit": {
+      "file": "mark_spirit.png",
+      "draw": "whole",
+      "w": 20, "h": 20,
+      "design": { "pad": 0 },
+      "family": "mark_spirit",
+      "state": null
+    },
+    "attack_melee": {
+      "file": "attack_melee.png",
+      "draw": "whole",
+      "w": 52, "h": 48,
+      "design": { "pad": 0 },
+      "family": "attack_melee",
+      "state": null
+    },
+    "attack_missile": {
+      "file": "attack_missile.png",
+      "draw": "whole",
+      "w": 52, "h": 48,
+      "design": { "pad": 0 },
+      "family": "attack_missile",
+      "state": null
+    }
+  }
+}

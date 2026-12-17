@@ -1,0 +1,38 @@
+# ACUI
+
+Interface assets, standards and an implementation guide for Asheron's Call clients.
+
+ACUI holds the assets, standards and implementation guide of AC++, the interface of the gvbz fork of the AC:Unreal client (https://github.com/gvbz/ACE). It is shared here so other client makers can use the art, follow the same rules, or build the whole interface into their own client.
+
+## What is here
+
+| Folder | Contents |
+|---|---|
+| `assets/` | The interface's textures in five sizes (80, 100, 120, 140 and 160 percent), each with a `manifest.json` that says how every piece is drawn, and `tokens.json` with the colors, text sizes and spacings. |
+| `assets/unused/` | Pieces drawn for the interface that it does not use at present. |
+| `assets/game/` | A few pictures taken from the game's own files. See the note in that folder. |
+| `fonts/` | Quattrocento, with its license. |
+| `sounds/` | The `Find Target` chime. |
+| `standards/` | The rules of the interface: sizes, colors, text, frames, controls, windows, and a page for each window with its picture. |
+| `guide/` | How to build it: drawing frames from their slices, scaling, building a window step by step, and what a client must supply itself. |
+
+`standards/` and `guide/` are being written and are not here yet.
+
+## What a client supplies itself
+
+ACUI has no item icons, spell icons, character pictures, maps or other game art. A client reads those from the user's own game files (`portal.dat` and the others), as the fork does. The guide lists every place where the interface shows game art and what it needs there.
+
+## The code
+
+ACUI has no client code. The interface's Unreal Engine code is in the fork, under the fork's license: https://github.com/gvbz/ACE
+
+## License
+
+- Everything in this repository is under the MIT license (`LICENSE`), with the exceptions below.
+- `fonts/`: Quattrocento is under the SIL Open Font License 1.1 (`fonts/OFL.txt`).
+- `assets/game/`: these pictures come from the game's files and are not covered by the MIT license.
+
+## Credits
+
+- The wiki sign uses the logo of the AC Community Preservation Project (ACCPP). Massive thank you for all their efforts with preserving information about the game, and for creating the self-hosted wiki.
+- Quattrocento by Pablo Impallari.

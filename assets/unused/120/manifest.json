@@ -1,0 +1,208 @@
+{
+  "set": 120,
+  "about": "Each piece gives its file; how it is drawn (nine-slice: the margins, in the order left, top, right, bottom, stay fixed and the rest stretches; whole: drawn as it is; tile: repeated); its family and state (state is null for a piece with one picture); for some pieces a tint the interface applies when it draws them; and for a chain tile its link, the length of one chain link along the tile, which holds a whole number of links. w, h, margins and link are pixels of the files in this folder, the padding included; design gives pad and margins in pixels at 100%, the margins counted from the art's edge without the pad. pad is the transparent room baked around the art on every side: the piece is drawn over its box grown by pad on every side, so its box is the picture less twice the pad.",
+  "pieces": {
+    "frame_full": {
+      "file": "frame_full.png",
+      "draw": "nine-slice",
+      "w": 274, "h": 274,
+      "margins": [67, 67, 67, 67],
+      "design": { "pad": 8, "margins": [48, 48, 48, 48] },
+      "family": "frame_full",
+      "state": null
+    },
+    "sym_auto_repeat_sm_off": {
+      "file": "sym_auto_repeat_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_auto_repeat_sm",
+      "state": "off"
+    },
+    "sym_auto_repeat_sm_on": {
+      "file": "sym_auto_repeat_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_auto_repeat_sm",
+      "state": "on"
+    },
+    "sym_auto_target_sm_off": {
+      "file": "sym_auto_target_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_auto_target_sm",
+      "state": "off"
+    },
+    "sym_auto_target_sm_on": {
+      "file": "sym_auto_target_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_auto_target_sm",
+      "state": "on"
+    },
+    "sym_view_combat_sm_off": {
+      "file": "sym_view_combat_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_view_combat_sm",
+      "state": "off"
+    },
+    "sym_view_combat_sm_on": {
+      "file": "sym_view_combat_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_view_combat_sm",
+      "state": "on"
+    },
+    "sym_move_window_sm_off": {
+      "file": "sym_move_window_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_move_window_sm",
+      "state": "off"
+    },
+    "sym_move_window_sm_on": {
+      "file": "sym_move_window_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_move_window_sm",
+      "state": "on"
+    },
+    "sym_resize_window_sm_off": {
+      "file": "sym_resize_window_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_resize_window_sm",
+      "state": "off"
+    },
+    "sym_resize_window_sm_on": {
+      "file": "sym_resize_window_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_resize_window_sm",
+      "state": "on"
+    },
+    "sym_sort_by_weight_off": {
+      "file": "sym_sort_by_weight_off.png",
+      "draw": "whole",
+      "w": 55, "h": 55,
+      "design": { "pad": 4 },
+      "family": "sym_sort_by_weight",
+      "state": "off"
+    },
+    "sym_sort_by_weight_on": {
+      "file": "sym_sort_by_weight_on.png",
+      "draw": "whole",
+      "w": 55, "h": 55,
+      "design": { "pad": 4 },
+      "family": "sym_sort_by_weight",
+      "state": "on"
+    },
+    "sym_sort_by_weight_sm_off": {
+      "file": "sym_sort_by_weight_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_sort_by_weight_sm",
+      "state": "off"
+    },
+    "sym_sort_by_weight_sm_on": {
+      "file": "sym_sort_by_weight_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_sort_by_weight_sm",
+      "state": "on"
+    },
+    "sym_pack_window_sm_off": {
+      "file": "sym_pack_window_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_pack_window_sm",
+      "state": "off"
+    },
+    "sym_pack_window_sm_on": {
+      "file": "sym_pack_window_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_pack_window_sm",
+      "state": "on"
+    },
+    "sym_give_all_sm_off": {
+      "file": "sym_give_all_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_give_all_sm",
+      "state": "off"
+    },
+    "sym_give_all_sm_on": {
+      "file": "sym_give_all_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_give_all_sm",
+      "state": "on"
+    },
+    "sym_give_selected_sm_off": {
+      "file": "sym_give_selected_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_give_selected_sm",
+      "state": "off"
+    },
+    "sym_give_selected_sm_on": {
+      "file": "sym_give_selected_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_give_selected_sm",
+      "state": "on"
+    },
+    "sym_show_protected_items_sm_off": {
+      "file": "sym_show_protected_items_sm_off.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_show_protected_items_sm",
+      "state": "off"
+    },
+    "sym_show_protected_items_sm_on": {
+      "file": "sym_show_protected_items_sm_on.png",
+      "draw": "whole",
+      "w": 43, "h": 43,
+      "design": { "pad": 4 },
+      "family": "sym_show_protected_items_sm",
+      "state": "on"
+    },
+    "targetbar_vial_health": {
+      "file": "targetbar_vial_health.png",
+      "draw": "whole",
+      "w": 240, "h": 16,
+      "design": { "pad": 0 },
+      "family": "targetbar_vial_health",
+      "state": null
+    },
+    "vitals_frame": {
+      "file": "vitals_frame.png",
+      "draw": "nine-slice",
+      "w": 216, "h": 74,
+      "margins": [19, 19, 19, 19],
+      "design": { "pad": 8, "margins": [8, 8, 8, 8] },
+      "family": "vitals_frame",
+      "state": null
+    }
+  }
+}
