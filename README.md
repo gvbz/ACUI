@@ -16,8 +16,6 @@ ACUI holds the assets, standards and implementation guide of AC++, the interface
 | `standards/` | The rules of the interface: sizes, colors, text, frames, controls, windows, and a page for each window with its picture. |
 | `guide/` | How to build it: drawing frames from their slices, scaling, building a window step by step, and what a client must supply itself. |
 
-`standards/` and `guide/` are being written and are not here yet.
-
 ## What a client supplies itself
 
 ACUI has no item icons, spell icons, character pictures, maps or other game art. A client reads those from the user's own game files (`portal.dat` and the others), as the fork does. The guide lists every place where the interface shows game art and what it needs there.
