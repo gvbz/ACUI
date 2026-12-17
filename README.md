@@ -2,6 +2,8 @@
 
 ACUI holds the assets, standards and implementation guide for AC++, the revamped interface developed for the AC:Unreal client (https://github.com/gvbz/ACE/blob/gvbz/.github/ACpp/README.md). It is shared here so other client makers can use the art, follow the same rules, or build the whole interface into their own client as they see fit. Over 250 hours of effort went into this project along with the help of real artists, so we wanted to share that with the community.
 
+![The AC++ interface at 3440x1440](images/screen.jpg)
+
 ## What is here
 
 | Folder | Contents |
@@ -13,6 +15,26 @@ ACUI holds the assets, standards and implementation guide for AC++, the revamped
 | `sounds/` | The `Find Target` chime. |
 | `standards/` | The rules of the interface: sizes, colors, text, frames, controls, windows, and a page for each window with its picture. |
 | `guide/` | How to build it: drawing frames from their slices, scaling, building a window step by step, and what a client must supply itself. |
+| `images/` | Pictures for this page. |
+
+## The assets at a glance
+
+Every piece in set 100, by family. Names are the files in `assets/100/`.
+
+![Frames and grounds](images/assets_frames.png)
+![Buttons, tabs and rows](images/assets_buttons.png)
+![Controls and scrollbars](images/assets_controls.png)
+![Gems and signs](images/assets_gems.png)
+![Slots, marks and meters](images/assets_slots_meters.png)
+![Game pictures and unused pieces](images/assets_game_unused.png)
+
+## Built windows
+
+Windows from the client, with the pieces each one is drawn from. More in `standards/windows/`.
+
+![Backpack and Character](images/examples_1.png)
+![Standing pieces, packs, loot and vendor](images/examples_2.png)
+![Small windows](images/examples_3.png)
 
 ## What a client supplies itself
 

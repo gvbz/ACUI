@@ -1,6 +1,6 @@
 # AC++ implementation guide
 
-How to build the AC++ interface, or parts of it, into another Asheron's Call client. It does not depend on a game engine: everything here is pictures, numbers and rules.
+How to build AC++, the revamped interface developed for the AC:Unreal client (https://github.com/gvbz/ACE/blob/gvbz/.github/ACpp/README.md), or parts of it, into another Asheron's Call client. It does not depend on a game engine: everything here is pictures, numbers and rules.
 
 Read the standards in `standards/` for what the interface looks like. This guide says how to get there.
 

@@ -1,6 +1,6 @@
 # Trade
 
-![Trade window: the other player's side at the left with their items, You at the right with empty slots, the two Trade arrows and Clear All between them](../images/trade_open.png)
+![Trade window: the other player's side at the left with four items, You at the right with three, your Trade arrow green after you accept, Clear All between the arrows and the slot boxes](../images/trade_open.png)
 
 Trades items with another player. Each side offers items; the trade completes when both sides accept.
 

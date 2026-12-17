@@ -1,5 +1,7 @@
 # 1. What ACUI is and is not
 
+ACUI holds the assets, standards and implementation guide for AC++, the revamped interface developed for the AC:Unreal client (https://github.com/gvbz/ACE/blob/gvbz/.github/ACpp/README.md).
+
 ## What you get
 
 - **Textures** in `assets/`, in five sets (80, 100, 120, 140, 160), each with a `manifest.json` that says how every piece is drawn.

@@ -1,6 +1,6 @@
 # AC++ interface standards
 
-The rules of AC++, the interface of the gvbz fork of the AC:Unreal client. They say how the interface looks and behaves, so another client can draw the same windows from the pieces in `assets/`.
+The rules of AC++, the revamped interface developed for the AC:Unreal client (https://github.com/gvbz/ACE/blob/gvbz/.github/ACpp/README.md). They say how the interface looks and behaves, so another client can draw the same windows from the pieces in `assets/`.
 
 Sizes are in design pixels: pixels at 100% Interface Scale. `assets/tokens.json` holds the same values for code. Piece names such as `frame_thin` are files in `assets/<set>/`, described in that folder's `manifest.json`.
 
