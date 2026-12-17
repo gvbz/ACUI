@@ -1,8 +1,6 @@
 # ACUI
 
-Interface assets, standards and an implementation guide for Asheron's Call clients.
-
-ACUI holds the assets, standards and implementation guide of AC++, the interface of the gvbz fork of the AC:Unreal client (https://github.com/gvbz/ACE). It is shared here so other client makers can use the art, follow the same rules, or build the whole interface into their own client.
+ACUI holds the assets, standards and implementation guide for AC++, the revamped interface developed for the AC:Unreal client (https://github.com/gvbz/ACE/blob/gvbz/.github/ACpp/README.md). It is shared here so other client makers can use the art, follow the same rules, or build the whole interface into their own client as they see fit. Over 250 hours of effort went into this project along with the help of real artists, so we wanted to share that with the community.
 
 ## What is here
 
