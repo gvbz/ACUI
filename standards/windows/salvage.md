@@ -43,6 +43,15 @@ The warning line reads `Warning: items in this panel will be destroyed.`, with `
 - Right click an item: `Examine`.
 - `Salvage` salvages everything in the row. Results arrive as chat lines.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/salvage/`](../../layouts/windows/salvage/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `empty` | [100%](../../layouts/windows/salvage/empty.json), [80%](../../layouts/windows/salvage/empty_80.json), [120%](../../layouts/windows/salvage/empty_120.json) | [80%](../../layouts/windows/salvage/empty_80.png), [100%](../../layouts/windows/salvage/empty_100.png), [120%](../../layouts/windows/salvage/empty_120.png) |
+| `items` | [100%](../../layouts/windows/salvage/items.json), [80%](../../layouts/windows/salvage/items_80.json), [120%](../../layouts/windows/salvage/items_120.json) | [80%](../../layouts/windows/salvage/items_80.png), [100%](../../layouts/windows/salvage/items_100.png), [120%](../../layouts/windows/salvage/items_120.png) |
+
 ## From the game
 
 - Item icons with underlays and stack counts, and the game's offered overlay. See [Icons](../../guide/09_game_art.md#icons).

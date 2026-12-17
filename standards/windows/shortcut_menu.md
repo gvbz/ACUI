@@ -64,6 +64,21 @@ Rows count from the bottom: the bottom row is `Row 1`.
 - **Options** in `Shortcut Menu Options` on Settings, Game Play: `Shortcut Menu Rows` (3 at first), `Shortcut Menu Opacity` (20% to 100%, 75% at first; the ground only), `Show Target Effect Timers`, `Show Key Labels`, `Hide Blank Slots`, `Disable Dragging`, `Cooldown Timers`, `Shortcut Range Indicator`.
 - Not sizable. Slots, page, scale, pin and shown state are kept per character and server.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/shortcut_menu/`](../../layouts/windows/shortcut_menu/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `1_row` | [100%](../../layouts/windows/shortcut_menu/1_row.json), [80%](../../layouts/windows/shortcut_menu/1_row_80.json), [120%](../../layouts/windows/shortcut_menu/1_row_120.json) | [80%](../../layouts/windows/shortcut_menu/1_row_80.png), [100%](../../layouts/windows/shortcut_menu/1_row_100.png), [120%](../../layouts/windows/shortcut_menu/1_row_120.png) |
+| `1_row_pinned` | [100%](../../layouts/windows/shortcut_menu/1_row_pinned.json), [80%](../../layouts/windows/shortcut_menu/1_row_pinned_80.json), [120%](../../layouts/windows/shortcut_menu/1_row_pinned_120.json) | [80%](../../layouts/windows/shortcut_menu/1_row_pinned_80.png), [100%](../../layouts/windows/shortcut_menu/1_row_pinned_100.png), [120%](../../layouts/windows/shortcut_menu/1_row_pinned_120.png) |
+| `2_rows` | [100%](../../layouts/windows/shortcut_menu/2_rows.json), [80%](../../layouts/windows/shortcut_menu/2_rows_80.json), [120%](../../layouts/windows/shortcut_menu/2_rows_120.json) | [80%](../../layouts/windows/shortcut_menu/2_rows_80.png), [100%](../../layouts/windows/shortcut_menu/2_rows_100.png), [120%](../../layouts/windows/shortcut_menu/2_rows_120.png) |
+| `2_rows_pinned` | [100%](../../layouts/windows/shortcut_menu/2_rows_pinned.json), [80%](../../layouts/windows/shortcut_menu/2_rows_pinned_80.json), [120%](../../layouts/windows/shortcut_menu/2_rows_pinned_120.json) | [80%](../../layouts/windows/shortcut_menu/2_rows_pinned_80.png), [100%](../../layouts/windows/shortcut_menu/2_rows_pinned_100.png), [120%](../../layouts/windows/shortcut_menu/2_rows_pinned_120.png) |
+| `3_rows` | [100%](../../layouts/windows/shortcut_menu/3_rows.json), [80%](../../layouts/windows/shortcut_menu/3_rows_80.json), [120%](../../layouts/windows/shortcut_menu/3_rows_120.json) | [80%](../../layouts/windows/shortcut_menu/3_rows_80.png), [100%](../../layouts/windows/shortcut_menu/3_rows_100.png), [120%](../../layouts/windows/shortcut_menu/3_rows_120.png) |
+| `3_rows_pinned` | [100%](../../layouts/windows/shortcut_menu/3_rows_pinned.json), [80%](../../layouts/windows/shortcut_menu/3_rows_pinned_80.json), [120%](../../layouts/windows/shortcut_menu/3_rows_pinned_120.json) | [80%](../../layouts/windows/shortcut_menu/3_rows_pinned_80.png), [100%](../../layouts/windows/shortcut_menu/3_rows_pinned_100.png), [120%](../../layouts/windows/shortcut_menu/3_rows_pinned_120.png) |
+| `4_rows` | [100%](../../layouts/windows/shortcut_menu/4_rows.json), [80%](../../layouts/windows/shortcut_menu/4_rows_80.json), [120%](../../layouts/windows/shortcut_menu/4_rows_120.json) | [80%](../../layouts/windows/shortcut_menu/4_rows_80.png), [100%](../../layouts/windows/shortcut_menu/4_rows_100.png), [120%](../../layouts/windows/shortcut_menu/4_rows_120.png) |
+| `4_rows_pinned` | [100%](../../layouts/windows/shortcut_menu/4_rows_pinned.json), [80%](../../layouts/windows/shortcut_menu/4_rows_pinned_80.json), [120%](../../layouts/windows/shortcut_menu/4_rows_pinned_120.json) | [80%](../../layouts/windows/shortcut_menu/4_rows_pinned_80.png), [100%](../../layouts/windows/shortcut_menu/4_rows_pinned_100.png), [120%](../../layouts/windows/shortcut_menu/4_rows_pinned_120.png) |
+
 ## From the game
 
 Item and spell icons, and the item counts. Attack slots use the `attack_melee` and `attack_missile` pictures. The rest: [../../guide/09_game_art.md](../../guide/09_game_art.md).

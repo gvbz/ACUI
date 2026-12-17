@@ -55,3 +55,13 @@ Bar pictures are as long as the longest bar. A shorter bar takes the picture's l
 - **Jump meter** shows while jump is held and fills with the charge. With `Advanced Combat Interface` on it also shows the power bar pictures, with `Power` or `Accuracy`, while an attack charges.
 - **Width:** both are sized by their left and right edges only. Width is kept per character.
 - No pin or close button. Both move under the rule in [Moving and sizing](../07_windows.md#moving-and-sizing) and [snap](../07_windows.md#snapping); in the default layouts the combat bar sits on the [Shortcut Menu](shortcut_menu.md) and the jump meter on the combat bar.
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/combat_bar/`](../../layouts/windows/combat_bar/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `jump_meter` | [100%](../../layouts/windows/combat_bar/jump_meter.json), [80%](../../layouts/windows/combat_bar/jump_meter_80.json), [120%](../../layouts/windows/combat_bar/jump_meter_120.json) | [80%](../../layouts/windows/combat_bar/jump_meter_80.png), [100%](../../layouts/windows/combat_bar/jump_meter_100.png), [120%](../../layouts/windows/combat_bar/jump_meter_120.png) |
+| `melee` | [100%](../../layouts/windows/combat_bar/melee.json), [80%](../../layouts/windows/combat_bar/melee_80.json), [120%](../../layouts/windows/combat_bar/melee_120.json) | [80%](../../layouts/windows/combat_bar/melee_80.png), [100%](../../layouts/windows/combat_bar/melee_100.png), [120%](../../layouts/windows/combat_bar/melee_120.png) |
+| `missile` | [100%](../../layouts/windows/combat_bar/missile.json), [80%](../../layouts/windows/combat_bar/missile_80.json), [120%](../../layouts/windows/combat_bar/missile_120.json) | [80%](../../layouts/windows/combat_bar/missile_80.png), [100%](../../layouts/windows/combat_bar/missile_100.png), [120%](../../layouts/windows/combat_bar/missile_120.png) |

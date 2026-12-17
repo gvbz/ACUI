@@ -63,3 +63,14 @@ Each button is 18 by 18, 2 apart, 2 in from the frame's edges. Horizontal: side 
 - **Sizing:** the short sides change the length, the long sides change the bar height in its seven steps. No corners: one direction at a time. In the vertical forms the sides swap.
 - **Form, place, length and bar height** are kept per character. All four forms share one place and one size.
 - No close or pin button. The vitals [snap](../07_windows.md#snapping).
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/vitals/`](../../layouts/windows/vitals/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `horizontal` | [100%](../../layouts/windows/vitals/horizontal.json), [80%](../../layouts/windows/vitals/horizontal_80.json), [120%](../../layouts/windows/vitals/horizontal_120.json) | [80%](../../layouts/windows/vitals/horizontal_80.png), [100%](../../layouts/windows/vitals/horizontal_100.png), [120%](../../layouts/windows/vitals/horizontal_120.png) |
+| `one_column` | [100%](../../layouts/windows/vitals/one_column.json), [80%](../../layouts/windows/vitals/one_column_80.json), [120%](../../layouts/windows/vitals/one_column_120.json) | [80%](../../layouts/windows/vitals/one_column_80.png), [100%](../../layouts/windows/vitals/one_column_100.png), [120%](../../layouts/windows/vitals/one_column_120.png) |
+| `one_row` | [100%](../../layouts/windows/vitals/one_row.json), [80%](../../layouts/windows/vitals/one_row_80.json), [120%](../../layouts/windows/vitals/one_row_120.json) | [80%](../../layouts/windows/vitals/one_row_80.png), [100%](../../layouts/windows/vitals/one_row_100.png), [120%](../../layouts/windows/vitals/one_row_120.png) |
+| `vertical` | [100%](../../layouts/windows/vitals/vertical.json), [80%](../../layouts/windows/vitals/vertical_80.json), [120%](../../layouts/windows/vitals/vertical_120.json) | [80%](../../layouts/windows/vitals/vertical_80.png), [100%](../../layouts/windows/vitals/vertical_100.png), [120%](../../layouts/windows/vitals/vertical_120.png) |

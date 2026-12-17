@@ -67,3 +67,14 @@ The other layouts keep this arrangement, with these differences:
 - **Narrower screens:** the vitals, the status bar and the Shortcut Menu stay between the main chat window with its plugin bar and the Auxiliary Menu. The vitals get no longer than that room.
 - **Places keep their shape** on other screens and at every `Interface Scale`: each place is a distance to the nearest edges, or to the center line.
 - Moving, snapping and pinning: [Moving and sizing](../07_windows.md#moving-and-sizing), [Snapping](../07_windows.md#snapping), [Pinning](../07_windows.md#pinning). Hiding everything: [Hide UI](../07_windows.md#hide-ui). Sizes: [Default layouts by screen size](../01_sizes_and_scale.md#default-layouts-by-screen-size).
+
+## Layout data
+
+The four default layouts as data, in [`layouts/defaults/`](../../layouts/defaults/): the options each sets and, for every window, its place on that screen, whether it shows from the start, and how it keeps its place on other screens. [How to read the files](../../layouts/README.md#the-default-layouts).
+
+| Screen | Layout file | Plan |
+|---|---|---|
+| 1920x1080 | [default_1920x1080.json](../../layouts/defaults/default_1920x1080.json) | [default_1920x1080.png](../../layouts/defaults/default_1920x1080.png) |
+| 2560x1440 | [default_2560x1440.json](../../layouts/defaults/default_2560x1440.json) | [default_2560x1440.png](../../layouts/defaults/default_2560x1440.png) |
+| 3440x1440 | [default_3440x1440.json](../../layouts/defaults/default_3440x1440.json) | [default_3440x1440.png](../../layouts/defaults/default_3440x1440.png) |
+| 3840x2160 | [default_3840x2160.json](../../layouts/defaults/default_3840x2160.json) | [default_3840x2160.png](../../layouts/defaults/default_3840x2160.png) |

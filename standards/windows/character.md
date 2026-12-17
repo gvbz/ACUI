@@ -65,6 +65,19 @@ Two scroll boxes to the bottom line, 362.7 and 453.3 wide with a 24 gap. Left: `
 - Skill rows show the skill's description as a [tooltip](../08_menus_and_tooltips.md#tooltips) after half a second. Attribute and vital rows have none. Cantrips and Luminance follow changes by themselves, with no refresh button.
 - Titles: `Set as Display Title`, or a double click on a title, makes it the display title. Until a title is clicked the current one is selected.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/character/`](../../layouts/windows/character/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `attributes` | [100%](../../layouts/windows/character/attributes.json), [80%](../../layouts/windows/character/attributes_80.json), [120%](../../layouts/windows/character/attributes_120.json) | [80%](../../layouts/windows/character/attributes_80.png), [100%](../../layouts/windows/character/attributes_100.png), [120%](../../layouts/windows/character/attributes_120.png) |
+| `cantrips` | [100%](../../layouts/windows/character/cantrips.json), [80%](../../layouts/windows/character/cantrips_80.json), [120%](../../layouts/windows/character/cantrips_120.json) | [80%](../../layouts/windows/character/cantrips_80.png), [100%](../../layouts/windows/character/cantrips_100.png), [120%](../../layouts/windows/character/cantrips_120.png) |
+| `information` | [100%](../../layouts/windows/character/information.json), [80%](../../layouts/windows/character/information_80.json), [120%](../../layouts/windows/character/information_120.json) | [80%](../../layouts/windows/character/information_80.png), [100%](../../layouts/windows/character/information_100.png), [120%](../../layouts/windows/character/information_120.png) |
+| `luminance` | [100%](../../layouts/windows/character/luminance.json), [80%](../../layouts/windows/character/luminance_80.json), [120%](../../layouts/windows/character/luminance_120.json) | [80%](../../layouts/windows/character/luminance_80.png), [100%](../../layouts/windows/character/luminance_100.png), [120%](../../layouts/windows/character/luminance_120.png) |
+| `skills` | [100%](../../layouts/windows/character/skills.json), [80%](../../layouts/windows/character/skills_80.json), [120%](../../layouts/windows/character/skills_120.json) | [80%](../../layouts/windows/character/skills_80.png), [100%](../../layouts/windows/character/skills_100.png), [120%](../../layouts/windows/character/skills_120.png) |
+| `titles` | [100%](../../layouts/windows/character/titles.json), [80%](../../layouts/windows/character/titles_80.json), [120%](../../layouts/windows/character/titles_120.json) | [80%](../../layouts/windows/character/titles_80.png), [100%](../../layouts/windows/character/titles_100.png), [120%](../../layouts/windows/character/titles_120.png) |
+
 ## From the game
 
 Attribute, vital and skill icons, skill descriptions, the title list, the character's properties and enchantments, worn items' spells, and spell icons. See [../../guide/09_game_art.md](../../guide/09_game_art.md).

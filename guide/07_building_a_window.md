@@ -2,6 +2,8 @@
 
 A framed window with a title, a list and two buttons, at 100%.
 
+Every window of AC++ also has a layout file with each element in place: [12. Using the layouts](12_using_the_layouts.md).
+
 ## 1. The rectangle
 
 Decide the inside size. The outside is the inside plus the frame, 4 on every side. Narrow list windows are 368 outside.

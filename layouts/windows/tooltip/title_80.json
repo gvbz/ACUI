@@ -1,0 +1,11 @@
+{
+  "window": "tooltip",
+  "state": "title",
+  "scale": 80,
+  "size": [108, 23],
+  "picture": [-7, -5, 123, 38],
+  "elements": [
+    {"kind":"piece","piece":"tooltip","draw":"nine-slice","set":80,"rect":[-13,-13,134,49],"box":[0,0,108,23],"margins":[21,21,21,21]},
+    {"kind":"text","text":"Main Pack Window","font":"Quattrocento-Regular","size":10.4,"color":"#F9F9F3","rect":[10,6,89,11],"align":"left","sample":false}
+  ]
+}

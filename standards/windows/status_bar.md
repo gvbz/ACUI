@@ -55,3 +55,13 @@ The sign is centered on its button.
 - **Moving:** with Left Control (Quick-show) held, a drag anywhere moves the bar, its buttons included. Otherwise as in [Moving and sizing](../07_windows.md#moving-and-sizing).
 - No close or pin button. The bar [snaps](../07_windows.md#snapping). Its place is kept per character.
 - The two effects windows and the `Link Status` window close by their own close button or by Escape, as in [Stacking and Escape](../07_windows.md#stacking-and-escape).
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/status_bar/`](../../layouts/windows/status_bar/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `alarm` | [100%](../../layouts/windows/status_bar/alarm.json), [80%](../../layouts/windows/status_bar/alarm_80.json), [120%](../../layouts/windows/status_bar/alarm_120.json) | [80%](../../layouts/windows/status_bar/alarm_80.png), [100%](../../layouts/windows/status_bar/alarm_100.png), [120%](../../layouts/windows/status_bar/alarm_120.png) |
+| `usual` | [100%](../../layouts/windows/status_bar/usual.json), [80%](../../layouts/windows/status_bar/usual_80.json), [120%](../../layouts/windows/status_bar/usual_120.json) | [80%](../../layouts/windows/status_bar/usual_80.png), [100%](../../layouts/windows/status_bar/usual_100.png), [120%](../../layouts/windows/status_bar/usual_120.png) |
+| `warnings` | [100%](../../layouts/windows/status_bar/warnings.json), [80%](../../layouts/windows/status_bar/warnings_80.json), [120%](../../layouts/windows/status_bar/warnings_120.json) | [80%](../../layouts/windows/status_bar/warnings_80.png), [100%](../../layouts/windows/status_bar/warnings_100.png), [120%](../../layouts/windows/status_bar/warnings_120.png) |

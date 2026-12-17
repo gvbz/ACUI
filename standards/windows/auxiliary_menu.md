@@ -38,6 +38,14 @@ Slots 1 to 8 are the top row, 9 to 16 the bottom row. Key labels and counts are 
 - **Ground opacity** follows `Shortcut Menu Opacity`.
 - **Default place:** the bottom right corner. The [target window](target_window.md) sits on it.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/auxiliary_menu/`](../../layouts/windows/auxiliary_menu/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `items` | [100%](../../layouts/windows/auxiliary_menu/items.json), [80%](../../layouts/windows/auxiliary_menu/items_80.json), [120%](../../layouts/windows/auxiliary_menu/items_120.json) | [80%](../../layouts/windows/auxiliary_menu/items_80.png), [100%](../../layouts/windows/auxiliary_menu/items_100.png), [120%](../../layouts/windows/auxiliary_menu/items_120.png) |
+
 ## From the game
 
 Item icons and counts. The slots' contents come from the server. The rest: [../../guide/09_game_art.md](../../guide/09_game_art.md).

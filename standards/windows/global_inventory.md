@@ -55,6 +55,16 @@ Two check boxes at 57 and 91, `Appraise Items Automatically` and `Search Contain
 - `Appraise Items Automatically` (on at first) appraises new items quietly to save their details. `Search Containers While Open` (on at first) also saves the character's own house storage while it is open. `Import VGI Database...` opens a file picker for a Virindi Global Inventory database and imports the current server's characters.
 - `Enable Global Inventory` off (Settings, Game Play) closes the window and draws the gem not available.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/global_inventory/`](../../layouts/windows/global_inventory/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `characters` | [100%](../../layouts/windows/global_inventory/characters.json), [80%](../../layouts/windows/global_inventory/characters_80.json), [120%](../../layouts/windows/global_inventory/characters_120.json) | [80%](../../layouts/windows/global_inventory/characters_80.png), [100%](../../layouts/windows/global_inventory/characters_100.png), [120%](../../layouts/windows/global_inventory/characters_120.png) |
+| `inventory` | [100%](../../layouts/windows/global_inventory/inventory.json), [80%](../../layouts/windows/global_inventory/inventory_80.json), [120%](../../layouts/windows/global_inventory/inventory_120.json) | [80%](../../layouts/windows/global_inventory/inventory_80.png), [100%](../../layouts/windows/global_inventory/inventory_100.png), [120%](../../layouts/windows/global_inventory/inventory_120.png) |
+| `settings` | [100%](../../layouts/windows/global_inventory/settings.json), [80%](../../layouts/windows/global_inventory/settings_80.json), [120%](../../layouts/windows/global_inventory/settings_120.json) | [80%](../../layouts/windows/global_inventory/settings_80.png), [100%](../../layouts/windows/global_inventory/settings_100.png), [120%](../../layouts/windows/global_inventory/settings_120.png) |
+
 ## From the game
 
 Item icons with their underlays and overlays, item names, and the appraisal data the texts are made from: [Icons](../../guide/09_game_art.md#icons).

@@ -65,6 +65,15 @@ Eleven rows, always in this order: the nine scarabs (`Lead Scarab` to `Mana Scar
 - `Keep`: digits only, 0 to 5,000 (`Prismatic Taper` 40,000). Enter or leaving the field sends a changed amount; Escape sends nothing.
 - `Automatically Buy Spell Components`, kept per character, shows its name as a tooltip after half a second. While it is on, opening a vendor that sells a component held below its `Keep` asks `Buy Spell Components?` (`Yes`, `No`). `Yes` buys each shortfall up to `Keep`, as one series shown as `Buying Items: <n> of <total>`. `No` buys nothing and asks again only when a vendor is opened again.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/spells/`](../../layouts/windows/spells/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `components` | [100%](../../layouts/windows/spells/components.json), [80%](../../layouts/windows/spells/components_80.json), [120%](../../layouts/windows/spells/components_120.json) | [80%](../../layouts/windows/spells/components_80.png), [100%](../../layouts/windows/spells/components_100.png), [120%](../../layouts/windows/spells/components_120.png) |
+| `spellbook` | [100%](../../layouts/windows/spells/spellbook.json), [80%](../../layouts/windows/spells/spellbook_80.json), [120%](../../layouts/windows/spells/spellbook_120.json) | [80%](../../layouts/windows/spells/spellbook_80.png), [100%](../../layouts/windows/spells/spellbook_100.png), [120%](../../layouts/windows/spells/spellbook_120.png) |
+
 ## From the game
 
 Spell names, icons, schools, levels and descriptions; the components' icons and their item grounds; the amounts held. See [Icons](../../guide/09_game_art.md#icons).

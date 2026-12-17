@@ -38,6 +38,14 @@ The window sits in the middle of the screen at the current [Interface Scale](../
 - Questions without a title: `Defaults` on a Settings page (`Set every option on this page to its default?`, `Defaults` and `Cancel`), Autopack `Clear All` (`Clear all rules?`, `Clear All` and `Cancel`), Global Inventory `Remove` (`Remove <Name>'s Saved Items?`, `Remove` and `Cancel`), and the server's confirmations (`Yes` and `No`) and messages (`OK`).
 - A name in the text is drawn in the name color ([Text](../02_colors.md#text)).
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/question/`](../../layouts/windows/question/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `buy_house` | [100%](../../layouts/windows/question/buy_house.json), [80%](../../layouts/windows/question/buy_house_80.json), [120%](../../layouts/windows/question/buy_house_120.json) | [80%](../../layouts/windows/question/buy_house_80.png), [100%](../../layouts/windows/question/buy_house_100.png), [120%](../../layouts/windows/question/buy_house_120.png) |
+
 ## From the game
 
 The server's questions and messages come as text; the client shows them as they are. See [Text](../../guide/09_game_art.md#text).

@@ -49,6 +49,14 @@ The numbers are text, not pieces.
 - **Numbers follow the monster.** From its death they stay where it stood until they fade. A monster killed by its first hit shows the number where it stood.
 - Neither takes a click. [Hide UI](../07_windows.md#hide-ui) hides both.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/combat_text/`](../../layouts/windows/combat_text/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `health_bars` | [100%](../../layouts/windows/combat_text/health_bars.json), [80%](../../layouts/windows/combat_text/health_bars_80.json), [120%](../../layouts/windows/combat_text/health_bars_120.json) | [80%](../../layouts/windows/combat_text/health_bars_80.png), [100%](../../layouts/windows/combat_text/health_bars_100.png), [120%](../../layouts/windows/combat_text/health_bars_120.png) |
+
 ## From the game
 
 - **Which monster a hit belongs to.** A server that sends each monster's health change with its object id gets a number on every monster hit, ring spells and damage over time included; the client asks for these changes only while an option is on. Other servers: only the selected monster gets numbers, read from the chat's combat lines. Evades, resists and hits of 0 go on the selected monster.

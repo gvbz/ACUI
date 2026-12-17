@@ -53,6 +53,14 @@ Only the map changes with the ring's size. The ring, letters, plates, arrows and
 - **Indoors:** the dungeon's outline instead of the land.
 - **No destination:** no arrow, no distance. A destination that cannot be pointed to: the arrow drawn not available, no distance.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/compass/`](../../layouts/windows/compass/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `holtburg` | [100%](../../layouts/windows/compass/holtburg.json), [80%](../../layouts/windows/compass/holtburg_80.json), [120%](../../layouts/windows/compass/holtburg_120.json) | [80%](../../layouts/windows/compass/holtburg_80.png), [100%](../../layouts/windows/compass/holtburg_100.png), [120%](../../layouts/windows/compass/holtburg_120.png) |
+
 ## From the game
 
 - **Marks:** every object the game's radar would show, in the radar's shapes and colors; an object more than 5 m above or below the character is drawn darker.

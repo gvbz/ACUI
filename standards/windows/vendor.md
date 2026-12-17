@@ -57,6 +57,16 @@ No title bar: the tab row is the window's head and moves it. The inside is exact
 - `Buying`: `Buy` or a double click buys the selected row's whole amount; `Buy All` buys the list. To change an amount, take the row out and add the item again. `Buy` with an item selected that is not on the list shows `That item is not in the buying list.` in the first line's place.
 - `Selling`: `Sell` sells the selected row; `Sell All` sells the list. A double click, or a drag of a row out of the window, takes it off the list.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/vendor/`](../../layouts/windows/vendor/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `buying` | [100%](../../layouts/windows/vendor/buying.json), [80%](../../layouts/windows/vendor/buying_80.json), [120%](../../layouts/windows/vendor/buying_120.json) | [80%](../../layouts/windows/vendor/buying_80.png), [100%](../../layouts/windows/vendor/buying_100.png), [120%](../../layouts/windows/vendor/buying_120.png) |
+| `items` | [100%](../../layouts/windows/vendor/items.json), [80%](../../layouts/windows/vendor/items_80.json), [120%](../../layouts/windows/vendor/items_120.json) | [80%](../../layouts/windows/vendor/items_80.png), [100%](../../layouts/windows/vendor/items_100.png), [120%](../../layouts/windows/vendor/items_120.png) |
+| `selling` | [100%](../../layouts/windows/vendor/selling.json), [80%](../../layouts/windows/vendor/selling_80.json), [120%](../../layouts/windows/vendor/selling_120.json) | [80%](../../layouts/windows/vendor/selling_80.png), [100%](../../layouts/windows/vendor/selling_100.png), [120%](../../layouts/windows/vendor/selling_120.png) |
+
 ## From the game
 
 - Item icons with underlays and stack counts; the vendor's categories in stock, its prices and currency. See [Icons](../../guide/09_game_art.md#icons).

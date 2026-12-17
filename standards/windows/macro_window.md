@@ -64,6 +64,20 @@ Heading `Function Type` at 50; 14 cells of 40 at 80 across the 572; the chosen f
 - An ordinary window: blocks nothing, moved by its tab row, not sized, no Pin, [snaps](../07_windows.md#snapping). Escape or Close is `Cancel`. Its place is kept.
 - **Page lock:** while it is open the Shortcut Menu's page cannot change; `Save` writes to the slot it was opened for.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/macro_window/`](../../layouts/windows/macro_window/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `attack` | [100%](../../layouts/windows/macro_window/attack.json), [80%](../../layouts/windows/macro_window/attack_80.json), [120%](../../layouts/windows/macro_window/attack_120.json) | [80%](../../layouts/windows/macro_window/attack_80.png), [100%](../../layouts/windows/macro_window/attack_100.png), [120%](../../layouts/windows/macro_window/attack_120.png) |
+| `auto_buff` | [100%](../../layouts/windows/macro_window/auto_buff.json), [80%](../../layouts/windows/macro_window/auto_buff_80.json), [120%](../../layouts/windows/macro_window/auto_buff_120.json) | [80%](../../layouts/windows/macro_window/auto_buff_80.png), [100%](../../layouts/windows/macro_window/auto_buff_100.png), [120%](../../layouts/windows/macro_window/auto_buff_120.png) |
+| `health_recovery` | [100%](../../layouts/windows/macro_window/health_recovery.json), [80%](../../layouts/windows/macro_window/health_recovery_80.json), [120%](../../layouts/windows/macro_window/health_recovery_120.json) | [80%](../../layouts/windows/macro_window/health_recovery_80.png), [100%](../../layouts/windows/macro_window/health_recovery_100.png), [120%](../../layouts/windows/macro_window/health_recovery_120.png) |
+| `macro` | [100%](../../layouts/windows/macro_window/macro.json), [80%](../../layouts/windows/macro_window/macro_80.json), [120%](../../layouts/windows/macro_window/macro_120.json) | [80%](../../layouts/windows/macro_window/macro_80.png), [100%](../../layouts/windows/macro_window/macro_100.png), [120%](../../layouts/windows/macro_window/macro_120.png) |
+| `mana_recovery` | [100%](../../layouts/windows/macro_window/mana_recovery.json), [80%](../../layouts/windows/macro_window/mana_recovery_80.json), [120%](../../layouts/windows/macro_window/mana_recovery_120.json) | [80%](../../layouts/windows/macro_window/mana_recovery_80.png), [100%](../../layouts/windows/macro_window/mana_recovery_100.png), [120%](../../layouts/windows/macro_window/mana_recovery_120.png) |
+| `stamina_recovery` | [100%](../../layouts/windows/macro_window/stamina_recovery.json), [80%](../../layouts/windows/macro_window/stamina_recovery_80.json), [120%](../../layouts/windows/macro_window/stamina_recovery_120.json) | [80%](../../layouts/windows/macro_window/stamina_recovery_80.png), [100%](../../layouts/windows/macro_window/stamina_recovery_100.png), [120%](../../layouts/windows/macro_window/stamina_recovery_120.png) |
+| `summon` | [100%](../../layouts/windows/macro_window/summon.json), [80%](../../layouts/windows/macro_window/summon_80.json), [120%](../../layouts/windows/macro_window/summon_120.json) | [80%](../../layouts/windows/macro_window/summon_80.png), [100%](../../layouts/windows/macro_window/summon_100.png), [120%](../../layouts/windows/macro_window/summon_120.png) |
+
 ## From the game
 
 Every icon of the game's data for the grid, the icons of carried items and known spells, the attack pictures, skill and vital icons for the function cells. See [Icons](../../guide/09_game_art.md#icons).

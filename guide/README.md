@@ -17,3 +17,4 @@ Read the standards in `standards/` for what the interface looks like. This guide
 | [9. Game art a client must supply](09_game_art.md) | Every place the interface shows the game's own art |
 | [10. Sounds](10_sounds.md) | The one sound in ACUI |
 | [11. Check list for a finished window](11_check_list.md) | What to test before calling a window done |
+| [12. Using the layouts](12_using_the_layouts.md) | Building a window from its layout file, scaling it, placing it |

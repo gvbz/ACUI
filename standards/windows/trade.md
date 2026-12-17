@@ -47,6 +47,15 @@ No title bar. Not sized. The inside is exactly two rows of 11 whole slots wide a
 - `Clear All` empties both sides.
 - Click an item to select it. Right click an item: `Examine`.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/trade/`](../../layouts/windows/trade/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `other_accepted` | [100%](../../layouts/windows/trade/other_accepted.json), [80%](../../layouts/windows/trade/other_accepted_80.json), [120%](../../layouts/windows/trade/other_accepted_120.json) | [80%](../../layouts/windows/trade/other_accepted_80.png), [100%](../../layouts/windows/trade/other_accepted_100.png), [120%](../../layouts/windows/trade/other_accepted_120.png) |
+| `you_accepted` | [100%](../../layouts/windows/trade/you_accepted.json), [80%](../../layouts/windows/trade/you_accepted_80.json), [120%](../../layouts/windows/trade/you_accepted_120.json) | [80%](../../layouts/windows/trade/you_accepted_80.png), [100%](../../layouts/windows/trade/you_accepted_100.png), [120%](../../layouts/windows/trade/you_accepted_120.png) |
+
 ## From the game
 
 - The other player's name, item icons with underlays and stack counts, and the game's offered overlay. See [Icons](../../guide/09_game_art.md#icons).

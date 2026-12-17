@@ -64,6 +64,17 @@ Fellow blocks and table rows have no piece: a hovered row's ground is `#141416`,
 - `Send Tell` (an online friend) opens the chat input with a tell to that friend. `Remove` asks `Remove <name> from your friends?` (`Cancel`, `Remove`). `Add` waits while the field is empty; Enter adds; the field clears when the name is taken. At most 50 friends.
 - On `Squelch`, Enter squelches the character; both buttons wait while the field is empty; `Remove` does not ask. At most 50 entries.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/community/`](../../layouts/windows/community/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `allegiance` | [100%](../../layouts/windows/community/allegiance.json), [80%](../../layouts/windows/community/allegiance_80.json), [120%](../../layouts/windows/community/allegiance_120.json) | [80%](../../layouts/windows/community/allegiance_80.png), [100%](../../layouts/windows/community/allegiance_100.png), [120%](../../layouts/windows/community/allegiance_120.png) |
+| `fellowship` | [100%](../../layouts/windows/community/fellowship.json), [80%](../../layouts/windows/community/fellowship_80.json), [120%](../../layouts/windows/community/fellowship_120.json) | [80%](../../layouts/windows/community/fellowship_80.png), [100%](../../layouts/windows/community/fellowship_100.png), [120%](../../layouts/windows/community/fellowship_120.png) |
+| `friends` | [100%](../../layouts/windows/community/friends.json), [80%](../../layouts/windows/community/friends_80.json), [120%](../../layouts/windows/community/friends_120.json) | [80%](../../layouts/windows/community/friends_80.png), [100%](../../layouts/windows/community/friends_100.png), [120%](../../layouts/windows/community/friends_120.png) |
+| `squelch` | [100%](../../layouts/windows/community/squelch.json), [80%](../../layouts/windows/community/squelch_80.json), [120%](../../layouts/windows/community/squelch_120.json) | [80%](../../layouts/windows/community/squelch_80.png), [100%](../../layouts/windows/community/squelch_100.png), [120%](../../layouts/windows/community/squelch_120.png) |
+
 ## From the game
 
 Names, allegiance titles (by rank, heritage and gender), ranks, followers, fellows' levels and vitals, and the text of the swear and kick questions. See [Text](../../guide/09_game_art.md#text).

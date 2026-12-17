@@ -65,6 +65,16 @@ The map, its border and its marks are drawn, not pieces. Rows follow [Lists and 
 - **Show:** `Points of Interest` and `Fill Walkable Areas` start off, the rest on. Points of interest appear when the view's shorter side is 16,320 m or less, or the filter has text. Options and zoom kept per computer; the filter is not kept. `Waypoints` lists the places in view, nearest first, at most 30. Settings options `Map Impassable Terrain` (`#FF342C` at 40%) and `Map Contour Lines` (`#302110`, 55%, every fifth line 80%) draw outdoors in a view up to 4,000 m across.
 - **Atlas and House:** search and type list filter at once. `Import Atlas...` adds places from a GoArrow or Crossroads of Dereth file. House asks the server for the house when it opens. `House Recall` is not available without a house.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/world/`](../../layouts/windows/world/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `atlas` | [100%](../../layouts/windows/world/atlas.json), [80%](../../layouts/windows/world/atlas_80.json), [120%](../../layouts/windows/world/atlas_120.json) | [80%](../../layouts/windows/world/atlas_80.png), [100%](../../layouts/windows/world/atlas_100.png), [120%](../../layouts/windows/world/atlas_120.png) |
+| `house` | [100%](../../layouts/windows/world/house.json), [80%](../../layouts/windows/world/house_80.json), [120%](../../layouts/windows/world/house_120.json) | [80%](../../layouts/windows/world/house_80.png), [100%](../../layouts/windows/world/house_100.png), [120%](../../layouts/windows/world/house_120.png) |
+| `map` | [100%](../../layouts/windows/world/map.json), [80%](../../layouts/windows/world/map_80.json), [120%](../../layouts/windows/world/map_120.json) | [80%](../../layouts/windows/world/map_80.png), [100%](../../layouts/windows/world/map_100.png), [120%](../../layouts/windows/world/map_120.png) |
+
 ## From the game
 
 Map pictures, dungeon outlines, the date and time ([Maps](../../guide/09_game_art.md#maps)); the list of places; the house's facts from the server.

@@ -48,6 +48,14 @@ A compact window for one pack at a time: the main pack, or a side pack picked in
 - **Slots.** Selection, dragging, tooltips and the item menu (with `Sort Pack`) act as on the [Backpack](backpack.md#behavior) page, with one selection for both. A Shift range runs along this window's slots only. See [Selection](../06_slots.md#selection) and [Dragging](../06_slots.md#dragging).
 - The wheel scrolls the slots by one row.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/main_pack_window/`](../../layouts/windows/main_pack_window/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `main_pack` | [100%](../../layouts/windows/main_pack_window/main_pack.json), [80%](../../layouts/windows/main_pack_window/main_pack_80.json), [120%](../../layouts/windows/main_pack_window/main_pack_120.json) | [80%](../../layouts/windows/main_pack_window/main_pack_80.png), [100%](../../layouts/windows/main_pack_window/main_pack_100.png), [120%](../../layouts/windows/main_pack_window/main_pack_120.png) |
+
 ## From the game
 
 Item icons with their underlays, the side packs' icons and the empty-pack symbol. See [Icons](../../guide/09_game_art.md#icons).

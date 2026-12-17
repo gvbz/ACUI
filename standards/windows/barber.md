@@ -46,6 +46,14 @@ Title `Barber`, Close only. Not sized.
 - Rotate arrows: a press turns the head until pressed again. A drag on the preview turns it too. The wheel zooms out and in; zoomed out, the head plays its idle animation.
 - `Apply` sends the new look. `Cancel`, Close and Escape send the look unchanged, so the server ends the barber.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/barber/`](../../layouts/windows/barber/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `window` | [100%](../../layouts/windows/barber/window.json), [80%](../../layouts/windows/barber/window_80.json), [120%](../../layouts/windows/barber/window_120.json) | [80%](../../layouts/windows/barber/window_80.png), [100%](../../layouts/windows/barber/window_100.png), [120%](../../layouts/windows/barber/window_120.png) |
+
 ## From the game
 
 - Row arrows (ready, hover, not available), rotate arrows (ready, hover, on), the dial's ring and disk, the color spots, the spot pointers and the shade handle are the game's own pictures. See [Whole windows of game art](../../guide/09_game_art.md#whole-windows-of-game-art).

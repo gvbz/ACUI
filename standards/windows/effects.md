@@ -6,7 +6,7 @@ Lists the spells in effect on the character, beneficial or harmful, with the tim
 
 ## Layout
 
-Title `Beneficial Spells in Effect` or `Harmful Spells in Effect`, Close only. Inside 360 by 576 at first (outside 368 by 624, as wide as the examine window); at least 224 high.
+Title `Beneficial Spells in Effect` or `Harmful Spells in Effect`, Close only. Inside 360 by 693 as the default layouts open it (outside 368 by 741, as wide as the examine window); 360 by 576 without a default layout; at least 224 high.
 
 | Part | Place | Size |
 |---|---|---|
@@ -41,6 +41,15 @@ Title `Beneficial Spells in Effect` or `Harmful Spells in Effect`, Close only. I
 - **Resting** on a row shows the spell's [hover card](hover_card.md).
 - **Sizing:** from the bottom edge only. The list takes the extra height; the line and the description move with the bottom.
 - No Pin. It [snaps](../07_windows.md#snapping). Opens at the right edge of the screen, halfway down. Escape closes it ([Stacking and Escape](../07_windows.md#stacking-and-escape)).
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/effects/`](../../layouts/windows/effects/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `list` | [100%](../../layouts/windows/effects/list.json), [80%](../../layouts/windows/effects/list_80.json), [120%](../../layouts/windows/effects/list_120.json) | [80%](../../layouts/windows/effects/list_80.png), [100%](../../layouts/windows/effects/list_100.png), [120%](../../layouts/windows/effects/list_120.png) |
+| `selected` | [100%](../../layouts/windows/effects/selected.json), [80%](../../layouts/windows/effects/selected_80.json), [120%](../../layouts/windows/effects/selected_120.json) | [80%](../../layouts/windows/effects/selected_80.png), [100%](../../layouts/windows/effects/selected_100.png), [120%](../../layouts/windows/effects/selected_120.png) |
 
 ## From the game
 

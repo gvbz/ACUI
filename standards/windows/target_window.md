@@ -59,6 +59,17 @@ The ground, stance picture and pack included, is never cut from parts or stretch
 - Always drawn at full opacity. No pin or close button. Moves under the rule in [Moving and sizing](../07_windows.md#moving-and-sizing).
 - **Default place:** the right edge, 102 above the bottom: on the [Auxiliary Menu](auxiliary_menu.md).
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/target_window/`](../../layouts/windows/target_window/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `magic` | [100%](../../layouts/windows/target_window/magic.json), [80%](../../layouts/windows/target_window/magic_80.json), [120%](../../layouts/windows/target_window/magic_120.json) | [80%](../../layouts/windows/target_window/magic_80.png), [100%](../../layouts/windows/target_window/magic_100.png), [120%](../../layouts/windows/target_window/magic_120.png) |
+| `melee` | [100%](../../layouts/windows/target_window/melee.json), [80%](../../layouts/windows/target_window/melee_80.json), [120%](../../layouts/windows/target_window/melee_120.json) | [80%](../../layouts/windows/target_window/melee_80.png), [100%](../../layouts/windows/target_window/melee_100.png), [120%](../../layouts/windows/target_window/melee_120.png) |
+| `missile` | [100%](../../layouts/windows/target_window/missile.json), [80%](../../layouts/windows/target_window/missile_80.json), [120%](../../layouts/windows/target_window/missile_120.json) | [80%](../../layouts/windows/target_window/missile_80.png), [100%](../../layouts/windows/target_window/missile_100.png), [120%](../../layouts/windows/target_window/missile_120.png) |
+| `peace` | [100%](../../layouts/windows/target_window/peace.json), [80%](../../layouts/windows/target_window/peace_80.json), [120%](../../layouts/windows/target_window/peace_120.json) | [80%](../../layouts/windows/target_window/peace_80.png), [100%](../../layouts/windows/target_window/peace_100.png), [120%](../../layouts/windows/target_window/peace_120.png) |
+
 ## From the game
 
 - The drag-over picture on the pack (the game's own, 0x060011F7).

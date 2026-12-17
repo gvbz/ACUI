@@ -1,0 +1,15 @@
+{
+  "window": "combat_text",
+  "state": "health_bars",
+  "scale": 120,
+  "size": [320, 80],
+  "picture": [27, 15, 266, 10],
+  "elements": [
+    {"kind":"piece","piece":"worldbar_health_empty","draw":"whole","set":100,"rect":[27,15,66,10],"box":[28,16,64,8]},
+    {"kind":"piece","piece":"worldbar_health_empty","draw":"whole","set":100,"rect":[127,15,66,10],"box":[128,16,64,8]},
+    {"kind":"piece","piece":"worldbar_health_empty","draw":"whole","set":100,"rect":[227,15,66,10],"box":[228,16,64,8]},
+    {"kind":"piece","piece":"worldbar_health_full","draw":"whole","set":100,"rect":[27,15,66,10],"box":[28,16,64,8]},
+    {"kind":"piece","piece":"worldbar_health_full","draw":"whole","set":100,"rect":[127,15,66,10],"box":[128,16,64,8],"clip":[127,15,40,10]},
+    {"kind":"piece","piece":"worldbar_health_full","draw":"whole","set":100,"rect":[227,15,66,10],"box":[228,16,64,8],"clip":[227,15,14,10]}
+  ]
+}

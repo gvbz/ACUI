@@ -68,3 +68,15 @@ One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 
 - Of the Settings pages only `Config` makes the window taller, by its bottom edge; its scroll box grows and `Defaults` stays on the bottom line.
 - `Character` options are kept by the server per character, sent at the click. Every other page is saved per computer.
 - Keybinds: a click on a key cell shows `Press a Key` in the cell's held look and takes the next key; Escape cancels, Backspace clears. A key already in use asks whether to move it. A click on a row selects it. Game keys and clicks in the world do nothing while the page is shown. `Load File...` and `Save As...` ask in a question window with a drop-down or a field.
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/settings/`](../../layouts/windows/settings/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `character` | [100%](../../layouts/windows/settings/character.json), [80%](../../layouts/windows/settings/character_80.json), [120%](../../layouts/windows/settings/character_120.json) | [80%](../../layouts/windows/settings/character_80.png), [100%](../../layouts/windows/settings/character_100.png), [120%](../../layouts/windows/settings/character_120.png) |
+| `chat` | [100%](../../layouts/windows/settings/chat.json), [80%](../../layouts/windows/settings/chat_80.json), [120%](../../layouts/windows/settings/chat_120.json) | [80%](../../layouts/windows/settings/chat_80.png), [100%](../../layouts/windows/settings/chat_100.png), [120%](../../layouts/windows/settings/chat_120.png) |
+| `config` | [100%](../../layouts/windows/settings/config.json), [80%](../../layouts/windows/settings/config_80.json), [120%](../../layouts/windows/settings/config_120.json) | [80%](../../layouts/windows/settings/config_80.png), [100%](../../layouts/windows/settings/config_100.png), [120%](../../layouts/windows/settings/config_120.png) |
+| `game_play` | [100%](../../layouts/windows/settings/game_play.json), [80%](../../layouts/windows/settings/game_play_80.json), [120%](../../layouts/windows/settings/game_play_120.json) | [80%](../../layouts/windows/settings/game_play_80.png), [100%](../../layouts/windows/settings/game_play_100.png), [120%](../../layouts/windows/settings/game_play_120.png) |
+| `keybinds` | [100%](../../layouts/windows/settings/keybinds.json), [80%](../../layouts/windows/settings/keybinds_80.json), [120%](../../layouts/windows/settings/keybinds_120.json) | [80%](../../layouts/windows/settings/keybinds_80.png), [100%](../../layouts/windows/settings/keybinds_100.png), [120%](../../layouts/windows/settings/keybinds_120.png) |

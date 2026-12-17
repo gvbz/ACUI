@@ -58,6 +58,16 @@ The border, rules, plates and bars are drawn by the client.
 - Releasing Shift closes the second window, and the card unless the pointer rests on its slot. A held card also closes when the game loses focus or its slot or item goes.
 - **To turn off:** `Hover Descriptions` on Settings, Game Play (on by default). Item slots then show a small name tooltip.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/hover_card/`](../../layouts/windows/hover_card/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `item` | [100%](../../layouts/windows/hover_card/item.json), [80%](../../layouts/windows/hover_card/item_80.json), [120%](../../layouts/windows/hover_card/item_120.json) | [80%](../../layouts/windows/hover_card/item_80.png), [100%](../../layouts/windows/hover_card/item_100.png), [120%](../../layouts/windows/hover_card/item_120.png) |
+| `spell` | [100%](../../layouts/windows/hover_card/spell.json), [80%](../../layouts/windows/hover_card/spell_80.json), [120%](../../layouts/windows/hover_card/spell_120.json) | [80%](../../layouts/windows/hover_card/spell_80.png), [100%](../../layouts/windows/hover_card/spell_100.png), [120%](../../layouts/windows/hover_card/spell_120.png) |
+| `spell_held` | [100%](../../layouts/windows/hover_card/spell_held.json), [80%](../../layouts/windows/hover_card/spell_held_80.json), [120%](../../layouts/windows/hover_card/spell_held_120.json) | [80%](../../layouts/windows/hover_card/spell_held_80.png), [100%](../../layouts/windows/hover_card/spell_held_100.png), [120%](../../layouts/windows/hover_card/spell_held_120.png) |
+
 ## From the game
 
 The item's appraised details (properties, spells, requirements, enchantments), the spell table's figures and text, item, spell and protection icons, and a short effect line per enchantment. See [Icons](../../guide/09_game_art.md#icons).

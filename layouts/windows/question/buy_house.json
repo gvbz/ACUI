@@ -1,0 +1,27 @@
+{
+  "window": "question",
+  "state": "buy_house",
+  "scale": 100,
+  "size": [408, 191],
+  "picture": [-10, -7, 428, 211],
+  "elements": [
+    {"kind":"piece","piece":"shadow_panel","draw":"nine-slice","set":100,"rect":[-40,-40,488,271],"box":[0,0,408,191],"margins":[88,88,88,88]},
+    {"kind":"fill","color":"#1A0F0E","rect":[4,4,400,183]},
+    {"kind":"piece","piece":"tile_stone","draw":"tile","set":100,"rect":[4,4,400,183],"box":[4,4,400,183]},
+    {"kind":"piece","piece":"tile_grain","draw":"tile","set":100,"rect":[4,4,400,183],"box":[4,4,400,183]},
+    {"kind":"piece","piece":"tile_cloud","draw":"tile","set":100,"rect":[4,44,400,143],"box":[4,44,400,143]},
+    {"kind":"fill","color":"#00000073","rect":[4,44,400,143]},
+    {"kind":"drawn","what":"vertical gradient","rect":[4,44,400,143],"colors":["#000000","#000000C7","#00000000","#00000000","#000000E0","#000000","#000000"],"stops":[[0,"#000000"],[16.59,"#000000C7"],[48.619999999999997,"#00000000"],[48.619999999999997,"#00000000"],[105.81999999999999,"#000000E0"],[137.28,"#000000"],[143,"#000000"]]},
+    {"kind":"piece","piece":"titlebar","draw":"nine-slice","set":100,"rect":[4,4,400,40],"box":[4,4,400,40],"margins":[12,0,12,0]},
+    {"kind":"piece","piece":"button_red","draw":"nine-slice","set":100,"rect":[82,127,136,56],"box":[94,139,112,32],"margins":[20,18,20,18]},
+    {"kind":"piece","piece":"button_red","draw":"nine-slice","set":100,"rect":[206,127,120,56],"box":[218,139,96,32],"margins":[20,18,20,18]},
+    {"kind":"text","text":"When you buy a landscape house like this one, you","color":"#F9F9F3","rect":[28.5,62,351,17],"align":"left","sample":true,"size":17,"size_from":"line height"},
+    {"kind":"text","text":"are restricted from buying another for 30 days. Are","color":"#F9F9F3","rect":[29.5,83,349,17],"align":"left","sample":true,"size":17,"size_from":"line height"},
+    {"kind":"text","text":"you sure you want to buy this house?","color":"#F9F9F3","rect":[76,104,256,17],"align":"left","sample":true,"size":17,"size_from":"line height"},
+    {"kind":"text","text":"Buy House","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[162,14,85,20],"align":"left","sample":false,"ellipsis":true},
+    {"kind":"text","text":"Buy House","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[94,147,112,18],"align":"center","sample":false},
+    {"kind":"text","text":"Cancel","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[218,147,96,18],"align":"center","sample":false},
+    {"kind":"piece","piece":"winbtn_close","draw":"whole","set":100,"rect":[364,3,40,40],"box":[372,11,24,24]},
+    {"kind":"piece","piece":"frame_thin","draw":"nine-slice","set":100,"rect":[-8,-8,424,207],"box":[0,0,408,191],"margins":[44,44,44,44]}
+  ]
+}

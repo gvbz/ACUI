@@ -65,6 +65,16 @@ Each page has the section's content area: 840 by 582 (the page body less 16 on e
 - Books: the carried books and notes, main pack first, then each side pack. Using a book, carried or in the world, shows it on a Books page (opening one when none is open). A book not carried is in the list while open and is read only. When no Books page is left, the book closes. A writable page: typing stops at the page's limit; the page is sent when the text area loses the keyboard. `New Page` adds a page; `Delete Page` asks first.
 - `Author` shows `Unknown` when the book has none. A name too long for the row is cut with an ellipsis and shown whole in a [tooltip](../08_menus_and_tooltips.md#tooltips).
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/quests/`](../../layouts/windows/quests/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `books` | [100%](../../layouts/windows/quests/books.json), [80%](../../layouts/windows/quests/books_80.json), [120%](../../layouts/windows/quests/books_120.json) | [80%](../../layouts/windows/quests/books_80.png), [100%](../../layouts/windows/quests/books_100.png), [120%](../../layouts/windows/quests/books_120.png) |
+| `contracts` | [100%](../../layouts/windows/quests/contracts.json), [80%](../../layouts/windows/quests/contracts_80.json), [120%](../../layouts/windows/quests/contracts_120.json) | [80%](../../layouts/windows/quests/contracts_80.png), [100%](../../layouts/windows/quests/contracts_100.png), [120%](../../layouts/windows/quests/contracts_120.png) |
+| `journal` | [100%](../../layouts/windows/quests/journal.json), [80%](../../layouts/windows/quests/journal_80.json), [120%](../../layouts/windows/quests/journal_120.json) | [80%](../../layouts/windows/quests/journal_80.png), [100%](../../layouts/windows/quests/journal_100.png), [120%](../../layouts/windows/quests/journal_120.png) |
+
 ## From the game
 
 The server's contract list with the contract table's names, descriptions and places; the books' icons, pages, text and authors; the character's position for `Record`. See [../../guide/09_game_art.md](../../guide/09_game_art.md).

@@ -64,3 +64,12 @@ Each of these pages keeps its own size, whichever window shows it, across page t
 - **Pinning.** Pinned, the frame, the tab rows, `Pin` and `Close` are hidden; their room is kept, so the page does not move. A 1 thin border runs along the left, right and bottom outer edges and along the row just above the page, with the ground out to it. Holding `Quick-Show Pinned Windows (Hold)` (Left Control) shows the whole window again. See [Pinning](../07_windows.md#pinning).
 - **Escape** closes the front main menu window that is not pinned, after the small pop-ups. See [Stacking and Escape](../07_windows.md#stacking-and-escape).
 - **Saved:** each window's place and pin, and the kept size of the three sized pages.
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/main_menu_window/`](../../layouts/windows/main_menu_window/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `pinned` | [100%](../../layouts/windows/main_menu_window/pinned.json), [80%](../../layouts/windows/main_menu_window/pinned_80.json), [120%](../../layouts/windows/main_menu_window/pinned_120.json) | [80%](../../layouts/windows/main_menu_window/pinned_80.png), [100%](../../layouts/windows/main_menu_window/pinned_100.png), [120%](../../layouts/windows/main_menu_window/pinned_120.png) |
+| `unpinned` | [100%](../../layouts/windows/main_menu_window/unpinned.json), [80%](../../layouts/windows/main_menu_window/unpinned_80.json), [120%](../../layouts/windows/main_menu_window/unpinned_120.json) | [80%](../../layouts/windows/main_menu_window/unpinned_80.png), [100%](../../layouts/windows/main_menu_window/unpinned_100.png), [120%](../../layouts/windows/main_menu_window/unpinned_120.png) |

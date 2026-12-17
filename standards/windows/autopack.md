@@ -51,6 +51,14 @@ A condition line in the box: the field drop-down (168) at 7, the test drop-down 
 - `Import` opens a file picker for `.utl` loot profiles and adds their `Keep #` rules after the existing ones. One chat line tells what was added and skipped.
 - `Enable Autopack` off (Settings, Game Play) closes the window and turns the gem and the key off.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/autopack/`](../../layouts/windows/autopack/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `rule_selected` | [100%](../../layouts/windows/autopack/rule_selected.json), [80%](../../layouts/windows/autopack/rule_selected_80.json), [120%](../../layouts/windows/autopack/rule_selected_120.json) | [80%](../../layouts/windows/autopack/rule_selected_80.png), [100%](../../layouts/windows/autopack/rule_selected_100.png), [120%](../../layouts/windows/autopack/rule_selected_120.png) |
+
 ## From the game
 
 The client supplies the item names, object classes, materials, body parts and equip slots for the drop-downs and check boxes, the pack names, and an item's inscription from its appraisal. See [Text](../../guide/09_game_art.md#text).

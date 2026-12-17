@@ -56,6 +56,17 @@ The same parts, with `Pay Maintenance` in place of `Buy House` and the upkeep's 
 - `Clear Item` takes the selected item out; `Clear List` takes all out.
 - `Buy House` or `Pay Maintenance` can be pressed only when the items given can pay and no split waits. Buying a landscape house, and paying the maintenance of another character's house, ask first ([Question windows](../07_windows.md#question-windows)).
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/house/`](../../layouts/windows/house/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `buy` | [100%](../../layouts/windows/house/buy.json), [80%](../../layouts/windows/house/buy_80.json), [120%](../../layouts/windows/house/buy_120.json) | [80%](../../layouts/windows/house/buy_80.png), [100%](../../layouts/windows/house/buy_100.png), [120%](../../layouts/windows/house/buy_120.png) |
+| `buy_ready` | [100%](../../layouts/windows/house/buy_ready.json), [80%](../../layouts/windows/house/buy_ready_80.json), [120%](../../layouts/windows/house/buy_ready_120.json) | [80%](../../layouts/windows/house/buy_ready_80.png), [100%](../../layouts/windows/house/buy_ready_100.png), [120%](../../layouts/windows/house/buy_ready_120.png) |
+| `maintenance` | [100%](../../layouts/windows/house/maintenance.json), [80%](../../layouts/windows/house/maintenance_80.json), [120%](../../layouts/windows/house/maintenance_120.json) | [80%](../../layouts/windows/house/maintenance_80.png), [100%](../../layouts/windows/house/maintenance_100.png), [120%](../../layouts/windows/house/maintenance_120.png) |
+| `maintenance_paid` | [100%](../../layouts/windows/house/maintenance_paid.json), [80%](../../layouts/windows/house/maintenance_paid_80.json), [120%](../../layouts/windows/house/maintenance_paid_120.json) | [80%](../../layouts/windows/house/maintenance_paid_80.png), [100%](../../layouts/windows/house/maintenance_paid_100.png), [120%](../../layouts/windows/house/maintenance_paid_120.png) |
+
 ## From the game
 
 - The owner's name, the requirements and their names, and item icons with underlays and stack counts. See [Icons](../../guide/09_game_art.md#icons).

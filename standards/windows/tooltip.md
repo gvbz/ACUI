@@ -40,3 +40,11 @@ Shortcut Menu slots use the titled form: the slot's name, then `Key: <key>` or `
 - **Closes** when the pointer leaves the part, and on any press. It takes no clicks.
 - **Progress text** at the pointer (`Moving Items: 4 of 23`) uses the same place and look; while it shows, no hover tooltip shows.
 - Gems, status signs, slots and the marks on the [Compass](compass.md) use this tooltip.
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/tooltip/`](../../layouts/windows/tooltip/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `title` | [100%](../../layouts/windows/tooltip/title.json), [80%](../../layouts/windows/tooltip/title_80.json), [120%](../../layouts/windows/tooltip/title_120.json) | [80%](../../layouts/windows/tooltip/title_80.png), [100%](../../layouts/windows/tooltip/title_100.png), [120%](../../layouts/windows/tooltip/title_120.png) |

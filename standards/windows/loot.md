@@ -50,6 +50,14 @@ No title bar: the top row takes its place, with Close at its right. Sizes are in
 - Drag items out to the Backpack page, a pack window or the main pack's window. Drag one item, several, or a whole pack in.
 - No tooltip on the container's slot or on an empty pack place.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/loot/`](../../layouts/windows/loot/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `chest` | [100%](../../layouts/windows/loot/chest.json), [80%](../../layouts/windows/loot/chest_80.json), [120%](../../layouts/windows/loot/chest_120.json) | [80%](../../layouts/windows/loot/chest_80.png), [100%](../../layouts/windows/loot/chest_100.png), [120%](../../layouts/windows/loot/chest_120.png) |
+
 ## From the game
 
 - Item and pack icons with their underlays, the empty pack place's picture, and the container's icon. See [Icons](../../guide/09_game_art.md#icons).

@@ -41,6 +41,15 @@ Title `Chess`, Close only. Not sized. Two heights: in a game, and not in one.
 - `Stalemate` offers a draw; while the offer stands the button reads `Retract` and takes it back.
 - Close or Escape closes the window; the game goes on. The status bar's `Chess` sign, lit during a game, opens it again.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/chess/`](../../layouts/windows/chess/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `new_game` | [100%](../../layouts/windows/chess/new_game.json), [80%](../../layouts/windows/chess/new_game_80.json), [120%](../../layouts/windows/chess/new_game_120.json) | [80%](../../layouts/windows/chess/new_game_80.png), [100%](../../layouts/windows/chess/new_game_100.png), [120%](../../layouts/windows/chess/new_game_120.png) |
+| `not_in_game` | [100%](../../layouts/windows/chess/not_in_game.json), [80%](../../layouts/windows/chess/not_in_game_80.json), [120%](../../layouts/windows/chess/not_in_game_120.json) | [80%](../../layouts/windows/chess/not_in_game_80.png), [100%](../../layouts/windows/chess/not_in_game_100.png), [120%](../../layouts/windows/chess/not_in_game_120.png) |
+
 ## From the game
 
 - The twelve piece pictures and the selection frame are the game's own art. See [Whole windows of game art](../../guide/09_game_art.md#whole-windows-of-game-art).

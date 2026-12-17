@@ -11,7 +11,7 @@ All kinds share one width and one height. The text keeps 12 from the frame at th
 | Part | Size |
 |---|---|
 | Inside width | 360 (368 with the frame) |
-| Inside height, as it opens | 412 |
+| Inside height, as it opens | 1059 in the default layouts, at most the screen's height; 412 without a default layout |
 | Least inside height | 240 |
 | Value row | 28 high, label left, value right |
 | Text line | 21 high; 8 between paragraphs |
@@ -60,6 +60,17 @@ All kinds share one width and one height. The text keeps 12 from the frame at th
 - Only the bottom edge sizes it. The height is kept for every kind and saved. Close button only, no pin. It snaps ([Moving and sizing](../07_windows.md#moving-and-sizing), [Snapping](../07_windows.md#snapping)).
 - First opens at the right of the screen.
 - Inscription: a click in the area starts writing, up to 300 characters. Enter starts a new line. Ctrl+Enter, Tab or a click elsewhere saves; Escape cancels and puts the old text back. `<Inscribe Here>` shows in an empty area the player may write in.
+
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/examine/`](../../layouts/windows/examine/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `creature` | [100%](../../layouts/windows/examine/creature.json), [80%](../../layouts/windows/examine/creature_80.json), [120%](../../layouts/windows/examine/creature_120.json) | [80%](../../layouts/windows/examine/creature_80.png), [100%](../../layouts/windows/examine/creature_100.png), [120%](../../layouts/windows/examine/creature_120.png) |
+| `item` | [100%](../../layouts/windows/examine/item.json), [80%](../../layouts/windows/examine/item_80.json), [120%](../../layouts/windows/examine/item_120.json) | [80%](../../layouts/windows/examine/item_80.png), [100%](../../layouts/windows/examine/item_100.png), [120%](../../layouts/windows/examine/item_120.png) |
+| `player` | [100%](../../layouts/windows/examine/player.json), [80%](../../layouts/windows/examine/player_80.json), [120%](../../layouts/windows/examine/player_120.json) | [80%](../../layouts/windows/examine/player_80.png), [100%](../../layouts/windows/examine/player_100.png), [120%](../../layouts/windows/examine/player_120.png) |
+| `spell` | [100%](../../layouts/windows/examine/spell.json), [80%](../../layouts/windows/examine/spell_80.json), [120%](../../layouts/windows/examine/spell_120.json) | [80%](../../layouts/windows/examine/spell_80.png), [100%](../../layouts/windows/examine/spell_100.png), [120%](../../layouts/windows/examine/spell_120.png) |
 
 ## From the game
 

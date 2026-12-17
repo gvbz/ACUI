@@ -65,6 +65,17 @@ The `Name` field at 54, from 16 to 12 left of the check box `Exact Name`, which 
 - A target is new when it was not detected in the last 30 seconds. New targets of one look share one green chat line, `Target Detected: <Name> (<n> m)`, nearest three, then `, +<k> More`.
 - `Enable Find Target` off (Settings, Game Play) stops the watch, the alerts and the window.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/find_target/`](../../layouts/windows/find_target/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `detected` | [100%](../../layouts/windows/find_target/detected.json), [80%](../../layouts/windows/find_target/detected_80.json), [120%](../../layouts/windows/find_target/detected_120.json) | [80%](../../layouts/windows/find_target/detected_80.png), [100%](../../layouts/windows/find_target/detected_100.png), [120%](../../layouts/windows/find_target/detected_120.png) |
+| `nearby` | [100%](../../layouts/windows/find_target/nearby.json), [80%](../../layouts/windows/find_target/nearby_80.json), [120%](../../layouts/windows/find_target/nearby_120.json) | [80%](../../layouts/windows/find_target/nearby_80.png), [100%](../../layouts/windows/find_target/nearby_100.png), [120%](../../layouts/windows/find_target/nearby_120.png) |
+| `options` | [100%](../../layouts/windows/find_target/options.json), [80%](../../layouts/windows/find_target/options_80.json), [120%](../../layouts/windows/find_target/options_120.json) | [80%](../../layouts/windows/find_target/options_80.png), [100%](../../layouts/windows/find_target/options_100.png), [120%](../../layouts/windows/find_target/options_120.png) |
+| `watch_list` | [100%](../../layouts/windows/find_target/watch_list.json), [80%](../../layouts/windows/find_target/watch_list_80.json), [120%](../../layouts/windows/find_target/watch_list_120.json) | [80%](../../layouts/windows/find_target/watch_list_80.png), [100%](../../layouts/windows/find_target/watch_list_100.png), [120%](../../layouts/windows/find_target/watch_list_120.png) |
+
 ## From the game
 
 Object names and icons, the fellowship's members, and each object's kind (player, creature, vendor, portal, corpse, lifestone, sign): [Icons](../../guide/09_game_art.md#icons).

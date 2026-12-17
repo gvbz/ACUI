@@ -43,3 +43,11 @@ Vertical: the buttons side by side at the bottom, `Minimize` first. Horizontal: 
 - **No close button.** `Show plugin bar` and `Horizontal plugin bar` in the Plugin Manager show or hide the bar and set its direction.
 - Not sizable. It follows [Interface Scale](../01_sizes_and_scale.md#interface-scale), [snaps](../07_windows.md#snapping), and its place and pin are kept per computer.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/plugin_bar/`](../../layouts/windows/plugin_bar/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `horizontal` | [100%](../../layouts/windows/plugin_bar/horizontal.json), [80%](../../layouts/windows/plugin_bar/horizontal_80.json), [120%](../../layouts/windows/plugin_bar/horizontal_120.json) | [80%](../../layouts/windows/plugin_bar/horizontal_80.png), [100%](../../layouts/windows/plugin_bar/horizontal_100.png), [120%](../../layouts/windows/plugin_bar/horizontal_120.png) |
+| `vertical` | [100%](../../layouts/windows/plugin_bar/vertical.json), [80%](../../layouts/windows/plugin_bar/vertical_80.json), [120%](../../layouts/windows/plugin_bar/vertical_120.json) | [80%](../../layouts/windows/plugin_bar/vertical_80.png), [100%](../../layouts/windows/plugin_bar/vertical_100.png), [120%](../../layouts/windows/plugin_bar/vertical_120.png) |

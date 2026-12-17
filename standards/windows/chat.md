@@ -57,6 +57,18 @@ A frame of 32 by 32 with one window button (`#E0C77E` sign, `#3CC850` when new t
 - **Moving and sizing** only with Left Control (Quick-show) held, from any side; without it, clicks go to the text. The windows [snap](../07_windows.md#snapping), sit behind other windows and are not closed by Escape.
 - **Kept:** places and sizes per computer; which chat windows are open, and the minimized state, per character.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/chat/`](../../layouts/windows/chat/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `main` | [100%](../../layouts/windows/chat/main.json), [80%](../../layouts/windows/chat/main_80.json), [120%](../../layouts/windows/chat/main_120.json) | [80%](../../layouts/windows/chat/main_80.png), [100%](../../layouts/windows/chat/main_100.png), [120%](../../layouts/windows/chat/main_120.png) |
+| `window_1` | [100%](../../layouts/windows/chat/window_1.json), [80%](../../layouts/windows/chat/window_1_80.json), [120%](../../layouts/windows/chat/window_1_120.json) | [80%](../../layouts/windows/chat/window_1_80.png), [100%](../../layouts/windows/chat/window_1_100.png), [120%](../../layouts/windows/chat/window_1_120.png) |
+| `window_2` | [100%](../../layouts/windows/chat/window_2.json), [80%](../../layouts/windows/chat/window_2_80.json), [120%](../../layouts/windows/chat/window_2_120.json) | [80%](../../layouts/windows/chat/window_2_80.png), [100%](../../layouts/windows/chat/window_2_100.png), [120%](../../layouts/windows/chat/window_2_120.png) |
+| `window_3` | [100%](../../layouts/windows/chat/window_3.json), [80%](../../layouts/windows/chat/window_3_80.json), [120%](../../layouts/windows/chat/window_3_120.json) | [80%](../../layouts/windows/chat/window_3_80.png), [100%](../../layouts/windows/chat/window_3_100.png), [120%](../../layouts/windows/chat/window_3_120.png) |
+| `window_4` | [100%](../../layouts/windows/chat/window_4.json), [80%](../../layouts/windows/chat/window_4_80.json), [120%](../../layouts/windows/chat/window_4_120.json) | [80%](../../layouts/windows/chat/window_4_80.png), [100%](../../layouts/windows/chat/window_4_100.png), [120%](../../layouts/windows/chat/window_4_120.png) |
+
 ## From the game
 
 The chat font, the line colors and the routing of lines to windows are the game's. See [Text](../../guide/09_game_art.md#text).

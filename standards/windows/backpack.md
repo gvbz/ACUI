@@ -65,6 +65,14 @@ Equipment places, offsets from the equipment area's top left (left, top). The le
 - **Ratings** show the server's totals, from an appraisal of oneself that opens no window, asked for when the page opens and when worn items or enchantments change. An en dash shows before the first answer; a total the server does not send is `0`.
 - **Gems and sizing.** `Auto Combine` and `Recharge Equipment` are toggles, off at first, kept per character; `Show Protected Items` is on at first. The bottom edge makes the page and its pack list taller ([Sized pages](main_menu_window.md#sized-pages)). The wheel over the list scrolls it.
 
+## Layout data
+
+What the client draws for this window, element by element, in [`layouts/windows/backpack/`](../../layouts/windows/backpack/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).
+
+| State | Layout files | Pictures |
+|---|---|---|
+| `page` | [100%](../../layouts/windows/backpack/page.json), [80%](../../layouts/windows/backpack/page_80.json), [120%](../../layouts/windows/backpack/page_120.json) | [80%](../../layouts/windows/backpack/page_80.png), [100%](../../layouts/windows/backpack/page_100.png), [120%](../../layouts/windows/backpack/page_120.png) |
+
 ## From the game
 
 Item icons with their underlays, the empty-slot symbol of each equipment place, the empty-pack symbol, the side packs' icons, and the character's live model. See [Icons](../../guide/09_game_art.md#icons).
