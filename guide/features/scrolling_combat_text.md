@@ -103,4 +103,4 @@ Both act only while AC++ is on. With an option off, nothing is read for it, its 
 
 - [Combat text page](../../standards/windows/combat_text.md): sizes, colors, start points, limits.
 - Layout data: [layouts/windows/combat_text/](../../layouts/windows/combat_text/).
-- Piece: `worldbar_health`, the health bar, empty under full. The numbers are text, not pieces.
+- Pieces: `worldbar_health_empty` under `worldbar_health_full`, the health bar. The numbers are text, not pieces.

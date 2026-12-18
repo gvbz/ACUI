@@ -24,7 +24,7 @@ Title `Chess`, Close only. Not sized. Two heights: in a game, and not in one.
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

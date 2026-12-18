@@ -24,7 +24,7 @@ Vertical: the buttons side by side at the bottom, `Minimize` first. Horizontal: 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `tile_stone`, `tile_grain` | Ground, under black at 75% |
 | `slot_filled` | Each slot: ready, hover, held |

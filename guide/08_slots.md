@@ -8,7 +8,7 @@ Slots are 40 with 2 between them. Eight across, with the pack window's padding, 
 
 Draw from the bottom up:
 
-1. **The slot piece:** `slot_empty`, `slot_filled` or `slot_equip`, in its ready, hover or held look; `slot_drop` in its place while a dragged item would land there, else `slot_selected` while the slot is selected. The picture is 68 for a 40 slot; center it, overhanging by 14.
+1. **The slot piece:** from the `slot_empty`, `slot_filled` or `slot_equip` family, in its ready, hover or held look; `slot_drop` in its place while a dragged item would land there, else `slot_selected` while the slot is selected. The picture is 68 for a 40 slot; center it, overhanging by 14.
 2. **The item's underlay,** from the game files, if the item type has one.
 3. **The icon,** from the game files, with its overlay and effect, filling the inside of the slot's 2 px border: 36 by 36 in a 40 slot.
 4. **Marks:** `mark_protected`, 12, at the icon's bottom left, 2 in from the slot's edge; `mark_autocast` and the others on Shortcut Menu slots.

@@ -46,7 +46,7 @@ Two scroll boxes to the bottom line, 362.7 and 453.3 wide with a 24 gap. Left: `
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `rule`, `rule_gem` | Rule over the level |
 | `meter_xp`, `meter_raise` | Level bar and `XP to Raise` bar, the full piece cut at the share done |

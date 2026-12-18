@@ -19,7 +19,7 @@ A row that does not apply is left out. A row that applies but cannot act now is 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `menu_frame` | The menu's frame and ground; also the Chat box's two lists |
 | `menu_row` | Rows: ready, hover, held |
@@ -42,7 +42,7 @@ On the Backpack page, the main pack's window and the like. The rows, in this ord
 | `Select All` | One item, not worn or protected, with more of exactly its kind in the packs |
 | `Split Stack` | One item, a stack of 2 or more, not worn |
 | `Move to Pack` | Always; the submenu lists the main pack, then each side pack by name, no foci |
-| `Sort Pack` | The right-clicked item is in the main pack or a side pack; the submenu `Item Type`, `Weight`, `Value` sorts that pack. Not available while the pack is protected or items are being moved |
+| `Sort Pack` | The right-clicked item is in the main pack or a side pack; the submenu `Item Type`, `Weight`, `Value` sorts that pack. Not available while the pack is protected; while items are being moved the menu does not open |
 | `Protect Items` | A selected item is not protected |
 | `Unprotect Items` | A selected item is protected by its own mark |
 
@@ -54,7 +54,7 @@ A pack in the packs column: `Examine` (not on the main pack) and `Protect Pack` 
 
 ### Other menus
 
-- Shortcut Menu slot: `Examine` (a spell or a carried item), `Edit Macro...` or `Add Macro...`, `Set Key...`, `Clear Slot` (not available on an empty slot); a function slot has `Edit Macro...` first. A `Summon` slot adds `Autocast`; a `Buff Sequence` slot adds `Autocast` and `Buff While Idle` (not available while `Autocast` is off); a switch row shows a check mark while on. Auxiliary Menu slot: `Examine`, `Set Key...`, `Clear Slot`.
+- Shortcut Menu slot: `Examine` (a spell or a carried item), `Edit Macro...` or `Add Macro...`, `Set Key...`, `Clear Slot` (not available on an empty slot); a function slot has `Edit Macro...` first. A `Summon` slot adds `Autocast`; an `Auto Buff` slot adds `Autocast` and `Buff While Idle` (not available while `Autocast` is off); a switch row shows a check mark while on. Auxiliary Menu slot: `Examine`, `Set Key...`, `Clear Slot`.
 - A spell in the Spellbook: `Examine`, `Add to Shortcut Menu`, `Remove from Spellbook`.
 - A chat line: `Copy Selection` (only with a selection), `Copy Message`, `Copy Chat Window`.
 - A wiki page: `Copy` (with a selection), `Add to Waypoint` (on coordinates).

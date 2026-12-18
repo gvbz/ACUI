@@ -36,7 +36,7 @@ Each of these pages keeps its own size, whichever window shows it, across page t
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin` | Window frame |
 | `shadow_panel` | Shadow around the window |
@@ -58,11 +58,11 @@ Each of these pages keeps its own size, whichever window shows it, across page t
 - **Tabs.** A click on a section tab shows that section on the page the window last showed there (its key page the first time). A click on a page tab changes the page. A click on the selected tab does nothing.
 - **Shift and click** on a tab opens another window, 24 right and 24 down from the one clicked (kept on screen): a page tab on that page, a section tab on the section's key page.
 - **One place per page.** No two windows show the same section and page. Whatever would make a window show what another already shows brings that other window to the front instead and changes nothing else.
-- **Keys.** `Backpack` has a key (`B`). Every page of the other sections has its own key, set on `Settings`, `Keybinds`. Default keys: `L` opens `Fellowship`, `J` opens `Spellbook`, `K` opens `Skills`, `M` opens `Map`, `O` opens `Config`. The keys act on one window, the one the keys opened. A key whose page that window shows in front closes it; behind, it comes to the front. With no such window, one opens.
+- **Keys.** `Backpack` has a key (`B`). Every page of the other sections but `Keybinds` has its own key, set on `Settings`, `Keybinds`. Default keys: `L` opens `Fellowship`, `J` opens `Spellbook`, `K` opens `Skills`, `M` opens `Map`, `O` opens `Config`. The keys act on one window, the one the keys opened. A key whose page that window shows in front closes it; behind, it comes to the front. With no such window, one opens.
 - **Section gems** on the target window (`Community`, `Spells`, `Character`, `World`, `Settings`) are lit while any open window shows their section. A press on an unlit gem opens a new window on the page that section last showed; a press on a lit gem closes the window showing it. The keys never change a gem's window.
 - **Moving.** By the frame's top line and the empty part of the section row, by the rules of [Moving and sizing](../07_windows.md#moving-and-sizing). It snaps like the other windows ([Snapping](../07_windows.md#snapping)).
 - **Pinning.** Pinned, the frame, the tab rows, `Pin` and `Close` are hidden; their room is kept, so the page does not move. A 1 thin border runs along the left, right and bottom outer edges and along the row just above the page, with the ground out to it. Holding `Quick-Show Pinned Windows (Hold)` (Left Control) shows the whole window again. See [Pinning](../07_windows.md#pinning).
-- **Escape** closes the front main menu window that is not pinned, after the small pop-ups. See [Stacking and Escape](../07_windows.md#stacking-and-escape).
+- **Escape** closes a main menu window that is not pinned when it was opened last, after the small pop-ups; main menu windows count as any other window. See [Stacking and Escape](../07_windows.md#stacking-and-escape).
 - **Saved:** each window's place and pin, and the kept size of the three sized pages.
 - Feature pages: [Main menu window](../../guide/features/main_menu_window.md), [Inventory](../../guide/features/inventory.md), [Spells page](../../guide/features/spells.md), [Settings and keys](../../guide/features/settings_and_keys.md).
 

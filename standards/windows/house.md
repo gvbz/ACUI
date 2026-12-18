@@ -32,7 +32,7 @@ The same parts, with `Pay Maintenance` in place of `Buy House` and the upkeep's 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

@@ -44,7 +44,7 @@ One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | The main menu window's frame and ground |
 | `tab_section`, `tab`, `tab_line`, `winbtn_pin`, `winbtn_pin_on`, `winbtn_close` | The section row, the page row, Pin and Close |

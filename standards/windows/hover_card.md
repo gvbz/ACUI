@@ -37,7 +37,7 @@ Head with the spell's icon, name and school; `Difficulty`, `Base Mana`, `Target`
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `tooltip` | The card's ground; its own frame is not shown |
 

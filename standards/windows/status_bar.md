@@ -34,7 +34,7 @@ Spells that count: not vitae and not cooldowns. Capacity is buffed Strength time
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `status_btn` | Each button's face |
 | `status_sym_link` | Link sign, in green, yellow or red |

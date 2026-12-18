@@ -28,7 +28,7 @@ Title `Barber`, Close only. Not sized.
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

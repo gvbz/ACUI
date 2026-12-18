@@ -41,7 +41,7 @@ Two boxes in the look of the `Information` page ([character.md](character.md)): 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `gem_sm` | Gems on `Dereth` and `Destination` |
 | `sym_compass_sm`, `sym_wiki_sm`, `sym_zoom_in_sm`, `sym_zoom_out_sm`, `sym_center_on_character_sm`, `sym_clear_sm` | Signs on those gems |
@@ -62,7 +62,7 @@ The map, its border and its marks are drawn, not pieces. Rows follow [Lists and 
 - **Sizing:** only the Map page sizes, by the right and bottom edges, by the pixel, from the normal size up to the screen; the map takes the room, the `Waypoints` list gets longer. Size kept per computer ([Moving and sizing](../07_windows.md#moving-and-sizing)).
 - **Map:** gems, left to right: `Compass` (shows or hides the Compass; lit while shown), `ACCPP Wiki` (only with `Self Hosted Wiki Page` on), `Zoom In`, `Zoom Out` (× 1.5), `Center on Character` (a toggle, lit while the map follows the character). Mouse wheel × 1.25 a notch, around the character while following, else at the pointer; 100 m across to the whole world, indoors with `Dungeon Layout` 30 to 2,000 m. A drag over 4 px moves the map and ends the follow. A click on a mark or an empty spot sets the destination; on a numbered dot lists its places under `Waypoints`.
 - **Marks:** character a gold `#E8C45A` triangle along its facing; destination a green `#5ADC78` ring; towns and points of interest gold diamonds, portals purple `#AA6EE6`; places closer than 28 px one `#E5CE86` dot with a `#66CCFF` ring and a count; the character's house a gold house 12 wide, label `House`. Labels bold 12, `#F4EEDC` with a dark edge, never overlapping.
-- **Show:** `Points of Interest` and `Fill Walkable Areas` start off, the rest on. Points of interest appear when the view's shorter side is 16,320 m or less, or the filter has text. Options and zoom kept per computer; the filter is not kept. `Waypoints` lists the places in view, nearest first, at most 30. Settings options `Map Impassable Terrain` (`#FF342C` at 40%) and `Map Contour Lines` (`#302110`, 55%, every fifth line 80%) draw outdoors in a view up to 4,000 m across.
+- **Show:** every option starts on, `Points of Interest` and `Fill Walkable Areas` too. Points of interest appear when the view's shorter side is 16,320 m or less, or the filter has text. Options and zoom kept per computer; the filter is not kept. `Waypoints` lists the places in view, nearest first, at most 30. Settings options `Map Impassable Terrain` (`#FF342C` at 40%) and `Map Contour Lines` (`#302110`, 55%, every fifth line 80%) draw outdoors in a view up to 4,000 m across.
 - **Atlas and House:** search and type list filter at once. `Import Atlas...` adds places from a GoArrow or Crossroads of Dereth file. House asks the server for the house when it opens. `House Recall` is not available without a house.
 - Feature pages: [Map and Atlas pages](../../guide/features/map_and_atlas.md), [Compass and Remote Arrow](../../guide/features/compass.md), [House, barber and chess](../../guide/features/house_barber_chess.md), [Wiki window](../../guide/features/wiki_window.md).
 

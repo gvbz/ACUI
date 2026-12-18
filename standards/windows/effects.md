@@ -22,7 +22,7 @@ Title `Beneficial Spells in Effect` or `Harmful Spells in Effect`, Close only. I
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel`, `frame_thin`, `titlebar` | [Window frame](../04_frames.md#the-window-frame) |
 | `tile_stone`, `tile_grain`, `tile_cloud` | Ground |

@@ -37,7 +37,7 @@ Eleven rows, always in this order: the nine scarabs (`Lead Scarab` to `Mana Scar
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `heading_marker`, `hairline`, `heading_line` | Headings |
 | `list_box` | Spell list, components table |

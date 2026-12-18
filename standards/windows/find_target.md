@@ -41,7 +41,7 @@ The `Name` field at 54, from 16 to 12 left of the check box `Exact Name`, which 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | Frame and ground ([The window frame](../04_frames.md#the-window-frame)) |
 | `tab_section`, `tab_line` | The four tabs and their row |

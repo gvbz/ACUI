@@ -44,7 +44,7 @@ All kinds share one width and one height. The text keeps 12 from the frame at th
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

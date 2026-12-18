@@ -36,7 +36,7 @@ A hit of 0 shows `0`.
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `worldbar_health` | Health bar: `empty` under, `full` over it, cut at the health share |
 

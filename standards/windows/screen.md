@@ -55,7 +55,7 @@ The other layouts keep this arrangement, with these differences:
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | None of its own | Each piece's page lists what it draws |
 

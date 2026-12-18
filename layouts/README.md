@@ -137,7 +137,7 @@ Each window:
 | `pinned` | Pinned from the start. |
 | `own_scale` | The window's own scale in percent (the Shortcut Menu). |
 | `anchor` | How it keeps its place on other screens: `across` is `left`, `right` or `center`, `down` is `top`, `bottom` or `center`, and `offset` is the distance in design pixels from that screen edge into the screen, or from the centered place right and down. |
-| `snapped` | When present: on each `axis` it follows another `window`: `left of`, `right of`, `above`, `below`, or with its edges lined up with it. A snapped window moves with the one it follows. |
+| `snapped` | When present: on each `axis` it follows another `window`: `left of`, `right of`, `above`, `below`, or with its edges lined up with it. After a scale or screen change, a snapped window follows the one it is snapped to; it does not follow a drag. |
 | `between` | When present: kept across between the main chat window (with the plugin bar) and the Auxiliary Menu on a narrower screen. |
 | `shrink` | When present: and no wider than that room. |
 

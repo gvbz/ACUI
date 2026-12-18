@@ -46,7 +46,7 @@ Each page has the section's content area: 840 by 582 (the page body less 16 on e
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `list_box` | Contracts table, `Pages` table, reading box |
 | `scroll_track`, `scroll_cap_up`, `scroll_cap_down`, `scroll_thumb`, `scroll_thumb_ridges` | Scrollbars, shown only when there is something to scroll |

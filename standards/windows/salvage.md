@@ -21,7 +21,7 @@ The warning line reads `Warning: items in this panel will be destroyed.`, with `
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

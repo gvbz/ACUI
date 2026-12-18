@@ -7,7 +7,7 @@ The packs column of the `Backpack` page lists the main pack and every side pack 
 ### The packs column
 
 1. The main pack is first, then the side packs and foci in the order the server keeps them.
-2. The column has one place for each side pack the character can carry: the character's container capacity (7 when the server sends none), at least the number of side packs carried, from 1 to 24. A place with no pack shows the game's empty-pack symbol and has no tooltip.
+2. The column has one place for each side pack the character can carry: the character's container capacity (7 when the server sends none), at least the number of side packs carried, from 1 to 24. The column shows at most 13 places, the main pack's included. A place with no pack shows the game's empty-pack symbol and has no tooltip.
 3. Tooltips: the main pack shows `Main Pack`, or its given name once renamed. A side pack shows "<name> (<items>/<slots> items)". A focus shows its name alone.
 4. A focus is an object in a pack place that is not a container: it holds nothing, has no block, and takes no items.
 5. A click on a pack opens or closes its block on the page; an open pack shows `slot_selected`. Open packs are kept per character; the first time only the main pack is open. A side pack used in the game (opened from the world or the game's own controls) opens its block and scrolls it into view.

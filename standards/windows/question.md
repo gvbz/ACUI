@@ -20,7 +20,7 @@ The window sits in the middle of the screen at the current [Interface Scale](../
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | Frame and ground ([The window frame](../04_frames.md#the-window-frame)) |
 | `titlebar`, `winbtn_close` | Title bar and Close, when there is a title |

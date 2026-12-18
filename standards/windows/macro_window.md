@@ -39,7 +39,7 @@ Heading `Function Type` at 50; 14 cells of 40 at 80 across the 572; the chosen f
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel`, `frame_thin`, `tile_stone`, `tile_grain`, `tile_cloud` | [Window frame](../04_frames.md#the-window-frame) and ground |
 | `tab_section`, `tab_line` | Tab row |

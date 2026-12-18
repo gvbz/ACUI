@@ -14,7 +14,7 @@
 - **Interface unlocked:** a plain drag on the band at a window's top moves it. A piece with no head moves by its free parts. The vitals and the Compass move from anywhere on their body.
 - A window sizes only on the edges its page in section 9 allows.
 - Chat windows move and size only while Quick-show is held, locked or not. Without the key every press goes to chat. With it, a drag within 16 of an edge sizes and a drag anywhere else moves.
-- Window places are saved per computer; the standing pieces and both shortcut menus per character.
+- Window places are saved per computer, the target window's and the plugin bar's too; the other standing pieces' places, both shortcut menus' included, per character.
 - After a scale or screen change, a snapped window follows the window it is snapped to. An unsnapped one keeps its share of the free room on screen.
 
 ## Pinning

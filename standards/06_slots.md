@@ -8,7 +8,7 @@
 
 ## Slot pieces
 
-| Piece | Use | States |
+| Family | Use | States |
 |---|---|---|
 | `slot_empty` | A slot with nothing in it | ready, hover, held |
 | `slot_filled` | A slot with an item | ready, hover, held |

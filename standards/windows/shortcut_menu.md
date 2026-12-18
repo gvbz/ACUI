@@ -38,7 +38,7 @@ Rows count from the bottom: the bottom row is `Row 1`.
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `tile_stone`, `tile_grain` | Ground, under black at 75% |
 | `slot_empty`, `slot_filled` | Blank and filled slots: ready, hover, held |

@@ -16,20 +16,21 @@ A round map around the character with the creatures, players and objects nearby,
 | Gems on the ring | Small gems (28) on the band's middle, 38 apart along it: `Remote Arrow` at NW, `Lock Interface` one step toward W, `Find Target` one step toward N |
 | Plates | 132 by 28, 3 apart, the first 15 under the ring; ground `#020203`, 1 thin line, corners 4; bold 15 text |
 | `Enter Coordinates` gem | Small gem, 8 left of the plates, level with the top plate |
-| Destination arrow | Gold `#FFB020`, edge `#281D0E`, 8 right of the plates, level with the top plate |
+| Character arrow | Gold `#FFB020`, edge `#281D0E`, in the middle along the facing |
+| Destination arrow | Left half `#E2CB88`, right half `#966C30`, edge `#B48943`, 8 right of the plates, level with the top plate |
 | Distance | One line of 19, 4 under the plates, `#BEBAAC` |
 | Coordinates box | 132 by 32, in place of the lower plate |
 
 Only the map changes with the ring's size. The ring, letters, plates, arrows and marks are drawn by the client, not pieces.
 
-- **Top plate:** the character's coordinates (`48.0N, 29.1E`), or `Dungeon` indoors. `#F9F9F3`; `#79D279` on arrival (within 3 m).
+- **Top plate:** the character's coordinates with two decimals (`42.10N, 33.60E`), or `Dungeon` indoors. `#F9F9F3`; `#79D279` on arrival (within 3 m).
 - **Lower plate:** the destination's coordinates in `#79D279`.
 - **Detected targets** of Find Target: a red x, 7 across with lines 2, `#FF342C`, over each of the nearest 16; held just inside the edge for a target outside the disc.
 - **Remote Arrow:** the destination arrow 3 times its size (126 long) as its own piece, with the distance under it in bold 18, `#E8DEC4`. No frame, no ground. First place centered across, its top at 12% of the screen's height.
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `gem_sm` | The four gems |
 | `sym_remote_arrow_sm` | `Remote Arrow` gem, lit while on |
@@ -64,5 +65,5 @@ What the client draws for this window, element by element, in [`layouts/windows/
 
 ## From the game
 
-- **Marks:** every object the game's radar would show, in the radar's shapes and colors; an object more than 5 m above or below the character is drawn darker.
+- **Marks:** every object the game's radar would show, in the radar's shapes and colors; an object 5 m or more above or below the character is drawn darker.
 - **Map:** the land picture, dungeon outlines, impassable ground and contour lines. See [Maps](../../guide/09_game_art.md#maps).

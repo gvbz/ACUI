@@ -28,7 +28,7 @@ Shortcut Menu slots use the titled form: the slot's name, then `Key: <key>` or `
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `tooltip` | Frame and ground, stretched to the text |
 | `hairline` | Line between groups |

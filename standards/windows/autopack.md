@@ -23,7 +23,7 @@ A condition line in the box: the field drop-down (168) at 7, the test drop-down 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | Frame and ground ([The window frame](../04_frames.md#the-window-frame)) |
 | `tab_section`, `tab_line` | The `Autopack` tab and its row |

@@ -32,7 +32,7 @@ A frame of 32 by 32 with one window button (`#E0C77E` sign, `#3CC850` when new t
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `input` | Chat box and input |
 | `button_red` | `Send` |

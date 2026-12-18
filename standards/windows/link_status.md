@@ -23,7 +23,7 @@ Title `Link Status`, Close only. Inside 330 by 291 (outside 338 by 339). Not siz
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel`, `frame_thin`, `titlebar` | [Window frame](../04_frames.md#the-window-frame) |
 | `tile_stone`, `tile_grain`, `tile_cloud` | Ground |

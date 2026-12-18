@@ -19,7 +19,7 @@ The title line follows [Gems on a title line](../05_controls.md#gems-on-a-title-
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | Frame and ground ([The window frame](../04_frames.md#the-window-frame)) |
 | `heading_marker`, `hairline`, `heading_line` | The title line: its marker, the line under the gems, the fading tail |

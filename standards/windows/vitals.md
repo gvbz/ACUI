@@ -45,7 +45,7 @@ Each button is 18 by 18, 2 apart, 2 in from the frame's edges. Horizontal: side 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `vital_health_full` | Health bar, one picture per bar height |
 | `vital_stamina_full` | Stamina bar, one picture per bar height |

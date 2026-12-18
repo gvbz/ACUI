@@ -27,7 +27,7 @@ The gems, left to right: Community, Spells, Character, Shortcut Menu, World, Set
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `toolbar_ground_peace` | Ground in peace mode: pack closed or open, stance pressed or not |
 | `toolbar_ground_melee` | Ground in melee mode, the same four states |

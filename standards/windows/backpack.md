@@ -42,7 +42,7 @@ Equipment places, offsets from the equipment area's top left (left, top). The le
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `slot_equip` | Equipment places |
 | `slot_filled`, `slot_empty` | Pack slots, packs column places |
@@ -60,7 +60,7 @@ Equipment places, offsets from the equipment area's top left (left, top). The le
 
 - **Packs column.** A click opens or closes that pack's block; open packs show `slot_selected`. The first time only the main pack is open; open packs are kept per character. Tooltip `Main Pack`, or `<name> (<items>/<slots> items)`. Empty places show the game's empty-pack symbol, no tooltip. Drag a pack up or down to reorder; onto a slot of another pack to move its contents; to the ground to drop it. Right click: `Examine` (not on the main pack), then `Protect Pack` or `Unprotect Pack` (not on a focus, not while a series of moves runs). A focus holds nothing.
 - **Pack heading.** A right click on the name opens `Rename Pack`. The name becomes a 162 by 24 field, text `#F6EAB3`, name selected. Enter keeps it; Escape or a click elsewhere keeps the old one; an empty name goes back to the default. At most 24 characters. Kept per character, on the client only.
-- **Item menu:** `Examine` (one item), `Select All` (one item, not worn or protected, with more of its kind), `Split Stack` (one stack of 2 or more, not worn), `Move to Pack` (list of packs, main pack first, no foci), `Sort Pack` (the clicked item's pack; list `Item Type`, `Weight`, `Value`; not available on a protected pack or during a series), `Protect Items`, `Unprotect Items`. See [Right-click menus](../08_menus_and_tooltips.md#right-click-menus).
+- **Item menu:** `Examine` (one item), `Select All` (one item, not worn or protected, with more of its kind), `Split Stack` (one stack of 2 or more, not worn), `Move to Pack` (list of packs, main pack first, no foci), `Sort Pack` (the clicked item's pack; list `Item Type`, `Weight`, `Value`; not available on a protected pack; the menu does not open during a series), `Protect Items`, `Unprotect Items`. See [Right-click menus](../08_menus_and_tooltips.md#right-click-menus).
 - **Selection and the model.** Selection and dragging follow [Selection](../06_slots.md#selection) and [Dragging](../06_slots.md#dragging); one selection covers this page and the [main pack's window](main_pack_window.md). A worn item is picked by the body part under the pointer (the outermost where items overlap) and acts as on its equipment place; a click on it blinks it once on the model, about 0.4 s. Weapons, shields, casters, jewelry, cloak, trinket and ammunition are not picked. A drop on the model wears the item; one that cannot be worn shows `That item cannot be equipped there.`
 - **Ratings** show the server's totals, from an appraisal of oneself that opens no window, asked for when the page opens and when worn items or enchantments change. An en dash shows before the first answer; a total the server does not send is `0`.
 - **Gems and sizing.** `Auto Combine` and `Recharge Equipment` are toggles, off at first, kept per character; `Show Protected Items` is on at first. The bottom edge makes the page and its pack list taller ([Sized pages](main_menu_window.md#sized-pages)). The wheel over the list scrolls it.

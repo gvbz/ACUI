@@ -23,7 +23,7 @@ No title bar: the top row takes its place, with Close at its right. Sizes are in
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

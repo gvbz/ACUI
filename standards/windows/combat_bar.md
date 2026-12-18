@@ -32,7 +32,7 @@ Words on the bar are bold 12/18 in #F9F9F3. The current height's button shows go
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `power_bar` | Combat bar's power bar, empty and full |
 | `power_marker` | Mark on the power bar |

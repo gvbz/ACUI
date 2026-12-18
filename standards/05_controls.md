@@ -9,7 +9,7 @@
 
 ## Buttons
 
-| Piece | Use | States |
+| Family | Use | States |
 |---|---|---|
 | `button_red` | The usual button, 32 high, at least 96 wide, 16 padding at the sides | ready, hover, pressed, disabled |
 | `button_red_low` | The same with a 2 px frame in place of 3; the Keybinds page's key cells draw it 24 high | ready, hover, pressed |
@@ -26,7 +26,7 @@ Buttons side by side are 12 apart. Text above a row of buttons is 16 from them.
 
 Round gold buttons with a sign on them.
 
-| Piece | Size | Sign | Used on |
+| Family | Size | Sign | Used on |
 |---|---|---|---|
 | `gem` | 38 | `sym_<name>` | The Backpack page's action gems |
 | `gem_sm` | 28 | `sym_<name>_sm` | Title lines, the Compass |
@@ -43,7 +43,7 @@ Round gold buttons with a sign on them.
 
 ## Tabs
 
-| Piece | Use | States |
+| Family | Use | States |
 |---|---|---|
 | `tab_section` | The main menu window's section tabs, and tabs in a title line | ready, hover, held, selected |
 | `tab` | Page tabs under them | ready, hover, held, selected |

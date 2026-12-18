@@ -22,11 +22,11 @@ A compact window for one pack at a time: the main pack, or a side pack picked in
 - The packs row holds the side packs in the [packs column](backpack.md#layout)'s order. A place with no pack shows the game's empty-pack symbol.
 - When the shown pack has more places than the rows show at 8 across, the eighth column gives way to the chain scrollbar, flush with the slots' right edge, and the slots flow into 7 columns. Otherwise all 8 columns show and there is no scrollbar.
 - Where the shown pack has no places, the window's ground shows, with no slot boxes.
-- The ground is the stone ground at `Pack Window Opacity` (60% at first, 75% when the [default layouts](../01_sizes_and_scale.md#default-layouts-by-screen-size) are on). The frame and the line stay solid. See [Grounds](../04_frames.md#grounds) and [Opacity](../04_frames.md#opacity).
+- The ground is the stone ground at `Pack Window Opacity` (75% at first). The frame and the line stay solid. See [Grounds](../04_frames.md#grounds) and [Opacity](../04_frames.md#opacity).
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `tile_stone`, `tile_grain` | Ground |
 | `winbtn_close` | `Close` |

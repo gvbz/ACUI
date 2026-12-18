@@ -25,7 +25,7 @@ No title bar. Not sized. The inside is exactly two rows of 11 whole slots wide a
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

@@ -31,7 +31,7 @@ Two check boxes at 57 and 91, `Appraise Items Automatically` and `Search Contain
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | Frame and ground ([The window frame](../04_frames.md#the-window-frame)) |
 | `tab_section`, `tab_line` | The three tabs and their row |

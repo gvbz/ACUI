@@ -32,7 +32,7 @@ No title bar: the tab row is the window's head and moves it. The inside is exact
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `shadow_panel` | Shadow around the window |
 | `frame_thin` | Window frame |

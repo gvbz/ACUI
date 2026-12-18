@@ -19,7 +19,7 @@ Slots 1 to 8 are the top row, 9 to 16 the bottom row. Key labels and counts are 
 
 ## Pieces
 
-| Piece | Used for |
+| Family | Used for |
 |---|---|
 | `tile_stone`, `tile_grain` | Ground, under black at 75% |
 | `slot_empty` | Blank slot: ready, hover, held |
