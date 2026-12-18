@@ -64,6 +64,7 @@ Eleven rows, always in this order: the nine scarabs (`Lead Scarab` to `Mana Scar
 
 - `Keep`: digits only, 0 to 5,000 (`Prismatic Taper` 40,000). Enter or leaving the field sends a changed amount; Escape sends nothing.
 - `Automatically Buy Spell Components`, kept per character, shows its name as a tooltip after half a second. While it is on, opening a vendor that sells a component held below its `Keep` asks `Buy Spell Components?` (`Yes`, `No`). `Yes` buys each shortfall up to `Keep`, as one series shown as `Buying Items: <n> of <total>`. `No` buys nothing and asks again only when a vendor is opened again.
+- Feature pages: [Spells page](../../guide/features/spells.md).
 
 ## Layout data
 

@@ -67,6 +67,7 @@ The other layouts keep this arrangement, with these differences:
 - **Narrower screens:** the vitals, the status bar and the Shortcut Menu stay between the main chat window with its plugin bar and the Auxiliary Menu. The vitals get no longer than that room.
 - **Places keep their shape** on other screens and at every `Interface Scale`: each place is a distance to the nearest edges, or to the center line.
 - Moving, snapping and pinning: [Moving and sizing](../07_windows.md#moving-and-sizing), [Snapping](../07_windows.md#snapping), [Pinning](../07_windows.md#pinning). Hiding everything: [Hide UI](../07_windows.md#hide-ui). Sizes: [Default layouts by screen size](../01_sizes_and_scale.md#default-layouts-by-screen-size).
+- Feature pages: [Interface layout](../../guide/features/interface_layout.md), [Hide UI](../../guide/features/hide_ui.md), [Turning AC++ on and off](../../guide/features/turning_on_and_off.md).
 
 ## Layout data
 

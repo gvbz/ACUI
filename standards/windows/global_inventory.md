@@ -54,6 +54,7 @@ Two check boxes at 57 and 91, `Appraise Items Automatically` and `Search Contain
 - `Remove` asks `Remove <Name>'s Saved Items?` with `Remove` and `Cancel` ([Question windows](../07_windows.md#question-windows)); it is not available for the character logged in.
 - `Appraise Items Automatically` (on at first) appraises new items quietly to save their details. `Search Containers While Open` (on at first) also saves the character's own house storage while it is open. `Import VGI Database...` opens a file picker for a Virindi Global Inventory database and imports the current server's characters.
 - `Enable Global Inventory` off (Settings, Game Play) closes the window and draws the gem not available.
+- Feature pages: [Global Inventory](../../guide/features/global_inventory.md).
 
 ## Layout data
 

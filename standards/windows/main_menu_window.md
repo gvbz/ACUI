@@ -64,6 +64,7 @@ Each of these pages keeps its own size, whichever window shows it, across page t
 - **Pinning.** Pinned, the frame, the tab rows, `Pin` and `Close` are hidden; their room is kept, so the page does not move. A 1 thin border runs along the left, right and bottom outer edges and along the row just above the page, with the ground out to it. Holding `Quick-Show Pinned Windows (Hold)` (Left Control) shows the whole window again. See [Pinning](../07_windows.md#pinning).
 - **Escape** closes the front main menu window that is not pinned, after the small pop-ups. See [Stacking and Escape](../07_windows.md#stacking-and-escape).
 - **Saved:** each window's place and pin, and the kept size of the three sized pages.
+- Feature pages: [Main menu window](../../guide/features/main_menu_window.md), [Inventory](../../guide/features/inventory.md), [Spells page](../../guide/features/spells.md), [Settings and keys](../../guide/features/settings_and_keys.md).
 
 ## Layout data
 

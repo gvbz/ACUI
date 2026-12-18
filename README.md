@@ -14,7 +14,7 @@ ACUI holds the assets, standards and implementation guide for AC++, the revamped
 | `fonts/` | Quattrocento, with its license. |
 | `sounds/` | The `Find Target` chime. |
 | `standards/` | The rules of the interface: sizes, colors, text, frames, controls, windows, and a page for each window with its picture. |
-| `guide/` | How to build it: drawing frames from their slices, scaling, building a window step by step, and what a client must supply itself. |
+| `guide/` | How to build it: drawing frames from their slices, scaling, building a window step by step, and what a client must supply itself; and the feature pages in `guide/features/`, which say what each feature does and the rules a client follows to behave the same. |
 | `layouts/` | Every window as data: what the client draws for it, element by element, with its pictures at 80, 100 and 120%; and the four default layouts. |
 | `tools/` | A small script that draws a window from its layout file. |
 | `images/` | Pictures for this page. |

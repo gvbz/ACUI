@@ -64,6 +64,7 @@ Two scroll boxes to the bottom line, 362.7 and 453.3 wide with a 24 gap. Left: `
 - Click a row to select it; the first row is selected when the page opens, so the raise box is never empty. Raising sends at once on every click, with no wait for the server's answer. `+10` raises ten points, the single arrow one. Training an untrained skill asks first, in a [question window](../07_windows.md#question-windows) (`Train Skill`, `Cancel` and `Train`).
 - Skill rows show the skill's description as a [tooltip](../08_menus_and_tooltips.md#tooltips) after half a second. Attribute and vital rows have none. Cantrips and Luminance follow changes by themselves, with no refresh button.
 - Titles: `Set as Display Title`, or a double click on a title, makes it the display title. Until a title is clicked the current one is selected.
+- Feature pages: [Main menu window](../../guide/features/main_menu_window.md).
 
 ## Layout data
 

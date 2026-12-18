@@ -49,6 +49,7 @@ No title bar: the top row takes its place, with Close at its right. Sizes are in
 - Right click an item: `Examine`, `Loot Selected`, `Loot All`, `Move to Pack`. `Loot All` takes the items being shown. `Move to Pack` lists `Main pack`, then the side packs by name. Several items go one at a time, each after the server's answer; a refusal stops the series and shows the server's message.
 - Drag items out to the Backpack page, a pack window or the main pack's window. Drag one item, several, or a whole pack in.
 - No tooltip on the container's slot or on an empty pack place.
+- Feature pages: [Vendor, trade, salvage, loot and examine](../../guide/features/vendor_trade_loot.md).
 
 ## Layout data
 

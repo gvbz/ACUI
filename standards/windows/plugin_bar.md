@@ -42,6 +42,7 @@ Vertical: the buttons side by side at the bottom, `Minimize` first. Horizontal: 
 - **`Minimize`:** hides the slots; the bar keeps its buttons. **`Pin`:** hides the border, ground and buttons; the slots stay and still take clicks. Minimized and pinned together, `Minimize` stays visible alone, so the bar comes back without Left Control. See [Pinning](../07_windows.md#pinning).
 - **No close button.** `Show plugin bar` and `Horizontal plugin bar` in the Plugin Manager show or hide the bar and set its direction.
 - Not sizable. It follows [Interface Scale](../01_sizes_and_scale.md#interface-scale), [snaps](../07_windows.md#snapping), and its place and pin are kept per computer.
+- Feature pages: [Status bar](../../guide/features/status_bar.md).
 
 ## Layout data
 

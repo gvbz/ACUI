@@ -55,6 +55,7 @@ The sign is centered on its button.
 - **Moving:** with Left Control (Quick-show) held, a drag anywhere moves the bar, its buttons included. Otherwise as in [Moving and sizing](../07_windows.md#moving-and-sizing).
 - No close or pin button. The bar [snaps](../07_windows.md#snapping). Its place is kept per character.
 - The two effects windows and the `Link Status` window close by their own close button or by Escape, as in [Stacking and Escape](../07_windows.md#stacking-and-escape).
+- Feature pages: [Status bar](../../guide/features/status_bar.md).
 
 ## Layout data
 

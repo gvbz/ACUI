@@ -66,6 +66,8 @@ A pack in the packs column: `Examine` (not on the main pack) and `Protect Pack` 
 
 Two lists in the menu's frame open 2 above the Chat box. A left click opens the chat destinations: 14 check boxes in two columns of seven. A right click opens `Chat Window 1` to `Chat Window 4`, a divider, and `Hide Chat Window Inputs`. Check rows are 22 apart, 10 in from the frame's outer edge. A click on a destination picks it and closes the list; a click in the windows list opens or closes that window at once and the list stays open.
 
+- Feature pages: [Inventory](../../guide/features/inventory.md), [Packs](../../guide/features/packs.md), [Sort Pack](../../guide/features/sort_pack.md), [Protected items and packs](../../guide/features/protected_items.md), [Chat windows and filters](../../guide/features/chat.md).
+
 ## Layout data
 
 What the client draws for this window, element by element, in [`layouts/windows/menus/`](../../layouts/windows/menus/). [How to read the files](../../layouts/README.md); [building a window from them](../../guide/12_using_the_layouts.md).

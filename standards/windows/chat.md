@@ -56,6 +56,7 @@ A frame of 32 by 32 with one window button (`#E0C77E` sign, `#3CC850` when new t
 - **Lines:** a click on a sender's name starts a tell. Coordinates are links that set the destination. A drag across lines selects text. A right click opens `Copy Selection` (only with a selection), `Copy Message`, `Copy Chat Window`.
 - **Moving and sizing** only with Left Control (Quick-show) held, from any side; without it, clicks go to the text. The windows [snap](../07_windows.md#snapping), sit behind other windows and are not closed by Escape.
 - **Kept:** places and sizes per computer; which chat windows are open, and the minimized state, per character.
+- Feature pages: [Chat windows and filters](../../guide/features/chat.md).
 
 ## Layout data
 

@@ -50,6 +50,7 @@ A condition line in the box: the field drop-down (168) at 7, the test drop-down 
 - `Autopack` moves each item of the main pack and the side packs to its rule's pack. Worn items, packs, foci, protected items and items in a protected pack stay; an item already in its rule's pack stays; a full or missing pack leaves the item. Progress shows at the pointer (`Moving Items: 4 of 23`); Escape stops it. Not available while a series of moves runs or with no rule on.
 - `Import` opens a file picker for `.utl` loot profiles and adds their `Keep #` rules after the existing ones. One chat line tells what was added and skipped.
 - `Enable Autopack` off (Settings, Game Play) closes the window and turns the gem and the key off.
+- Feature pages: [Autopack](../../guide/features/autopack.md).
 
 ## Layout data
 

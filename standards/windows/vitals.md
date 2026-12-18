@@ -63,6 +63,7 @@ Each button is 18 by 18, 2 apart, 2 in from the frame's edges. Horizontal: side 
 - **Sizing:** the short sides change the length, the long sides change the bar height in its seven steps. No corners: one direction at a time. In the vertical forms the sides swap.
 - **Form, place, length and bar height** are kept per character. All four forms share one place and one size.
 - No close or pin button. The vitals [snap](../07_windows.md#snapping).
+- Feature pages: [Vitals](../../guide/features/vitals.md).
 
 ## Layout data
 

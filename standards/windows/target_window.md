@@ -58,6 +58,7 @@ The ground, stance picture and pack included, is never cut from parts or stretch
 - **Tooltips** after half a second: the gem's section name (`Shortcut Menu` for the fourth), `Use Selected Object`, `Examine Selected Object`, `Main Pack Window`.
 - Always drawn at full opacity. No pin or close button. Moves under the rule in [Moving and sizing](../07_windows.md#moving-and-sizing).
 - **Default place:** the right edge, 102 above the bottom: on the [Auxiliary Menu](auxiliary_menu.md).
+- Feature pages: [Target window](../../guide/features/target_window.md).
 
 ## Layout data
 

@@ -55,6 +55,7 @@ The same parts, with `Pay Maintenance` in place of `Buy House` and the upkeep's 
 - Click an item to select it. Double click it, or drag it out of the row, to take it out. Right click an item: `Examine`.
 - `Clear Item` takes the selected item out; `Clear List` takes all out.
 - `Buy House` or `Pay Maintenance` can be pressed only when the items given can pay and no split waits. Buying a landscape house, and paying the maintenance of another character's house, ask first ([Question windows](../07_windows.md#question-windows)).
+- Feature pages: [House, barber and chess](../../guide/features/house_barber_chess.md).
 
 ## Layout data
 

@@ -47,6 +47,7 @@ A compact window for one pack at a time: the main pack, or a side pack picked in
 - **`Rename Pack`.** A right click on the name opens it; it renames the shown pack. The name becomes a field 24 high, as wide as the room up to `Close` and at most 162. Enter keeps the name; Escape or a click elsewhere keeps the old one; an empty name goes back to the default; at most 24 characters. Showing another pack ends the rename.
 - **Slots.** Selection, dragging, tooltips and the item menu (with `Sort Pack`) act as on the [Backpack](backpack.md#behavior) page, with one selection for both. A Shift range runs along this window's slots only. See [Selection](../06_slots.md#selection) and [Dragging](../06_slots.md#dragging).
 - The wheel scrolls the slots by one row.
+- Feature pages: [Packs](../../guide/features/packs.md), [Inventory](../../guide/features/inventory.md), [Sort Pack](../../guide/features/sort_pack.md), [Protected items and packs](../../guide/features/protected_items.md).
 
 ## Layout data
 

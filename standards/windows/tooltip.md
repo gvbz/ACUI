@@ -40,6 +40,7 @@ Shortcut Menu slots use the titled form: the slot's name, then `Key: <key>` or `
 - **Closes** when the pointer leaves the part, and on any press. It takes no clicks.
 - **Progress text** at the pointer (`Moving Items: 4 of 23`) uses the same place and look; while it shows, no hover tooltip shows.
 - Gems, status signs, slots and the marks on the [Compass](compass.md) use this tooltip.
+- Feature pages: [Hover Descriptions](../../guide/features/hover_descriptions.md).
 
 ## Layout data
 

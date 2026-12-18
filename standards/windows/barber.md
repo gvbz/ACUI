@@ -45,6 +45,7 @@ Title `Barber`, Close only. Not sized.
 - Color spots: click one to choose it; a pointer marks the chosen spot. The dial's disk takes the chosen color. The shade handle in the dial sets the hair's or the skin's shade; eyes have no shade.
 - Rotate arrows: a press turns the head until pressed again. A drag on the preview turns it too. The wheel zooms out and in; zoomed out, the head plays its idle animation.
 - `Apply` sends the new look. `Cancel`, Close and Escape send the look unchanged, so the server ends the barber.
+- Feature pages: [House, barber and chess](../../guide/features/house_barber_chess.md).
 
 ## Layout data
 

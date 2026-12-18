@@ -63,6 +63,7 @@ Fellow blocks and table rows have no piece: a hovered row's ground is `#141416`,
 - The check boxes are character options: a click sets the option, and they follow the server.
 - `Send Tell` (an online friend) opens the chat input with a tell to that friend. `Remove` asks `Remove <name> from your friends?` (`Cancel`, `Remove`). `Add` waits while the field is empty; Enter adds; the field clears when the name is taken. At most 50 friends.
 - On `Squelch`, Enter squelches the character; both buttons wait while the field is empty; `Remove` does not ask. At most 50 entries.
+- Feature pages: [Main menu window](../../guide/features/main_menu_window.md).
 
 ## Layout data
 

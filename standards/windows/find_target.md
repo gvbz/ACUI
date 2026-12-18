@@ -64,6 +64,7 @@ The `Name` field at 54, from 16 to 12 left of the check box `Exact Name`, which 
 - Options act at once. `Detection Range`: 5 to 240 m by 5, 240 at first. `Alert Volume`: 0 to 100% by 5, 70% at first. `Watch for Targets`, `Chat Alert` (`Main Chat` at first) on; `Mark Targets in the World`, `Sound Alert` off. `Test` plays the sound with `Sound Alert` off too. The watch list and options are saved per character.
 - A target is new when it was not detected in the last 30 seconds. New targets of one look share one green chat line, `Target Detected: <Name> (<n> m)`, nearest three, then `, +<k> More`.
 - `Enable Find Target` off (Settings, Game Play) stops the watch, the alerts and the window.
+- Feature pages: [Find Target](../../guide/features/find_target.md).
 
 ## Layout data
 

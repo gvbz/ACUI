@@ -37,6 +37,7 @@ Title `Link Status`, Close only. Inside 330 by 291 (outside 338 by 339). Not siz
 - **While open,** the client asks the server for a ping at once and then every 5 seconds. Loss and ping update as answers come.
 - The link sign's colors and their limits: [Status bar](status_bar.md).
 - No Pin. It [snaps](../07_windows.md#snapping). Opens at the right edge of the screen, halfway down. Escape closes it ([Stacking and Escape](../07_windows.md#stacking-and-escape)).
+- Feature pages: [Status bar](../../guide/features/status_bar.md).
 
 ## Layout data
 

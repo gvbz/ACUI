@@ -42,6 +42,7 @@ The warning line reads `Warning: items in this panel will be destroyed.`, with `
 - Click an item to select it. Double click it, or drag it out of the window, to take it out.
 - Right click an item: `Examine`.
 - `Salvage` salvages everything in the row. Results arrive as chat lines.
+- Feature pages: [Vendor, trade, salvage, loot and examine](../../guide/features/vendor_trade_loot.md).
 
 ## Layout data
 

@@ -64,6 +64,7 @@ Each page has the section's content area: 840 by 582 (the page body less 16 on e
 - Journal: saved as typed, per character and server, on the player's computer. `New` adds a page; `Delete` asks first. The gems move the selected page and are disabled at the ends of the list. `Search` filters by title, label and notes; `Reset` clears it. `Record` writes the character's coordinates into `Location`. Limits: `Title` 32 characters, `Label` 16, `Location` 16, `Notes` 2048. The table heads do not sort.
 - Books: the carried books and notes, main pack first, then each side pack. Using a book, carried or in the world, shows it on a Books page (opening one when none is open). A book not carried is in the list while open and is read only. When no Books page is left, the book closes. A writable page: typing stops at the page's limit; the page is sent when the text area loses the keyboard. `New Page` adds a page; `Delete Page` asks first.
 - `Author` shows `Unknown` when the book has none. A name too long for the row is cut with an ellipsis and shown whole in a [tooltip](../08_menus_and_tooltips.md#tooltips).
+- Feature pages: [Main menu window](../../guide/features/main_menu_window.md).
 
 ## Layout data
 

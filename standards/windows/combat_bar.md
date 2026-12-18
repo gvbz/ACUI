@@ -55,6 +55,7 @@ Bar pictures are as long as the longest bar. A shorter bar takes the picture's l
 - **Jump meter** shows while jump is held and fills with the charge. With `Advanced Combat Interface` on it also shows the power bar pictures, with `Power` or `Accuracy`, while an attack charges.
 - **Width:** both are sized by their left and right edges only. Width is kept per character.
 - No pin or close button. Both move under the rule in [Moving and sizing](../07_windows.md#moving-and-sizing) and [snap](../07_windows.md#snapping); in the default layouts the combat bar sits on the [Shortcut Menu](shortcut_menu.md) and the jump meter on the combat bar.
+- Feature pages: [Combat bar and jump meter](../../guide/features/combat_bar_and_jump_meter.md).
 
 ## Layout data
 

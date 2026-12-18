@@ -37,6 +37,7 @@ The window sits in the middle of the screen at the current [Interface Scale](../
 - Questions with a title, among others: `Log Off` (`Ok`, `Cancel`), `Give All` (`Give`, `Cancel`), `Drop Items` (`Drop Multiple Items?`, `Drop`, `Cancel`), `Train Skill`, `Abandon Contract`, `Delete Page`, `Remove Spell`.
 - Questions without a title: `Defaults` on a Settings page (`Set every option on this page to its default?`, `Defaults` and `Cancel`), Autopack `Clear All` (`Clear all rules?`, `Clear All` and `Cancel`), Global Inventory `Remove` (`Remove <Name>'s Saved Items?`, `Remove` and `Cancel`), and the server's confirmations (`Yes` and `No`) and messages (`OK`).
 - A name in the text is drawn in the name color ([Text](../02_colors.md#text)).
+- Feature pages: [Vendor, trade, salvage, loot and examine](../../guide/features/vendor_trade_loot.md), [House, barber and chess](../../guide/features/house_barber_chess.md).
 
 ## Layout data
 

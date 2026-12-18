@@ -68,6 +68,7 @@ One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 
 - Of the Settings pages only `Config` makes the window taller, by its bottom edge; its scroll box grows and `Defaults` stays on the bottom line.
 - `Character` options are kept by the server per character, sent at the click. Every other page is saved per computer.
 - Keybinds: a click on a key cell shows `Press a Key` in the cell's held look and takes the next key; Escape cancels, Backspace clears. A key already in use asks whether to move it. A click on a row selects it. Game keys and clicks in the world do nothing while the page is shown. `Load File...` and `Save As...` ask in a question window with a drop-down or a field.
+- Feature pages: [Settings and keys](../../guide/features/settings_and_keys.md).
 
 ## Layout data
 

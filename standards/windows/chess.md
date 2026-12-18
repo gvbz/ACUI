@@ -40,6 +40,7 @@ Title `Chess`, Close only. Not sized. Two heights: in a game, and not in one.
 - `Resign` asks first ([Question windows](../07_windows.md#question-windows)).
 - `Stalemate` offers a draw; while the offer stands the button reads `Retract` and takes it back.
 - Close or Escape closes the window; the game goes on. The status bar's `Chess` sign, lit during a game, opens it again.
+- Feature pages: [House, barber and chess](../../guide/features/house_barber_chess.md).
 
 ## Layout data
 

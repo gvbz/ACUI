@@ -48,6 +48,7 @@ The numbers are text, not pieces.
 - **A bar appears** on the first attack sent at a monster. It goes at death, when the monster leaves view or passes 50 m, and 15 seconds after the last attack or health change. A new attack shows it again. Regeneration keeps it up.
 - **Numbers follow the monster.** From its death they stay where it stood until they fade. A monster killed by its first hit shows the number where it stood.
 - Neither takes a click. [Hide UI](../07_windows.md#hide-ui) hides both.
+- Feature pages: [Scrolling Combat Text and health bars](../../guide/features/scrolling_combat_text.md).
 
 ## Layout data
 

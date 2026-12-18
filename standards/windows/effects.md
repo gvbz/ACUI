@@ -41,6 +41,7 @@ Title `Beneficial Spells in Effect` or `Harmful Spells in Effect`, Close only. I
 - **Resting** on a row shows the spell's [hover card](hover_card.md).
 - **Sizing:** from the bottom edge only. The list takes the extra height; the line and the description move with the bottom.
 - No Pin. It [snaps](../07_windows.md#snapping). Opens at the right edge of the screen, halfway down. Escape closes it ([Stacking and Escape](../07_windows.md#stacking-and-escape)).
+- Feature pages: [Status bar](../../guide/features/status_bar.md).
 
 ## Layout data
 

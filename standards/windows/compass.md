@@ -52,6 +52,7 @@ Only the map changes with the ring's size. The ring, letters, plates, arrows and
 - **`Rotate Compass with Character`** (Settings): the map and letters turn with the character. Off: north stays up. The gems never turn.
 - **Indoors:** the dungeon's outline instead of the land.
 - **No destination:** no arrow, no distance. A destination that cannot be pointed to: the arrow drawn not available, no distance.
+- Feature pages: [Compass and Remote Arrow](../../guide/features/compass.md), [Find Target](../../guide/features/find_target.md).
 
 ## Layout data
 

@@ -42,6 +42,7 @@ The title line follows [Gems on a title line](../05_controls.md#gems-on-a-title-
 - While the page has the keyboard, no game key or interface key fires. Escape first leaves the page; a second Escape closes the window.
 - Page size: Interface Scale times the page's own size, 125% at first. Ctrl and the wheel, Ctrl and plus or minus change it from 75 to 200%; Ctrl+0 sets it back. Saved per computer.
 - Over the page the pointer stays the game's regular cursor.
+- Feature pages: [Wiki window](../../guide/features/wiki_window.md).
 
 ## Layout data
 

@@ -63,6 +63,7 @@ Heading `Function Type` at 50; 14 cells of 40 at 80 across the 572; the chosen f
 - **Buttons not available** when they cannot act. `Add Selected Item` takes the one item selected in the Backpack; `Add Selected Spell`, the spell selected in the Spellbook.
 - An ordinary window: blocks nothing, moved by its tab row, not sized, no Pin, [snaps](../07_windows.md#snapping). Escape or Close is `Cancel`. Its place is kept.
 - **Page lock:** while it is open the Shortcut Menu's page cannot change; `Save` writes to the slot it was opened for.
+- Feature pages: [Macros and functions](../../guide/features/macros_and_functions.md), [Auto Buff](../../guide/features/auto_buff.md), [Recovery](../../guide/features/recovery.md), [Summon](../../guide/features/summon.md), [Element Changer](../../guide/features/element_changer.md).
 
 ## Layout data
 

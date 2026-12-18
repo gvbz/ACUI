@@ -10,6 +10,7 @@ ACUI holds the assets, standards and implementation guide for AC++, the revamped
 - **A font** in `fonts/`: Quattrocento, under the SIL Open Font License.
 - **A sound** in `sounds/`.
 - **The standards** in `standards/`: the rules, and a page for each window.
+- **The feature pages** in `guide/features/`: what each feature does, and the exact rules a client follows to behave the same.
 
 ## What you do not get
 

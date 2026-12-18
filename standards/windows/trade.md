@@ -46,6 +46,7 @@ No title bar. Not sized. The inside is exactly two rows of 11 whole slots wide a
 - Your arrow is a button: press it to accept, press it again to take the accept back. It does nothing while both sides are empty. The other player's arrow only shows their state.
 - `Clear All` empties both sides.
 - Click an item to select it. Right click an item: `Examine`.
+- Feature pages: [Vendor, trade, salvage, loot and examine](../../guide/features/vendor_trade_loot.md).
 
 ## Layout data
 

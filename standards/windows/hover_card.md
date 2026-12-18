@@ -57,6 +57,7 @@ The border, rules, plates and bars are drawn by the client.
 - **`Enchantments` window:** title bold 17 gold, `<n> active` at the right; each enchantment's name in 15 `#82B0FF`, its effect line in 14 muted (`Mana conversion +80%`).
 - Releasing Shift closes the second window, and the card unless the pointer rests on its slot. A held card also closes when the game loses focus or its slot or item goes.
 - **To turn off:** `Hover Descriptions` on Settings, Game Play (on by default). Item slots then show a small name tooltip.
+- Feature pages: [Hover Descriptions](../../guide/features/hover_descriptions.md).
 
 ## Layout data
 

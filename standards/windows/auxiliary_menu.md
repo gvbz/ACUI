@@ -37,6 +37,7 @@ Slots 1 to 8 are the top row, 9 to 16 the bottom row. Key labels and counts are 
 - **Shown** while `Show Auxiliary Shortcut Menu` is on (Settings, Game Play, `Shortcut Menu Options`; on at first).
 - **Ground opacity** follows `Shortcut Menu Opacity`.
 - **Default place:** the bottom right corner. The [target window](target_window.md) sits on it.
+- Feature pages: [Auxiliary Menu](../../guide/features/auxiliary_menu.md).
 
 ## Layout data
 

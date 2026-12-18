@@ -60,6 +60,7 @@ All kinds share one width and one height. The text keeps 12 from the frame at th
 - Only the bottom edge sizes it. The height is kept for every kind and saved. Close button only, no pin. It snaps ([Moving and sizing](../07_windows.md#moving-and-sizing), [Snapping](../07_windows.md#snapping)).
 - First opens at the right of the screen.
 - Inscription: a click in the area starts writing, up to 300 characters. Enter starts a new line. Ctrl+Enter, Tab or a click elsewhere saves; Escape cancels and puts the old text back. `<Inscribe Here>` shows in an empty area the player may write in.
+- Feature pages: [Vendor, trade, salvage, loot and examine](../../guide/features/vendor_trade_loot.md).
 
 ## Layout data
 

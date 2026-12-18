@@ -63,6 +63,7 @@ Rows count from the bottom: the bottom row is `Row 1`.
 - **A running macro:** its slot pulses in #3CC850 between 10% and 30% every 2 seconds. A press on the slot or its key stops it.
 - **Options** in `Shortcut Menu Options` on Settings, Game Play: `Shortcut Menu Rows` (3 at first), `Shortcut Menu Opacity` (20% to 100%, 75% at first; the ground only), `Show Target Effect Timers`, `Show Key Labels`, `Hide Blank Slots`, `Disable Dragging`, `Cooldown Timers`, `Shortcut Range Indicator`.
 - Not sizable. Slots, page, scale, pin and shown state are kept per character and server.
+- Feature pages: [Shortcut Menu](../../guide/features/shortcut_menu.md), [Macros and functions](../../guide/features/macros_and_functions.md), [Element Changer](../../guide/features/element_changer.md), [Missile weapons and ammunition](../../guide/features/missile_weapons_and_ammunition.md), [Auto Buff](../../guide/features/auto_buff.md), [Recovery](../../guide/features/recovery.md), [Summon](../../guide/features/summon.md), [Out-of-range shading](../../guide/features/out_of_range_shading.md).
 
 ## Layout data
 

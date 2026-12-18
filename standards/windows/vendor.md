@@ -56,6 +56,7 @@ No title bar: the tab row is the window's head and moves it. The inside is exact
 - Drag items from the Backpack page, a pack window or the main pack's window onto the window: they go on the `Selling` list; nothing is sold yet. Several items or a whole pack go in at once; protected items in a pack stay out.
 - `Buying`: `Buy` or a double click buys the selected row's whole amount; `Buy All` buys the list. To change an amount, take the row out and add the item again. `Buy` with an item selected that is not on the list shows `That item is not in the buying list.` in the first line's place.
 - `Selling`: `Sell` sells the selected row; `Sell All` sells the list. A double click, or a drag of a row out of the window, takes it off the list.
+- Feature pages: [Vendor, trade, salvage, loot and examine](../../guide/features/vendor_trade_loot.md).
 
 ## Layout data
 
