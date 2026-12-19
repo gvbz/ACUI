@@ -1,6 +1,6 @@
 # Global Inventory
 
-![The Global Inventory tab: the filter row, the category check boxes with Doubles and Worn, and the item table sorted by Info](../images/global_inventory.png)
+![The Global Inventory tab: the filter row, the category check boxes with Doubles and Worn, and the item table sorted by Character](../images/global_inventory.png)
 
 Searches the saved items of every character on the current server, with their appraised details. The client keeps a store of each character's items as the character plays.
 
@@ -47,7 +47,7 @@ Two check boxes at 57 and 91, `Appraise Items Automatically` and `Search Contain
 - Opened and closed by the pyreal gem on the Backpack page (lit while open) and the key command `Global Inventory` (no key at first). Moved by its tab row; it snaps; Escape closes it. Place, size and last tab are saved per computer.
 - One category at a time; a check box takes a click on its box or its text. `Doubles` lists items with a doubled cantrip, `Worn` adds worn items.
 - `Filter`: every word must match; `"quoted words"` match as a phrase; `word*2` needs the word twice. `Reset` clears the filter, the boxes and the sort. Filter, boxes and sort are saved per computer.
-- A click on a head sorts, again reverses; while weapons are listed, `Info` cycles its values.
+- Sorted by `Character`, A to Z, at first and after `Reset`. A click on a head sorts, again reverses; while weapons are listed, `Info` cycles its values.
 - `Character` reads `<Name>`, `<Name> (worn)` or `<Name> (<storage>)`. A row without saved details is drawn in `#7D7A73`.
 - Hovering a row shows the item's [hover card](../08_menus_and_tooltips.md#hover-card), for any character's item. A click on a row selects it and puts the item's description in chat; an item this character carries is also selected on the Backpack page and in the world.
 - `Export JSON` writes the shown list to a file and names it in chat.

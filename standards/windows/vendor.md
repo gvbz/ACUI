@@ -50,7 +50,7 @@ No title bar: the tab row is the window's head and moves it. The inside is exact
 
 ## Behavior
 
-- Opens when the player uses a vendor, closes with it; Close or Escape closes it and tells the server. Opens at the middle of the screen, low. It snaps.
+- Opens when the player uses a vendor, closes with it; Close or Escape closes it and tells the server. It also closes when the character leaves the vendor's use range. Opens at the middle of the screen, low. It snaps.
 - Right click an item on any tab: `Examine`. The wheel over the slot box scrolls three slots a notch.
 - `Items`: click an item to select it and show its price. Only a click on an item sold in quantity opens the amount box; `Buy`, `Add to List` or a double click (which buys) use its amount and close it.
 - Drag items from the Backpack page, a pack window or the main pack's window onto the window: they go on the `Selling` list; nothing is sold yet. Several items or a whole pack go in at once; protected items in a pack stay out.

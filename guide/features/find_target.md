@@ -100,6 +100,7 @@ First-seen time: when an object first appears in a build. Objects already there 
 ### Clicks on rows
 
 - A left click on a `Nearby` or `Detected` row selects that object in the world and sets the place where it is now as the destination, under its name. The destination does not follow the object. There is no right-click menu.
+- The object stays selected past the distance where others are dropped. See [Far selections](target_window.md#far-selections).
 
 ## What it needs from the client
 

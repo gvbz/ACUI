@@ -29,13 +29,13 @@ Outside a fellowship, a column 306 wide at x 28: `You do not belong to a fellows
 
 ### Friends
 
-![Friends page: the Friend and Status table, the selected friend with Send Tell and Remove, Add a Friend](../images/community_friends.png)
+![Friends page: the Friend and Status table with a selected and a hovered row, the selected friend with Send Tell and Remove, Add a Friend](../images/community_friends.png)
 
 Table `Friend`, `Status`: online friends first, then by name; an online name in `#F9F9F3` with `Online` in `#79D279`, an offline name and `Offline` in `#A8A49A`. Right: the selected friend's name as a heading with `Send Tell` and `Remove`; `Add a Friend`, with `Friend Name` over a field 172 wide and the low button `Add`, 96 wide, 8 after it; `Appear Offline` 20 under the field.
 
 ### Squelch
 
-![Squelch page: the Squelch and Type table, the selected entry with Remove, the Character field and both squelch buttons](../images/community_squelch.png)
+![Squelch page: the Squelch and Type table with a selected and a hovered row, the selected entry with Remove, the Character field and both squelch buttons](../images/community_squelch.png)
 
 Table `Squelch`, `Type` (`Character` or `Account`), by name. Right: the selected entry's name as a heading with `Remove`; `Squelch`, with `Character` over a field 276 wide; `Squelch Character` and `Squelch Account` across the column, 40 apart.
 
@@ -53,7 +53,7 @@ Table `Squelch`, `Type` (`Character` or `Account`), by name. Right: the selected
 | `meter_vital_sm_health`, `meter_vital_sm_stamina`, `meter_vital_sm_mana` | Fellows' vitals bars, the full piece cut at the share |
 | `scroll_track`, `scroll_cap_up`, `scroll_cap_down`, `scroll_thumb`, `scroll_thumb_ridges` | Scrollbar, shown only when the list is longer than its box |
 
-Fellow blocks and table rows have no piece: a hovered row's ground is `#141416`, a selected one's `#1F1F22`; the table ground is `#070708`, its head text `#CAB06D`.
+Fellow blocks and table rows have no piece: a hovered row's ground is `#261E13`, a selected one's `#41321A`; the table ground is `#070708`, its head text `#CAB06D`.
 
 ## Behavior
 

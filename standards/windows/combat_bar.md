@@ -50,7 +50,7 @@ Bar pictures are as long as the longest bar. A shorter bar takes the picture's l
 
 - **Shown** in melee and missile combat while the character option `Advanced Combat Interface` is off. Not in peace or magic mode.
 - **Mark:** a click or a drag on the power bar sets it; a press on the mark keeps the point where it was taken.
-- **Height buttons:** press and hold to charge an attack at that height; release anywhere to attack.
+- **Height buttons:** press and hold to charge an attack at that height; release anywhere to attack. Without a valid target, chat says so and no attack goes.
 - **Switches** set the character options of the same names. Tooltips after half a second.
 - **Jump meter** shows while jump is held and fills with the charge. With `Advanced Combat Interface` on it also shows the power bar pictures, with `Power` or `Accuracy`, while an attack charges.
 - **Width:** both are sized by their left and right edges only. Width is kept per character.

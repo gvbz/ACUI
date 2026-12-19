@@ -26,7 +26,7 @@ Inside the body, leave 16 on all four sides. Lay everything out in whole pixels.
 
 ## 6. The list
 
-`list_box` as a nine-slice for the box. Rows are `row`, 32 high, with `body` text centered on its capitals. Add the scrollbar only when the rows do not fit.
+`list_box` as a nine-slice for the box. Rows are `row_ready`, `row_hover`, `row_held` and `row_selected`, 32 high, with `body` text centered on its capitals. Add the scrollbar only when the rows do not fit.
 
 ## 7. The buttons
 
@@ -47,6 +47,6 @@ Run every size through the rule of section 4 and pick the set. Check the window 
 ## Variations
 
 - **Thin-border window** (chat, pack window, target window): no frame and no title bar. Draw the 1 px line in `thin_line` with a 1 px dark edge outside it, and round the outer corners at 2 px. `tokens.json` gives the mix for the corner pixels under `frame.thin_border.corner_mix`.
-- **Tabs in the title line:** `tab_section` pieces in place of the title, placed as on the main menu window.
+- **Tabs in the title line:** `tab_section_ready`, `tab_section_hover`, `tab_section_held` and `tab_section_selected` in place of the title, placed as on the main menu window.
 - **Pinned:** hide the head and buttons and leave the content where it was. Do not move the ground.
 - **Sizable:** only on the edges the window's page in the standards allows. Slot windows size by whole slots.

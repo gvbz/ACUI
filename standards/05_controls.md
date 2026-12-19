@@ -54,11 +54,11 @@ Round gold buttons with a sign on them.
 
 ## Check box, radio button, toggle
 
-`check` and `radio` are 20; `toggle` is 40 by 22. States: off, off hover, off held, on, on hover, on held, disabled off, disabled on. A check box with a text takes a click on its box and on its text.
+The `check` and `radio` families are 20; the `toggle` family is 40 by 22. States: off, off hover, off held, on, on hover, on held, disabled off, disabled on. A check box with a text takes a click on its box and on its text.
 
 ## Drop-down
 
-`drop` (or `drop_green`) is the face, with its arrow drawn in: ready, hover, held, open. The list is `drop_list` (or `drop_green_list`) with `drop_row` (or `drop_green_row`) rows, 28 high: ready, hover, held, selected. The green look is used by the Books page's lists and the vendor's category list.
+The face is `drop_ready`, `drop_hover`, `drop_held` or `drop_open`, with its arrow drawn in. The list is `drop_list`, with rows 28 high: `drop_row_ready`, `drop_row_hover`, `drop_row_held`, `drop_row_selected`. The green pieces have the same names with `drop_green` for `drop`. The green look is used by the Books page's lists and the vendor's category list.
 
 ## Text input
 
@@ -72,7 +72,7 @@ Round gold buttons with a sign on them.
 
 Two kinds, each 14 wide with 14 arrows, upright and lying:
 
-| Kind | Pieces | Used by |
+| Kind | Piece families | Used by |
 |---|---|---|
 | Standard: gold handle, blue track | `scroll_track`, `scroll_thumb`, `scroll_cap_up`, `scroll_cap_down` (and `hscroll_*`) | Every page of the main menu window, and everything not listed below |
 | Chain: blue handle on a gold chain | `scroll_chain_track_tile`, `scroll_chain_thumb`, `scroll_chain_cap_*` (and `hscroll_chain_*`) | Main pack's window; loot, vendor and trade item rows; salvage; examine and its inscription area; effects; chat windows |
@@ -84,7 +84,7 @@ Two kinds, each 14 wide with 14 arrows, upright and lying:
 
 ## Lists and tables
 
-- A list row is `row`, 32 high: ready, hover, held, selected. A selected row's ground runs under the scrollbar's place when no bar shows.
+- A list row is 32 high: `row_ready`, `row_hover`, `row_held`, `row_selected`. A selected row's ground runs under the scrollbar's place when no bar shows.
 - A table has no ground behind its head row. The line under the head row is a thin line, the full width of the table.
 - Boxes: `list_box` for a list, `inset` for a sunk area.
 

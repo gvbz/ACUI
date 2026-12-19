@@ -49,7 +49,7 @@ The same parts, with `Pay Maintenance` in place of `Buy House` and the upkeep's 
 ## Behavior
 
 - Opens when the player uses the crystal. Tabs `Buy` and `Maintenance`. A tab change waits while a split waits or a question is open.
-- Closes on Close, Escape, walking out of range, a [Vendor](vendor.md), [Loot](loot.md), [Trade](trade.md) or [Salvage](salvage.md) window opening, or the server's own close. Mouse look ends when it opens ([Mouse look](../07_windows.md#mouse-look)).
+- Closes on Close, Escape, walking more than 9 m away, a [Vendor](vendor.md), [Loot](loot.md), [Trade](trade.md) or [Salvage](salvage.md) window opening, or the server's own close. Mouse look ends when it opens ([Mouse look](../07_windows.md#mouse-look)).
 - Opens at the middle of the screen, low. It snaps.
 - Drag items from the Backpack page, a pack window or the main pack's window onto the window to give them: one item, several, part of a stack (the split box), or a whole pack, whose protected items stay out.
 - Click an item to select it. Double click it, or drag it out of the row, to take it out. Right click an item: `Examine`.

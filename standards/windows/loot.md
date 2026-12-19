@@ -39,7 +39,7 @@ No title bar: the top row takes its place, with Close at its right. Sizes are in
 
 ## Behavior
 
-- Opens when the player opens a corpse or chest. Closes on Close, Escape, or any way the game closes it; the server is told on every close. Mouse look ends while it is open ([Mouse look](../07_windows.md#mouse-look)).
+- Opens when the player opens a corpse or chest. Closes on Close, Escape, leaving the corpse's or chest's use range, or any other way the game closes it; the server is told on every close. Mouse look ends while it is open ([Mouse look](../07_windows.md#mouse-look)).
 - Opens at the middle of the screen, low. It snaps.
 - The left and right edges size it, by whole slots of 42 and never narrower than it opens. Each slot wider shows one more pack place.
 - Click the container's slot or a pack place to show that pack's items.

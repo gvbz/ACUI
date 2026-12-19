@@ -1,6 +1,6 @@
 # Quests
 
-![Quests section, Contracts page: the contract list at the left, the selected contract's details and Abandon at the right](../images/contracts.png)
+![Quests section, Contracts page: the contract list at the left with a selected and a hovered row, the selected contract's details and Abandon at the right](../images/contracts.png)
 
 Three pages of the main menu window: the character's contracts, a journal of the player's own notes, and the books and notes the character carries. Frame and tabs: [main_menu_window.md](main_menu_window.md).
 
@@ -12,7 +12,7 @@ Each page has the section's content area: 840 by 582 (the page body less 16 on e
 
 | Part | Size and place |
 |---|---|
-| Table | 496 by 582 at the top left; head and rows 29 high; `Status` column 191 wide at the right; ground `#070708`, hovered row `#141416`, selected row `#1F1F22` |
+| Table | 496 by 582 at the top left; head and rows 29 high; `Status` column 191 wide at the right; ground `#070708`, hovered row `#261E13`, selected row `#41321A` |
 | Details column | 320 wide at the right, 24 from the table; the `Contract` row at 18, the name bold in `#F6EAB3`, right-aligned in a column of 210; a long name wraps and moves the rows under it down |
 | Value rows | `Status`, `Contact`, `Contact Location`, `Quest Area`, `Timing`, 28 each, from 46 |
 | Description | 13.5 under the rows, 12 in, wrapped at 296, cut at the page's foot; `Abandon` at the right edge, 22.5 under it |
@@ -30,7 +30,7 @@ Each page has the section's content area: 840 by 582 (the page body less 16 on e
 | `Notes` | text area 516 by 425, padding 12 by 10 |
 | Bottom row, right | `Location` field (412), `Record` at the right edge |
 
-![Journal page with an empty page selected](../images/journal.png)
+![Journal page: the Pages table with a selected and a hovered row, the selected page's fields at the right](../images/journal.png)
 
 ### Books
 
@@ -62,7 +62,7 @@ Each page has the section's content area: 840 by 582 (the page body less 16 on e
 - Opens from the `Quests` section tab. There is no target window gem and no default key; each page has a command in the keybind group `Main Menu`.
 - Contracts: the first contract is selected when the page opens. Click `Contract` or `Status` to sort; click it again to reverse. A coordinate link sets the destination and centers the [Map page](world.md) on it, without opening it. `Abandon` asks first in a [question window](../07_windows.md#question-windows) (`Abandon Contract`).
 - Journal: saved as typed, per character and server, on the player's computer. `New` adds a page; `Delete` asks first. The gems move the selected page and are disabled at the ends of the list. `Search` filters by title, label and notes; `Reset` clears it. `Record` writes the character's coordinates into `Location`. Limits: `Title` 32 characters, `Label` 16, `Location` 16, `Notes` 2048. The table heads do not sort.
-- Books: the carried books and notes, main pack first, then each side pack. Using a book, carried or in the world, shows it on a Books page (opening one when none is open). A book not carried is in the list while open and is read only. When no Books page is left, the book closes. A writable page: typing stops at the page's limit; the page is sent when the text area loses the keyboard. `New Page` adds a page; `Delete Page` asks first.
+- Books: the carried books and notes, main pack first, then each side pack. Using a book, carried or in the world, shows it on a Books page (opening one when none is open). A book not carried is in the list while open and is read only; walking away from it does not close it. When no Books page is left, the book closes. A writable page: typing stops at the page's limit; the page is sent when the text area loses the keyboard. `New Page` adds a page; `Delete Page` asks first.
 - `Author` shows `Unknown` when the book has none. A name too long for the row is cut with an ellipsis and shown whole in a [tooltip](../08_menus_and_tooltips.md#tooltips).
 - Feature pages: [Main menu window](../../guide/features/main_menu_window.md).
 

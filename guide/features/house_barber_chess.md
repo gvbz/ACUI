@@ -30,7 +30,7 @@ AC++ gives the player's house a page of its own in the `World` section, draws th
 
 ### The House window (the covenant crystal)
 
-- Opens when the player uses a house's crystal and the client opens its house offer; closes with it: Close, Escape, walking out of range, a vendor, loot, trade or salvage window opening, or the server's own close. Mouse look ends when it opens, as for the [vendor and trade windows](vendor_trade_loot.md).
+- Opens when the player uses a house's crystal and the client opens its house offer; closes with it: Close, Escape, walking more than 9 m from the crystal, a vendor, loot, trade or salvage window opening, or the server's own close. Mouse look ends when it opens, as for the [vendor and trade windows](vendor_trade_loot.md).
 - Tabs `Buy` and `Maintenance`. A tab change is not taken while a stack split waits or the house question is open.
 - The text, right-aligned: `Owner:` and the owner's name in green, or `None` in grey. A name too long for the room is cut with an ellipsis, and the whole line shows in a tooltip over it. Then one line per requirement of the tab: given / required and the name (singular for one, else plural). Given is what is already paid plus what lies in the row, at most the requirement; green (#79D279) when it reaches it, yellow (#E6C85A) when short. Numbers have thousands separators.
 - The window grows 22 design pixels for each text line past three.

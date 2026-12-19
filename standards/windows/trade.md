@@ -40,7 +40,7 @@ No title bar. Not sized. The inside is exactly two rows of 11 whole slots wide a
 
 ## Behavior
 
-- Opens when a trade starts. Close ends the trade ([Stacking and Escape](../07_windows.md#stacking-and-escape)). Opens at the middle of the screen, low. It snaps.
+- Opens when a trade starts. Close ends the trade ([Stacking and Escape](../07_windows.md#stacking-and-escape)), and so does moving more than 5 m from the other player. Opens at the middle of the screen, low. It snaps.
 - Drag items from the Backpack page, a pack window or the main pack's window onto the window to offer them. Several items or a whole pack go in, one item at a time; protected items in a pack stay out.
 - Offered items show the game's offered mark in the Backpack and cannot be moved; the game's message says so.
 - Your arrow is a button: press it to accept, press it again to take the accept back. It does nothing while both sides are empty. The other player's arrow only shows their state.

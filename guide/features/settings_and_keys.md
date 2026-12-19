@@ -65,6 +65,8 @@ On `Game Play`, in this order. Each acts at once and is kept per computer.
 - When a whole set is applied (switching AC++ on, `Defaults`, `Load File...`), an Auxiliary Menu shortcut key that a Shortcut Menu slot also has is cleared from the shortcut.
 - The AC++ set never changes the game's own set. AC++ removes some of the game's commands from its set: the spell bar commands, the game's panel keys it replaces, World Panel, and the client's own Show / Hide Interface (its Alt+Z is blocked and does nothing).
 
+- **`Use Closest Unopened Corpse` and `Use Next Unopened Corpse`,** in the group `UI`, select a corpse within 75 m (25 m indoors) that has not been opened yet, and use it. The closest one is the nearest to the character. The next one is the next farther than the selected object; after the farthest comes the nearest, and with nothing selected the farthest comes first. With every corpse opened, a corpse still selected is used again.
+
 ### Default keys
 
 The AC++ default set. Every command not listed has no key, and no gamepad button is set.
@@ -97,7 +99,7 @@ The AC++ default set. Every command not listed has no key, and no gamepad button
 | | `Next Page`; `Previous Page` | Mouse button 5; mouse button 4 (the thumb buttons) |
 | | `Shortcut 1` to `Shortcut 8`; Shortcut 9 to Shortcut 16 | F1 to F8; F1 to F8 with C held |
 
-No default key: `Toggle Shortcut Menu`, `Wiki Window`, `Autopack`, `Global Inventory`, Chat Window 1 to Chat Window 4, the other main menu page commands, and the rest of the game's commands.
+No default key: `Toggle Shortcut Menu`, `Wiki Window`, `Autopack`, `Global Inventory`, `Use Closest Unopened Corpse`, `Use Next Unopened Corpse`, Chat Window 1 to Chat Window 4, the other main menu page commands, and the rest of the game's commands.
 
 ## What it needs from the client
 

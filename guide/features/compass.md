@@ -24,7 +24,7 @@ The Compass is a round map that follows the character, with the creatures, playe
 ### Marks
 
 - The list of marked objects is made again every 0.1 seconds; each mark's place follows its object every frame.
-- An object is marked by the game's radar rule: not the character, not dying, with a known place, not inside a container, not wielded and not attached to another object; not hidden, cloaked or marked hidden from the interface; its radar behavior is not "never". It is then shown if its radar behavior is "always", "movement" or "attacking"; with no behavior set, if it is a player, a creature, a portal, a lifestone or a bind stone, or has a radar color of its own.
+- An object is marked by the game's radar rule: not the character, not dying, with a known place, not inside a container, not wielded and not attached to another object; not hidden, cloaked or marked hidden from the interface; and with a radar behavior from the server: "always", "movement" or "attacking". An object whose behavior is "never", or that has none, is not marked, whatever it is.
 - There is no range limit and no cap; a mark is drawn only while it lies inside the disc (4 design pixels in from its edge).
 - Shape, as the game's radar: fellowship leader, other fellowship member, same monarch, a player who shares the character's player killer or PK-lite status, everyone else; in that order of preference. The selected object uses the selected form of its shape. Colors are the radar's.
 - An object 5 m or more above or below the character is drawn at 65% of each sRGB value.
@@ -44,6 +44,7 @@ The Compass is a round map that follows the character, with the creatures, playe
 | Drag on the ring's band | Sizes the Compass, when it may be moved now (see below) |
 | Drag anywhere else | Moves the Compass, when it may be moved now |
 
+- **Far objects:** an object selected by a click on a mark stays selected past the distance where others are dropped. See [Far selections](target_window.md#far-selections).
 - **May be moved now:** with the interface unlocked, a plain drag; locked, only while the Quick-show key (Left Control) is held. Same rule as other windows: [Moving and sizing](../../standards/07_windows.md#moving-and-sizing).
 - **Sizing:** the band is the ring from the map's edge out to 2 design pixels past the ring. The ring's edge follows the pointer: its radius grows or shrinks by as much as the pointer's distance from the middle does, in whole pixels, held to 248 to 500 design pixels across. The ring's middle stays in place. The size is saved when the drag ends. If the key is let go or the interface is locked during the drag, it ends there.
 

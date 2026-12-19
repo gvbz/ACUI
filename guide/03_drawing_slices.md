@@ -37,7 +37,7 @@ bottom|  BL  |   B    |  BR  |
 
 Do not scale the corners. If the target is smaller than the two margins together, the two fixed parts meet in the middle: each takes half the target.
 
-Art that sits in a stretched middle is never stretched with the box. `menu_arrow` is its own piece, drawn in the row's right margin. The arrow of a `drop` face is in the picture: when the face is taller or shorter than the picture, add or take away rows above and below the arrow, never through it. `rule` and `slider_track` keep the height of their art, centered in their box, and stretch only along their length.
+Art that sits in a stretched middle is never stretched with the box. `menu_arrow` is its own piece, drawn in the row's right margin. The arrow of a drop-down face (`drop_ready` and its other looks) is in the picture: when the face is taller or shorter than the picture, add or take away rows above and below the arrow, never through it. `rule` and `slider_track` keep the height of their art, centered in their box, and stretch only along their length.
 
 ## Whole
 

@@ -2,7 +2,7 @@
 
 ## Right-click menus
 
-`menu_frame` with `menu_row` rows, 28 high: ready, hover, held. `menu_green_frame` and `menu_green_row` are a green version; no menu uses it at present. `menu_arrow` marks a row with a submenu and is drawn whole.
+`menu_frame` with rows 28 high: `menu_row_ready`, `menu_row_hover`, `menu_row_held`. `menu_green_frame` and the `menu_green_row` family are a green version; no menu uses it at present. `menu_arrow` marks a row with a submenu and is drawn whole.
 
 - A row that does not apply is not shown.
 - A submenu opens to the left when there is no room on the right.

@@ -31,7 +31,7 @@ The combat bar shows in melee and missile combat. It sets how hard (melee) or ho
 | On | The charge |
 
 - The attack is sent when the charge reaches the power to send and the server reports no attack in progress. A quick click therefore attacks at the mark: the bar keeps filling to the mark after the release, then the attack goes.
-- The request carries the selected object as the target, the height and the power.
+- The request carries the target, the height and the power. The target is the selected object, or the creature or player it is attached to, as a weapon in their hand.
 - **Current height:** the button of the last height used shows the gold arrows (`height_btn_current`, `height_btn_current_hover` under the pointer), whether the attack came from the bar, a key or a slot. A held button shows `height_btn_held`.
 - **The game's attack keys** work as the buttons: hold a height key to charge, release it to attack.
 - **Shortcut Menu attack slots** `Melee High` to `Missile Low` act as a press released at once: the height is set, the charge fills to the mark, then the attack goes. A melee slot is available only in melee mode and a missile slot only in missile mode. See [Shortcut Menu](shortcut_menu.md) and [Out-of-range shading](out_of_range_shading.md).
@@ -83,7 +83,7 @@ The combat bar shows in melee and missile combat. It sets how hard (melee) or ho
 - **Not ready** (in the air, or the character's combat pose not ready): no charge builds, and the time waiting does not count. A held attack starts its charge again from 0 once the character is ready. When the character cannot attack, an attack already sent or repeating is canceled.
 - **Jump released in the air:** no jump; the charge drops to 0.
 - **Mode change:** the bar hides with the mode. In magic mode neither the bar nor the game's spell bar shows.
-- **No target, or one that cannot be attacked** (nothing selected, the character itself): no attack is sent.
+- **No target, or one that cannot be attacked** (nothing selected, the character itself): no attack is sent, and chat shows `You must select a valid combat target before attacking`. With `Advanced Combat Interface` off the line comes at the press and no charge starts. With it on the charge starts, so a target can still be selected during it; the line comes when the attack would go.
 
 ## Windows and pieces
 

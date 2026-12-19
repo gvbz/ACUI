@@ -31,6 +31,7 @@ An item is protected when any of these holds:
 - `Give Selected`: protected items in the selection are given ([Give Selected and Give All](give_selected_and_give_all.md)).
 - `Move to Pack`, `Split Stack`, using the item, and using it from the Shortcut Menu or by [Recovery](recovery.md).
 - Dropping a protected pack, or a pack holding protected items, on the ground.
+- A Decal plugin, in this client: plugins do not know the protection, so one that salvages or moves items can act on protected items.
 
 ### Setting and clearing
 

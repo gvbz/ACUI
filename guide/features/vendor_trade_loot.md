@@ -6,8 +6,17 @@ The windows the game opens for a vendor, a trade, an Ust, a corpse or chest, an 
 
 ### Shared by the vendor, trade, salvage and loot windows
 
-- Each opens when the game opens its own panel (every way the game opens it) and closes when the game closes it (walking away, the server, another of them opening over it). The client's vendor, trade, salvage and container state stays the only state; the window reads it and calls the client's own steps.
+- Each opens when the game opens its own panel (every way the game opens it) and closes when the game closes it (walking too far away, the server, another of them opening over it). The client's vendor, trade, salvage and container state stays the only state; the window reads it and calls the client's own steps.
 - Close and Escape are the game's own close: the vendor, trade and loot windows tell the server; the salvage window sends nothing, as the game.
+- **Too far away,** looked at once a second, from edge to edge of the character and the object:
+
+| Window | Closes beyond |
+|---|---|
+| Loot, vendor | The object's own use range, as it was when the window opened, with no slack |
+| Trade | 5 m from the other player |
+| [House](house_barber_chess.md) | 9 m from the crystal |
+
+- These windows also close when their object is gone from the world. The salvage window has no distance.
 - Mouse look: when the first of the vendor, trade, salvage, loot, [house, barber or chess](house_barber_chess.md) windows opens, mouse look ends and the cursor shows. When the last of them closes, mouse look comes back only if it had been toggled on (not if it was held).
 - A vendor or trade opening while the loot window is open: the client tells the server it no longer views that container. A loot window opening during a trade: the client tells the server the trade is closed.
 - Drops come from the Backpack page, a pack window or the main pack's window, and count anywhere on the vendor, trade or salvage window:
@@ -63,6 +72,7 @@ The windows the game opens for a vendor, a trade, an Ust, a corpse or chest, an 
 - Opens when the player uses an Ust. A red `Warning:` line says the items will be destroyed.
 - What can be added is the game's rule: owned items only, not the Ust itself, nothing twice, a pack adds each of its contents that qualifies (with the line "Adding contents of" and the pack's name), and one material only unless the character option `Salvage Multiple Materials at Once` is on. A refused add shows `That item cannot be added to salvage. Check its material, retained status, and ownership.`
 - A click selects. A double click, or a drag out of the window, takes an item out. With the row emptied the material is free again.
+- In this client a Decal plugin can also open this window, add items and salvage them. It does not know AC++'s [protected items](protected_items.md).
 - `Salvage` is available only while the row holds an item. It sends the salvage request for every item, last added first, and empties the row. The results arrive as chat lines.
 
 ### Loot

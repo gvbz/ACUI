@@ -53,6 +53,12 @@ Always available. Lit while the Shortcut Menu is shown; a click shows or hides i
 - **Meter:** health, when the server has sent the target's health (a creature or a player); else mana, when the server has sent an owned item's mana; else none. A share from 0 to 1. Without a meter the name sits lower, alone on its line.
 - **Nothing selected:** no name and no meter. The window stays.
 
+### Far selections
+
+- A selected object in the world is dropped within about a second once it is both far away and out of the camera's view. Far is more than 75 m while the character is outdoors, 25 m while indoors, measured flat between the two positions. The open loot container, the open vendor and the trade partner are never dropped this way, and nothing is while the client's 3D world is hidden.
+- An object picked on the [Compass](compass.md) or on a `Nearby` or `Detected` row of [Find Target](find_target.md) is not dropped by that rule. The pick ends when something else, or nothing, is selected.
+- Every selected object, picked or not, is dropped when it is gone, at a teleport, at a logout, and once it is more than 192 m away in a straight line.
+
 ### Moving
 
 - With the Quick-show key held, a press anywhere on the window moves it, its parts included.
@@ -65,7 +71,7 @@ Always available. Lit while the Shortcut Menu is shown; a click shows or hides i
 
 ## What it needs from the client
 
-- The selected object: its id, name, and the health or item mana share the server sent for it; the objects the character carries with their tooltip text.
+- The selected object: its id, name, place, whether it is in the camera's view, and the health or item mana share the server sent for it; the objects the character carries with their tooltip text.
 - The combat mode, the click step of the game's stance button, the wielded and readied missile items with their stack sizes.
 - The game's use and examine steps for the selection, with their cursors when nothing is selected.
 - The step that moves an item into the main pack, and the list of items in the trade window.

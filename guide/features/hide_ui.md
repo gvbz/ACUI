@@ -10,6 +10,7 @@ One key command hides everything drawn over the game world, for clean screenshot
 - A press hides; the next press shows. It does nothing while AC++ is off.
 - It is the only hide command of AC++. The client's own Show / Hide Interface command is removed from the AC++ key set, and its old key Alt+Z is blocked there (it does nothing) unless the player puts it on another command.
 - Hide UI uses the client's own hidden state, so a change of that state made any other way gets the same handling below.
+- This client also hides the interface by itself while its 3D world is hidden (Show / Hide 3D World, Alt+H) and the game is in the background or minimized. The interface comes back when the player returns to the game, or stays hidden if `Hide UI` had hidden it.
 
 ### What is hidden
 

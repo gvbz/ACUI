@@ -45,7 +45,7 @@ Only the map changes with the ring's size. The ring, letters, plates, arrows and
 - **Show or hide:** N, or the Compass gem on the Map page. The game's radar stays hidden either way.
 - **Move:** drag the Compass. **Size:** drag the ring. Both under the rule in [Moving and sizing](../07_windows.md#moving-and-sizing). It does not snap, sits behind windows and is not closed by Escape. Place, size and zoom are kept per character.
 - **Zoom:** the wheel over the map, 100 m to 1,000 m across, 1.25 times a notch. First zoom about 195 m.
-- **Marks:** a left click selects the object (the nearest mark within 6); a right click also examines it. A click on the map itself does nothing. The pointer resting half a second on a mark shows its name.
+- **Marks:** a left click selects the object (the nearest mark within 6); a right click also examines it. An object selected here stays selected when it is far away ([Far selections](../../guide/features/target_window.md#far-selections)). A click on the map itself does nothing. The pointer resting half a second on a mark shows its name.
 - **Top plate:** a left click copies the coordinates as shown, with the notice `Coordinates copied.`
 - **`Enter Coordinates`:** opens the box. Enter sets the destination; Escape closes it. A click on the gem while the box is open closes it and clears the destination.
 - **`Lock Interface`** locks and unlocks the windows. **`Find Target`** opens and closes the Find Target window.
@@ -65,5 +65,5 @@ What the client draws for this window, element by element, in [`layouts/windows/
 
 ## From the game
 
-- **Marks:** every object the game's radar would show, in the radar's shapes and colors; an object 5 m or more above or below the character is drawn darker.
+- **Marks:** every object the server gives a radar behavior (always, movement or attacking), in the radar's shapes and colors; an object 5 m or more above or below the character is drawn darker.
 - **Map:** the land picture, dungeon outlines, impassable ground and contour lines. See [Maps](../../guide/09_game_art.md#maps).
