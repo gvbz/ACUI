@@ -2,6 +2,9 @@
 
 Every piece family of `assets/`, from the manifests. Sizes are at 100% (set 100): the picture with its padding, and the box it is laid out in without the padding. Margins are a nine-slice's fixed parts in design pixels, left, top, right, bottom, without the padding. Each state is a picture of its own; the manifest gives its file. Sets 80, 120, 140 and 160 have the same pieces at their own sizes.
 
+- Where a state's picture has another size, the table names it. The hover picture of a button and the hover and held pictures of a window button and of `raise` have more clear padding, for their glow: 14 in place of 12, and 14 in place of 8. The box without padding stays the same, so read the padding (`design.pad`) from the entry of the picture being drawn, not from the ready one.
+- Some pictures are RGB files with no alpha channel, among them `titlebar`, and in some sets the `row` and `menu_row` families and the vitals' bars. Read them as opaque.
+
 ## Main
 
 In `assets/<set>/`. Signs are in [Signs](#signs).
@@ -14,17 +17,17 @@ In `assets/<set>/`. Signs are in [Signs](#signs).
 | `tile_stone` | - | tile | 420 x 420 | 420 x 420 | - | Stone ground |
 | `tile_grain` | - | tile | 160 x 160 | 160 x 160 | - | Grain over the stone ground |
 | `tile_cloud` | - | tile | 600 x 600 | 600 x 600 | - | Clouding over a framed window's body |
-| `button_red` | ready, pressed, hover, disabled | nine-slice | 144 x 56 | 120 x 32 | 8, 6, 8, 6 | The usual button |
-| `button_red_low` | ready, pressed, hover | nine-slice | 144 x 56 | 120 x 32 | 8, 6, 8, 6 | Button with a 2 px frame; the Keybinds page's key cells |
-| `button_grey` | ready, pressed, disabled, hover | nine-slice | 144 x 56 | 120 x 32 | 8, 6, 8, 6 | Grey button; no window uses it at present |
-| `button_menu` | ready, pressed, hover | nine-slice | 224 x 56 | 200 x 32 | 8, 6, 8, 6 | The `Game Play` page's menu buttons |
-| `winbtn` | ready, hover, held | whole | 40 x 40 | 24 x 24 | - | Plain window button: the Shortcut Menu's `Smaller` and `Larger`, the chat windows' jump button |
-| `winbtn_close` | ready, hover, held | whole | 40 x 40 | 24 x 24 | - | `Close` |
-| `winbtn_minimize` | ready, hover, held | whole | 40 x 40 | 24 x 24 | - | `Minimize` on the main chat window and the plugin bar |
-| `button_grey_low` | ready, pressed, hover | nine-slice | 144 x 56 | 120 x 32 | 8, 6, 8, 6 | Grey button with a 2 px frame; no window uses it at present |
-| `winbtn_expand` | ready, hover, held | whole | 40 x 40 | 24 x 24 | - | Expand button of the main chat window |
-| `winbtn_pin` | ready, hover, held | whole | 40 x 40 | 24 x 24 | - | `Pin`, off |
-| `winbtn_pin_on` | ready, hover, held | whole | 40 x 40 | 24 x 24 | - | `Pin`, on |
+| `button_red` | ready, pressed, hover, disabled | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | The usual button |
+| `button_red_low` | ready, pressed, hover | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Button with a 2 px frame; the Keybinds page's key cells |
+| `button_grey` | ready, pressed, disabled, hover | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Grey button; no window uses it at present |
+| `button_menu` | ready, pressed, hover | nine-slice | 224 x 56; hover 228 x 60 | 200 x 32 | 8, 6, 8, 6 | The `Game Play` page's menu buttons |
+| `winbtn` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | Plain window button: the Shortcut Menu's `Smaller` and `Larger`, the chat windows' jump button |
+| `winbtn_close` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Close` |
+| `winbtn_minimize` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Minimize` on the main chat window and the plugin bar |
+| `button_grey_low` | ready, pressed, hover | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Grey button with a 2 px frame; no window uses it at present |
+| `winbtn_expand` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | Expand button of the main chat window |
+| `winbtn_pin` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Pin`, off |
+| `winbtn_pin_on` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Pin`, on |
 | `gem` | off, off_hover, held, on, on_hover, on_held, disabled | whole | 66 x 66 | 38 x 38 | - | Large gems on the Backpack page |
 | `gem_sm` | off, off_hover, held, on, on_hover, on_held, disabled | whole | 56 x 56 | 28 x 28 | - | Small gems: title lines, the Compass, the combat bar's switches, the Journal page |
 | `check` | off, off_hover, off_held, on, on_hover, on_held, disabled_off, disabled_on | whole | 44 x 44 | 20 x 20 | - | Check box |
@@ -52,8 +55,8 @@ In `assets/<set>/`. Signs are in [Signs](#signs).
 | `hscroll_chain_cap_right` | ready, hover, held | whole | 34 x 34 | 14 x 14 | - | Chain scrollbar, lying: right arrow |
 | `hscroll_chain_thumb` | ready, hover, held | nine-slice | 88 x 42 | 60 x 14 | 6, 2, 6, 2 | Chain scrollbar, lying: handle |
 | `hscroll_thumb_ridges` | - | whole | 16 x 14 | 16 x 14 | - | Ridges on the middle of a lying handle |
-| `tab` | ready, hover, held, selected | nine-slice | 140 x 34 | 140 x 34 | 16, 16, 16, 6 | Page tab |
-| `tab_section` | ready, hover, held, selected | nine-slice | 140 x 34 | 140 x 34 | 16, 16, 16, 6 | Section tab, and tabs in a title line |
+| `tab` | ready, hover, held, selected | nine-slice | 140 x 34; selected 140 x 35 | 140 x 34; selected 140 x 35 | 16, 16, 16, 6 | Page tab |
+| `tab_section` | ready, hover, held, selected | nine-slice | 140 x 34; selected 140 x 35 | 140 x 34; selected 140 x 35 | 16, 16, 16, 6 | Section tab, and tabs in a title line |
 | `tab_line` | - | nine-slice | 120 x 4 | 120 x 4 | 2, 0, 2, 0 | Line at the foot of a tab row |
 | `row` | ready, hover, held, selected | nine-slice | 400 x 32 | 400 x 32 | 8, 4, 8, 4 | List row |
 | `menu_frame` | - | nine-slice | 260 x 156 | 204 x 100 | 8, 8, 8, 8 | Right-click menu's frame |
@@ -82,7 +85,7 @@ In `assets/<set>/`. Signs are in [Signs](#signs).
 | `targetbar_frame` | - | nine-slice | 224 x 60 | 204 x 40 | 6, 6, 6, 6 | Frame of the split box |
 | `targetbar_split` | ready, hover, pressed, disabled | nine-slice | 84 x 44 | 60 x 20 | 8, 6, 8, 6 | The split box's `Split` button |
 | `targetbar_close` | ready, hover, held | whole | 44 x 44 | 20 x 20 | - | The split box's close box |
-| `raise` | ready, hover, held, disabled | whole | 46 x 42 | 30 x 26 | - | Raise arrows on the Character pages |
+| `raise` | ready, hover, held, disabled | whole | 46 x 42; hover, held 58 x 54 | 30 x 26 | - | Raise arrows on the Character pages |
 | `inset` | - | nine-slice | 208 x 128 | 200 x 120 | 20, 20, 20, 20 | Sunk area: the Spell Description box, the raise box |
 | `meter_xp` | empty, full | whole | 284 x 32 | 276 x 24 | - | Level bar on the Character pages |
 | `meter_raise` | empty, full | whole | 438 x 38 | 430 x 30 | - | `XP to Raise` bar |
@@ -108,19 +111,19 @@ In `assets/<set>/`. Signs are in [Signs](#signs).
 | `page_arrow_right` | ready, hover | whole | 16 x 20 | 10 x 14 | - | Shortcut Menu page arrow, one row |
 | `toolbar_meter_health` | empty, full | whole | 157 x 11 | 157 x 11 | - | Target window's health meter |
 | `toolbar_meter_mana` | empty, full | whole | 157 x 11 | 157 x 11 | - | Target window's mana meter |
-| `vital_health_full` | 13, 15, 17, 19, 21, 23, 25 | whole | 600 x 13 | 600 x 13 | - | Vitals: health bar, one picture per bar height |
-| `vital_stamina_full` | 13, 15, 17, 19, 21, 23, 25 | whole | 600 x 13 | 600 x 13 | - | Vitals: stamina bar, one picture per bar height |
-| `vital_mana_full` | 13, 15, 17, 19, 21, 23, 25 | whole | 600 x 13 | 600 x 13 | - | Vitals: mana bar, one picture per bar height |
+| `vital_health_full` | 13, 15, 17, 19, 21, 23, 25 | whole | 600 x the state | 600 x the state | - | Vitals: health bar, one picture per bar height, 13 to 25: the state is the height |
+| `vital_stamina_full` | 13, 15, 17, 19, 21, 23, 25 | whole | 600 x the state | 600 x the state | - | Vitals: stamina bar, one picture per bar height, 13 to 25: the state is the height |
+| `vital_mana_full` | 13, 15, 17, 19, 21, 23, 25 | whole | 600 x the state | 600 x the state | - | Vitals: mana bar, one picture per bar height, 13 to 25: the state is the height |
 | `jump_bar` | full, empty | whole | 1158 x 26 | 1150 x 18 | - | Jump meter's bar |
 | `power_bar` | full, empty | whole | 1158 x 26 | 1150 x 18 | - | Combat bar's power bar |
 | `mark_protected` | - | whole | 12 x 12 | 12 x 12 | - | Protected item |
 | `mark_buff_idle` | - | whole | 9 x 14 | 9 x 14 | - | Shortcut Menu slot with `Buff While Idle` |
-| `mark_autocast` | - | whole | 12 x 12 | 12 x 12 | - | Shortcut Menu slot with `Autocast` on |
-| `mark_autocast_paused` | - | whole | 12 x 12 | 12 x 12 | - | Shortcut Menu slot with `Autocast` waiting |
+| `mark_autocast` | - | whole | 12 x 12 | 12 x 12; 16 in set 140, 18 in set 160 | - | Shortcut Menu slot with `Autocast` on |
+| `mark_autocast_paused` | - | whole | 12 x 12 | 12 x 12; 16 in set 140, 18 in set 160 | - | Shortcut Menu slot with `Autocast` waiting |
 | `vitals_orient` | ready, hover, held | whole | 18 x 18 | 18 x 18 | - | Vitals: `Change Orientation` |
 | `vitals_split` | ready, hover, held | whole | 18 x 18 | 18 x 18 | - | Vitals: `Split` |
 | `vitals_stack` | ready, hover, held | whole | 18 x 18 | 18 x 18 | - | Vitals: `Stack` |
-| `winbtn_clear` | ready, hover, held, disabled | whole | 40 x 40 | 24 x 24 | - | The Shortcut Menu's `Clear Page` |
+| `winbtn_clear` | ready, hover, held, disabled | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | The Shortcut Menu's `Clear Page` |
 
 ## Unused
 

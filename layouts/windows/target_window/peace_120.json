@@ -50,6 +50,6 @@
     {"kind":"piece","piece":"sym_settings_xs_off","draw":"whole","set":120,"rect":[281,4,41,41],"box":[286,9,31,31]},
     {"kind":"piece","piece":"toolbar_meter_health_empty","draw":"whole","set":120,"rect":[112,64,188,13],"box":[112,64,188,13]},
     {"kind":"piece","piece":"toolbar_meter_health_full","draw":"whole","set":120,"rect":[112,64,188,13],"box":[112,64,188,13],"clip":[112,64,117,13]},
-    {"kind":"text","text":"Young Mosswart","font":"Quattrocento-Bold","size":14.4,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[112,47,188,17.199999999999999],"align":"center","sample":true,"ellipsis":true}
+    {"ellipsis":true,"kind":"text","text":"Young Mosswart","font":"Quattrocento-Bold","size":14.4,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[112,47,188,17.199999999999999],"align":"center","sample":true}
   ]
 }

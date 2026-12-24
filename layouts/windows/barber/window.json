@@ -40,7 +40,7 @@
     {"kind":"fill","color":"#8A6D3B","rect":[267,57,1,200]},
     {"kind":"fill","color":"#8A6D3B","rect":[466,57,1,200]},
     {"kind":"game_art","what":"game interface picture","rect":[68,328,110,112],"tint":"#631B5A"},
-    {"kind":"text","text":"Barber","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[227,14,53,20],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Barber","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[227,14,53,20],"align":"left","sample":false},
     {"kind":"text","text":"Hair Style","font":"Quattrocento-Regular","size":16,"color":"#FFF0A0","rect":[22,69,69,18],"align":"left","sample":false},
     {"kind":"text","text":"Eyes","font":"Quattrocento-Regular","size":16,"color":"#F0CC7A","rect":[22,113,32,18],"align":"left","sample":false},
     {"kind":"text","text":"Nose","font":"Quattrocento-Regular","size":16,"color":"#F0CC7A","rect":[22,157,36,18],"align":"left","sample":false},

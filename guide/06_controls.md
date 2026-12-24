@@ -12,7 +12,7 @@ Every clickable control has the same three looks and one rule:
 
 The control acts on release, and only if the pointer is still on it. Dragging off and letting go does nothing.
 
-A control that cannot be used shows `disabled` where the family has one. Otherwise draw its plain picture at half strength. It stays in place.
+A control that cannot be used shows `disabled` where the family has one. A button family without one (`button_red_low`, `button_grey_low`, `button_menu`) shows `pressed`; other controls draw their plain picture at half strength. It stays in place. A button's label is then drawn at 45%, and a button that waits for an entry looks the same as one that is not available.
 
 ## Controls that are on or off
 

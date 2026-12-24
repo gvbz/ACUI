@@ -82,7 +82,7 @@
     {"kind":"fill","color":"#764615","rect":[22,462,404,2]},
     {"kind":"fill","color":"#764615","rect":[22,64,2,400]},
     {"kind":"fill","color":"#764615","rect":[424,64,2,400]},
-    {"kind":"text","text":"Chess","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[202,14,45,20],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Chess","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[202,14,45,20],"align":"left","sample":false},
     {"kind":"text","text":"A","font":"Quattrocento-Regular","size":11,"color":"#E0C77E","rect":[48,71,44,12],"align":"center","sample":false},
     {"kind":"text","text":"A","font":"Quattrocento-Regular","size":11,"color":"#E0C77E","rect":[48,445,44,12],"align":"center","sample":false},
     {"kind":"text","text":"8","font":"Quattrocento-Regular","size":11,"color":"#E0C77E","rect":[30,104,14,12],"align":"center","sample":true},

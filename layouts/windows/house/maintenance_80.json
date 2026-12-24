@@ -45,7 +45,7 @@
     {"kind":"text","text":" / 30,000 Pyreals","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","rect":[462,63,136,13],"align":"right","sample":true},
     {"kind":"text","text":"Owner: ","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","rect":[498,46,43,13],"align":"left","sample":false},
     {"kind":"text","text":"Test Name","font":"Quattrocento-Regular","size":12,"color":"#79D279","rect":[498,46,100,13],"align":"right","sample":true},
-    {"kind":"text","text":"Clear Item","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[14,48,96,13.800000000000001],"align":"center","sample":false},
+    {"kind":"text","text":"Clear Item","font":"Quattrocento-Regular","size":12,"color":"#F9F9F373","shadow":{"color":"#00000073","offset":[0,0.80000000000000004]},"rect":[14,48,96,13.800000000000001],"align":"center","sample":false},
     {"kind":"text","text":"Clear List","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[14,79,96,13.800000000000001],"align":"center","sample":false},
     {"kind":"text","text":"Pay Maintenance","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[610,48,120,13.800000000000001],"align":"center","sample":false},
     {"kind":"text","text":"Buy","font":"Quattrocento-Bold","size":14.4,"color":"#A8A49A","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[3,15,47,16.800000000000001],"align":"center","sample":false},

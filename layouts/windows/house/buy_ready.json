@@ -49,7 +49,7 @@
     {"kind":"text","text":" / 1 Littoral Siraluun Claw","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[565,123,174,17],"align":"right","sample":true},
     {"kind":"text","text":"Owner: ","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[649,57,53,17],"align":"left","sample":false},
     {"kind":"text","text":"None","font":"Quattrocento-Regular","size":15,"color":"#A8A49A","rect":[649,57,90,17],"align":"right","sample":false},
-    {"kind":"text","text":"Clear Item","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[18,60,120,18],"align":"center","sample":false},
+    {"kind":"text","text":"Clear Item","font":"Quattrocento-Regular","size":15,"color":"#F9F9F373","shadow":{"color":"#00000073","offset":[0,1]},"rect":[18,60,120,18],"align":"center","sample":false},
     {"kind":"text","text":"Clear List","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[18,98,120,18],"align":"center","sample":false},
     {"kind":"text","text":"Buy House","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[754,60,150,18],"align":"center","sample":false},
     {"kind":"text","text":"Maintenance","font":"Quattrocento-Bold","size":18,"color":"#A8A49A","shadow":{"color":"#000000","offset":[0,1]},"rect":[63,20,140,21],"align":"center","sample":false},

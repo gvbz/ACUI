@@ -14,9 +14,28 @@
 | `button_red` | The usual button, 32 high, at least 96 wide, 16 padding at the sides | ready, hover, pressed, disabled |
 | `button_red_low` | The same with a 2 px frame in place of 3; the Keybinds page's key cells draw it 24 high | ready, hover, pressed |
 | `button_grey`, `button_grey_low` | A grey button; no window uses it at present | ready, hover, pressed (and disabled for `button_grey`) |
-| `button_menu` | The menu buttons of the `Game Play` page (`Leave World`, `Quit`, `Help`, `Plugin Manager`, `Reset Graphics`) | ready, hover, pressed |
+| `button_menu` | The menu buttons of the `Game Play` page (`Leave World`, `Quit`, `Help`, `Keybinds`, `Plugin Manager`, `Reset Graphics`) | ready, hover, pressed |
 
 Buttons side by side are 12 apart. Text above a row of buttons is 16 from them.
+
+**Not available.** `button_red`, `button_grey` and the split box's `targetbar_split` have a grey picture of their own, `disabled`. `button_red_low`, `button_grey_low` and `button_menu` have none and show `pressed`. The label is drawn at 45%, its shadow too. A button that waits for an entry (`Create Fellowship` with no name typed, `Salvage` with nothing in the row) looks exactly the same, label included, and does nothing.
+
+### Compact rows
+
+The one exception to the 96 width and the 12 gap. These windows fit more buttons in a row:
+
+| Window | Buttons | Width | Gap |
+|---|---|---|---|
+| Autopack | `New Rule`, `Delete Rule`, `Add Selected Item`, `Move Up`, `Move Down` | as their labels need, over 96 | 10 |
+| Autopack | A condition's `Remove` | 94 | |
+| Global Inventory | `Reset`, `Export JSON` | `Reset` 90 | 8 |
+| Macro window | The three buttons under an item list | equal columns | 6 |
+| Macro window | `Save`, `Cancel` | 96 | 8 |
+| Macro window | The icon pages' `<` and `>` (`button_red_low`) | 36 | |
+| Community | `Swear`, `Break`, `Kick`; the Fellowship page's six buttons; `Send Tell`, `Remove` | 96 or more | 8 |
+| Quests | The Journal's `New`, `Delete`; the Books page's `New Page`, `Delete Page` | 96 or more | 8 |
+| Barber | `Cancel`, `Apply` | 96 or more | 8 |
+| Settings | `Config`: `Browse...`, `Import`; the key cells of `Keybinds` | 96 or more | 8 |
 
 ## Window buttons
 
@@ -49,7 +68,7 @@ Round gold buttons with a sign on them.
 | `tab` | Page tabs under them | ready, hover, held, selected |
 | `tab_line` | The row's line, 4 high | |
 
-- Tabs are 34 high with heading text.
+- Tabs are 34 high with heading text. The selected tab's frame is one screen pixel longer at every scale (35 at 100%) and reaches over the row's line, so the tab stays open to the page. The row stays 34.
 - A window with tabs in its title line places them as the main menu window does: the first tab the same distance from the frame, the same height, spacing and text.
 
 ## Check box, radio button, toggle
@@ -66,7 +85,14 @@ The face is `drop_ready`, `drop_hover`, `drop_held` or `drop_open`, with its arr
 
 ## Slider
 
-`slider_track`, 14 high, keeps its art's height and stretches along its length; `slider_handle`, 14 by 24: ready, hover, held. Arrow keys step a slider by one.
+A slider is laid out 22 high. That is not the size of its art:
+
+| Part | Laid out | Drawn |
+|---|---|---|
+| `slider_track` | the slider's width by 22 | a groove 12 high in the middle; it stretches along its length only |
+| `slider_handle` (ready, hover, held) | 14 by 22 | a knob 14 by 24, 1 above and 1 below the slider |
+
+The handle takes 16 of the length, 1 on each side of its 14, so from the lowest value to the highest it travels the slider's width less 16. Arrow keys step a slider by one.
 
 ## Scrollbars
 
@@ -85,6 +111,7 @@ Two kinds, each 14 wide with 14 arrows, upright and lying:
 ## Lists and tables
 
 - A list row is 32 high: `row_ready`, `row_hover`, `row_held`, `row_selected`. A selected row's ground runs under the scrollbar's place when no bar shows.
+- A table row has no piece: under the pointer its ground is `#261E13`, selected `#41321A` ([Row grounds](02_colors.md#row-grounds)).
 - A table has no ground behind its head row. The line under the head row is a thin line, the full width of the table.
 - Boxes: `list_box` for a list, `inset` for a sunk area.
 

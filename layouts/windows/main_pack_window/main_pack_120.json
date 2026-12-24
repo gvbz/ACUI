@@ -193,7 +193,7 @@
     {"kind":"game_art","what":"item icon","rect":[165,310,44,44]},
     {"kind":"game_art","what":"item icon","rect":[215,310,44,44]},
     {"kind":"game_art","what":"item icon","rect":[265,310,44,44]},
-    {"kind":"text","text":"Backpack","font":"Quattrocento-Bold","size":19.199999999999999,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[13,14,364,22.199999999999999],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Backpack","font":"Quattrocento-Bold","size":19.199999999999999,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[13,14,364,22.199999999999999],"align":"left","sample":false},
     {"kind":"text","text":"12","font":"Quattrocento-Bold","size":14.4,"color":"#000000","rect":[140.59999999999999,139.19999999999999,16.399999999999999,18.399999999999999],"align":"left","sample":true},
     {"kind":"text","text":"100","font":"Quattrocento-Bold","size":14.4,"color":"#000000","rect":[180.59999999999999,139.19999999999999,26.399999999999999,18.399999999999999],"align":"left","sample":true},
     {"kind":"text","text":"35","font":"Quattrocento-Bold","size":14.4,"color":"#000000","rect":[289.60000000000002,139.19999999999999,17.399999999999999,18.399999999999999],"align":"left","sample":true},

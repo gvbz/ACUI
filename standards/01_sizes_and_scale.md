@@ -4,6 +4,8 @@
 
 Every size in these standards is a design pixel: one screen pixel at 100% Interface Scale. At another scale a size becomes `round(design px × scale / 100)`, with a half rounded to the even number. Sizes are always whole screen pixels, so lines stay sharp.
 
+Two pictures are made at sizes of their own: `mark_autocast` and `mark_autocast_paused` are 16 in set 140 and 18 in set 160, where the rule gives 17 and 19. Draw them at the size of the file.
+
 ## Interface Scale
 
 - One setting scales the whole interface: `Interface Scale`, any whole percent from 80 to 120.
@@ -29,6 +31,7 @@ Every size in these standards is a design pixel: one screen pixel at 100% Interf
 Art that sits in the stretched middle of a nine-slice box is never stretched with the box.
 
 - The arrow drawn in a drop-down's face and a menu row's submenu arrow keep their size: when the box is taller or shorter than the picture, rows are added or taken away above and below the arrow, never through it.
+- A menu row's submenu arrow, `menu_arrow`, is sliced across the row's width: only the clear part left of the arrow stretches.
 - The double rule on a page and a slider's track keep the height of their art, centered in their box, and stretch only along their length.
 
 ## Default layouts by screen size
@@ -56,9 +59,10 @@ A new profile gets a layout made for its screen. Each sets the scale and places 
 | Slot | 40, 2 apart |
 | Red button, text input | 32 high |
 | Window button (`Close`, `Pin`) | 24 |
+| Slider | 22 high; its handle 14 wide |
 | List row | 32 |
 | Menu row, value row | 28 |
-| Tab | 34 high |
+| Tab | 34 high; the selected one's frame 35 |
 | Scrollbar | 14 wide |
 | Gem, regular | 38 |
 | Gem, small | 28, placed 38 apart |

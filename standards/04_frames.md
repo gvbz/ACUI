@@ -31,7 +31,7 @@ Windows without the frame have the thin border: a 1 px line in `thin_line` with 
 
 ## Thin lines
 
-Every thin line inside a window is `thin_line`, 1 px at 100% and a whole pixel at every scale: lists, scroll boxes, insets, table head lines, the line of a pinned window.
+Every thin line inside a window is `thin_line`, 1 px at 100% and a whole pixel at every scale: lists, scroll boxes, insets, table head lines.
 
 ## Bevel frames
 

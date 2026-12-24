@@ -31,8 +31,8 @@ One window holds every game panel: seven sections along the top, the pages of a 
    - otherwise the keys' window changes to P and comes to the front.
 7. **Target window gems** (`Community`, `Spells`, `Character`, `World`, `Settings`; `Quests` has none). A gem is lit while any open window shows its section. A press on a lit gem closes the window it opened, or, if that window no longer shows the section, the front window that does. A press on an unlit gem opens a new window on the page that section last showed in any window since login (its first page before that), 24 right and down from the front main menu window (at its saved place when none is open), and that window becomes the gem's. The keys never change a gem's window.
 8. Whatever opens one of the game's own panels (inventory, character, spellbook, quests, social, options, world, by their keys or the toolbar's buttons) opens the matching section instead. Using a side pack opens `Backpack` and opens and scrolls to that pack's block.
-9. **Pin** hides the frame, both tab rows, `Pin` and `Close` and keeps their room, so the page does not move. Holding the key command Quick-Show Pinned Windows (Hold) (Left Control by default) shows them again.
-10. **Escape** first closes the front small pop-up (a menu, a list, a field being edited, a selection in a slot area). With none open, it closes the window that was opened most recently and is not pinned; main menu windows count as any other window. A pinned window is never closed by Escape.
+9. **No pin.** The window has `Close` only, so its tabs are always in reach.
+10. **Escape** first closes the front small pop-up (a menu, a list, a field being edited, a selection in a slot area). With none open, it closes the window that was opened most recently; main menu windows count as any other window.
 11. A window is moved by the top line of its frame and the empty part of the section row. It is not resized, except for the sized pages listed on the [window page](../../standards/windows/main_menu_window.md#sized-pages).
 
 ### Pages follow the game
@@ -83,7 +83,7 @@ Each open page of Community, Character and Quests reads the game state every 0.2
 
 ## Options and saved state
 
-- Per computer: each main menu window's place and pin, by window number (a new window takes the lowest free number), and the size of each sized page.
+- Per computer: each main menu window's place, by window number (a new window takes the lowest free number), and the size of each sized page.
 - Per session only: each window's page in each section, and the page each section showed last (for the gems).
 - The Community check boxes are character options kept by the server.
 - The journal is saved per server and character on the computer. This client shares that file with its own journal panel; another client keeps it in a local file of its own.
@@ -102,4 +102,4 @@ Each open page of Community, Character and Quests reads the game state every 0.2
 
 - Window pages: [main menu window](../../standards/windows/main_menu_window.md), [community](../../standards/windows/community.md), [character](../../standards/windows/character.md), [quests](../../standards/windows/quests.md).
 - Layout data: [main_menu_window](../../layouts/windows/main_menu_window/), [community](../../layouts/windows/community/), [character](../../layouts/windows/character/), [quests](../../layouts/windows/quests/).
-- Pieces special to the window: `tab_section_selected`, `tab_selected`, `tab_line`, `winbtn_pin`, `winbtn_pin_on`, `winbtn_close`. Question windows: [question](../../standards/windows/question.md).
+- Pieces special to the window: `tab_section_selected`, `tab_selected`, `tab_line`, `winbtn_close`. Question windows: [question](../../standards/windows/question.md).

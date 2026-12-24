@@ -19,6 +19,8 @@ One file of design values. Sizes are design pixels (pixels at 100% Interface Sca
 
 A color named in a text style (`"color": "gold"`) is a key in `color`.
 
+In `control`, `slider` holds `height` (the slider as laid out), `handle` (its handle's width), `travel_less` (what the handle's way is shorter than the slider), and the drawn sizes `track_drawn` and `handle_drawn_height`.
+
 ## `manifest.json`
 
 Every set folder has one: `assets/100/manifest.json`, `assets/unused/100/manifest.json`, `assets/game/100/manifest.json`, and the same for the other sets. The five manifests of a group list the same pieces; only the pixel values differ.

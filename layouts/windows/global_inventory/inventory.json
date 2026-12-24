@@ -50,7 +50,7 @@
     {"kind":"text","text":"Doubles","font":"Quattrocento-Regular","size":15,"color":"#F0A046","rect":[949,102,57,17],"align":"left","sample":false},
     {"kind":"text","text":"Worn","font":"Quattrocento-Regular","size":15,"color":"#F0A046","rect":[1052,102,39,17],"align":"left","sample":false},
     {"kind":"text","text":"Reset","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[328,64,90,18],"align":"center","sample":false},
-    {"kind":"text","text":"Export JSON","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[426,64,130,18],"align":"center","sample":false},
+    {"kind":"text","text":"Export JSON","font":"Quattrocento-Regular","size":15,"color":"#F9F9F373","shadow":{"color":"#00000073","offset":[0,1]},"rect":[426,64,130,18],"align":"center","sample":false},
     {"kind":"text","text":"Characters","font":"Quattrocento-Bold","size":18,"color":"#A8A49A","shadow":{"color":"#000000","offset":[0,1]},"rect":[181,20,120,21],"align":"center","sample":false},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"face_mask","rect":[301,12,95,34],"box":[301,12,95,34],"margins":[16,16,16,6],"tint":"#FFFFFF59"},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"frame","rect":[301,12,95,34],"box":[301,12,95,34],"margins":[16,16,16,6]},

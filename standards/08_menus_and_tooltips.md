@@ -2,10 +2,10 @@
 
 ## Right-click menus
 
-`menu_frame` with rows 28 high: `menu_row_ready`, `menu_row_hover`, `menu_row_held`. `menu_green_frame` and the `menu_green_row` family are a green version; no menu uses it at present. `menu_arrow` marks a row with a submenu and is drawn whole.
+`menu_frame` with rows 28 high: `menu_row_ready`, `menu_row_hover`, `menu_row_held`. `menu_green_frame` and the `menu_green_row` family are a green version; no menu uses it at present. `menu_arrow` marks a row with a submenu. It is a nine-slice over the whole row (28 high, as wide as the row): the arrow lies in its right part, 28 wide, which is never stretched.
 
 - A row that does not apply is not shown.
-- A submenu opens to the left when there is no room on the right.
+- A submenu opens to the left when there is no room on the right. The arrow stays at the row's right end and is mirrored in its own place, so it points left.
 
 What a right click does:
 

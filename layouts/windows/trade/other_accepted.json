@@ -67,7 +67,7 @@
     {"kind":"fill","color":"#605E5A","rect":[511,38,1,1]},
     {"kind":"piece","piece":"button_red","draw":"nine-slice","set":100,"rect":[430,34,120,56],"box":[442,46,96,32],"margins":[20,18,20,18]},
     {"kind":"piece","piece":"winbtn_close","draw":"whole","set":100,"rect":[932,4,40,40],"box":[940,12,24,24]},
-    {"kind":"text","text":"Trade","font":"Quattrocento-Regular","size":12,"color":"#DCDED7","rect":[434.5,19.5,31,13],"align":"left","sample":false},
+    {"kind":"text","text":"Trade","font":"Quattrocento-Regular","size":12,"color":"#0B1A0D","rect":[434.5,19.5,31,13],"align":"left","sample":false},
     {"kind":"text","text":"Trade","font":"Quattrocento-Regular","size":12,"color":"#B4B0A6","rect":[516.5,19.5,31,13],"align":"left","sample":false},
     {"kind":"piece","piece":"list_box","draw":"nine-slice","set":100,"rect":[14,80,476,70],"box":[18,84,468,62],"margins":[20,20,20,20]},
     {"kind":"piece","piece":"slot_filled_ready","draw":"whole","set":100,"rect":[8,74,68,68],"box":[22,88,40,40],"clip":[22,88,460,40]},

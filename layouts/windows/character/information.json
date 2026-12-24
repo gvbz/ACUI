@@ -57,7 +57,6 @@
     {"kind":"text","text":"Information","font":"Quattrocento-Bold","size":18,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[287,56,142,21],"align":"center","sample":false},
     {"kind":"piece","piece":"tab_section_selected","draw":"nine-slice","set":100,"part":"frame","rect":[320,12,112,35],"box":[320,12,112,35],"margins":[16,16,16,6]},
     {"kind":"text","text":"Character","font":"Quattrocento-Bold","size":18,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[320,20,112,21],"align":"center","sample":false},
-    {"kind":"piece","piece":"winbtn_pin","draw":"whole","set":100,"rect":[807,3,40,40],"box":[815,11,24,24]},
     {"kind":"piece","piece":"winbtn_close","draw":"whole","set":100,"rect":[835,3,40,40],"box":[843,11,24,24]},
     {"kind":"piece","piece":"frame_thin","draw":"nine-slice","set":100,"rect":[-8,-8,896,716],"box":[0,0,880,700],"margins":[44,44,44,44]},
     {"kind":"piece","piece":"tab_line","draw":"nine-slice","set":100,"rect":[4,42,872,4],"box":[4,42,872,4],"margins":[2,0,2,0],"clip":[4,42,2,4]},

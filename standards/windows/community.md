@@ -53,11 +53,11 @@ Table `Squelch`, `Type` (`Character` or `Account`), by name. Right: the selected
 | `meter_vital_sm_health`, `meter_vital_sm_stamina`, `meter_vital_sm_mana` | Fellows' vitals bars, the full piece cut at the share |
 | `scroll_track`, `scroll_cap_up`, `scroll_cap_down`, `scroll_thumb`, `scroll_thumb_ridges` | Scrollbar, shown only when the list is longer than its box |
 
-Fellow blocks and table rows have no piece: a hovered row's ground is `#261E13`, a selected one's `#41321A`; the table ground is `#070708`, its head text `#CAB06D`.
+Fellow blocks and table rows have no piece: a hovered row's ground is `#261E13`, a selected one's `#41321A`; in a fellow's block the ground lies under the vitals bars, their empty part included; the table ground is `#070708`, its head text `#CAB06D`.
 
 ## Behavior
 
-- L opens `Fellowship`; every page has its own key command. Lists scroll by one row or block. A click on a row selects it; the selection is kept per window. Buttons that cannot act are disabled.
+- L opens `Fellowship`; every page has its own key command. Lists scroll by one row or block. A click on a row selects it; the selection is kept per window. Buttons that cannot act, or wait for a name, are drawn not available.
 - `Swear` swears to the player selected in the world, when the character has no patron. `Break` needs a patron, `Kick` a selected vassal. `Swear` and `Kick` ask with the game's own text (`No`, `Yes`); `Break` asks `Break allegiance with <name>?` (`Cancel`, `Break`). See [Question windows](../07_windows.md#question-windows).
 - `Create Fellowship` waits while the name is empty; Enter in the field creates. `Open` reads `Close` while the fellowship is open. `Leader` and `Dismiss` need the leader and a selected fellow other than the character; `Open` and `Disband` only the leader. `Recruit` needs the leader or an open fellowship, fewer than 9 fellows and a player selected in the world. `Quit` by the leader hands the lead to another fellow first. `Quit` and `Disband` do not ask.
 - The check boxes are character options: a click sets the option, and they follow the server.

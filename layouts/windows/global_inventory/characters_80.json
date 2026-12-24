@@ -23,7 +23,7 @@
     {"kind":"fill","color":"#907854","rect":[1007,45,1,514]},
     {"kind":"fill","color":"#907854","rect":[17,68,990,1]},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":80,"part":"frame","rect":[3,9,141,27],"box":[3,9,141,27],"margins":[13,13,13,5]},
-    {"kind":"text","text":"Remove","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[16,579,83,13.800000000000001],"align":"center","sample":false},
+    {"kind":"text","text":"Remove","font":"Quattrocento-Regular","size":12,"color":"#F9F9F373","shadow":{"color":"#00000073","offset":[0,0.80000000000000004]},"rect":[16,579,83,13.800000000000001],"align":"center","sample":false},
     {"kind":"text","text":"Global Inventory","font":"Quattrocento-Bold","size":14.4,"color":"#A8A49A","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[3,15,141,16.800000000000001],"align":"center","sample":false},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":80,"part":"face_mask","rect":[240,9,76,27],"box":[240,9,76,27],"margins":[13,13,13,5],"tint":"#FFFFFF59"},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":80,"part":"frame","rect":[240,9,76,27],"box":[240,9,76,27],"margins":[13,13,13,5]},

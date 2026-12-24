@@ -21,7 +21,7 @@ No title bar. Not sized. The inside is exactly two rows of 11 whole slots wide a
 | Close | 32 from the right, 8 down | 24 |
 
 - Each side has its name, bold in `#E4E400`, centered above its box at 2, 17 high: the other player's name at the left, `You` at the right. Under it at 19: `Total Items: ` and the count in `#79D279`.
-- Arrows are drawn shapes, not pieces: a body two thirds of the height with a head the full height, filled `#605E5A`, or `#46AA50` once that side has accepted. `Trade` in 12 on the body, `#B4B0A6`, or `#DCDED7` once accepted.
+- Arrows are drawn shapes, not pieces: a body two thirds of the height with a head the full height, filled `#605E5A`, or `#46AA50` once that side has accepted. `Trade` in 12 on the body, `#B4B0A6` on the grey arrow and dark, `#0B1A0D`, on the green one.
 
 ## Pieces
 

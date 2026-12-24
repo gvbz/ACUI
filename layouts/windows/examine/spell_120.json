@@ -13,7 +13,7 @@
     {"kind":"fill","color":"#00000073","rect":[5,53,432,1271]},
     {"kind":"drawn","what":"vertical gradient","rect":[5,53,432,1271],"colors":["#000000","#000000C7","#00000000","#00000000","#000000E0","#000000","#000000"],"stops":[[0,"#000000"],[69.599999999999994,"#000000C7"],[204,"#00000000"],[432.13999999999999,"#00000000"],[940.53999999999996,"#000000E0"],[1220.1600000000001,"#000000"],[1271,"#000000"]]},
     {"kind":"piece","piece":"titlebar","draw":"nine-slice","set":120,"rect":[5,5,432,48],"box":[5,5,432,48],"margins":[14,0,14,0]},
-    {"kind":"text","text":"Olthoi's Gift","font":"Quattrocento-Bold","size":20.399999999999999,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[166,18,110,23.199999999999999],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Olthoi's Gift","font":"Quattrocento-Bold","size":20.399999999999999,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[166,18,110,23.199999999999999],"align":"left","sample":false},
     {"kind":"piece","piece":"titlebar","draw":"nine-slice","set":120,"rect":[5,79,432,48],"box":[5,79,432,48],"margins":[14,0,14,0],"clip":[5,125,432,2]},
     {"kind":"piece","piece":"winbtn_close","draw":"whole","set":120,"rect":[388,3,48,48],"box":[398,13,28,28]},
     {"kind":"text","text":"Life Magic","font":"Quattrocento-Regular","size":18,"color":"#F6EAB3","rect":[152,82,81,20],"align":"left","sample":false},

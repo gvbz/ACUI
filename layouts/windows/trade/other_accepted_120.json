@@ -77,7 +77,7 @@
     {"kind":"fill","color":"#605E5A","rect":[611,46,1,1]},
     {"kind":"piece","piece":"button_red","draw":"nine-slice","set":120,"rect":[513,41,144,67],"box":[527,55,116,39],"margins":[24,22,24,22]},
     {"kind":"piece","piece":"winbtn_close","draw":"whole","set":120,"rect":[1112,5,48,48],"box":[1122,15,28,28]},
-    {"kind":"text","text":"Trade","font":"Quattrocento-Regular","size":14.4,"color":"#DCDED7","rect":[518.39999999999998,23.699999999999999,37.200000000000003,15.6],"align":"left","sample":false},
+    {"kind":"text","text":"Trade","font":"Quattrocento-Regular","size":14.4,"color":"#0B1A0D","rect":[518.39999999999998,23.699999999999999,37.200000000000003,15.6],"align":"left","sample":false},
     {"kind":"text","text":"Trade","font":"Quattrocento-Regular","size":14.4,"color":"#B4B0A6","rect":[616.89999999999998,23.699999999999999,37.200000000000003,15.6],"align":"left","sample":false},
     {"kind":"piece","piece":"list_box","draw":"nine-slice","set":120,"rect":[17,96,568,84],"box":[22,101,558,74],"margins":[24,24,24,24]},
     {"kind":"piece","piece":"slot_filled_ready","draw":"whole","set":120,"rect":[10,89,82,82],"box":[27,106,48,48],"clip":[27,106,548,48]},

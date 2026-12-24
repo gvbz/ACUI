@@ -38,8 +38,9 @@ A window moves or sizes only when one of these holds:
 
 ### Pinning
 
-- `Pin` is on the main menu window, the Shortcut Menu and the plugin bar. Pinned, the window hides its frame, title bar and buttons; its content stays exactly where it was.
+- `Pin` is on the Shortcut Menu and the plugin bar only. The main menu window has none, so its tabs and `Settings` are always in reach. Pinned, the window hides its frame, head and buttons; its content stays exactly where it was.
 - A pinned window cannot be moved or sized, and Escape does not close it. Holding the Quick-show key shows its frame and buttons again around the unmoved content; then it can be moved, sized, unpinned or closed.
+- The default layouts start with both pinned, so the Quick-show key must always work: it is never without a key ([Settings and keys](settings_and_keys.md#keybinds)).
 
 ### Escape
 

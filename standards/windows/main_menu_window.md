@@ -1,6 +1,6 @@
 # Main menu window
 
-![Main menu window on the Backpack section, with its section row, Pin and Close, and an empty page](../images/menu_backpack.png)
+![Main menu window on the Backpack section, with its section row, Close, and an empty page](../images/menu_backpack.png)
 
 One window holds every game panel: a row of sections along the top, a row of page tabs under it, and the page. Several can be open at once.
 
@@ -15,7 +15,7 @@ One window holds every game panel: a row of sections along the top, a row of pag
 | Page tab row | 36 high: 2 above the tabs, then 34-high tabs |
 | Row line | 4 high, at the foot of each row, across the whole width |
 | Page | starts 42 below the inside's top on `Backpack`, 78 on every other section |
-| `Pin` and `Close` | 24 square, 4 apart, at the right end of the section row; `Close` 9 from the inside's right, both 7 below the inside's top |
+| `Close` | 24 square, at the right end of the section row; 9 from the inside's right, 7 below the inside's top |
 
 - No title bar. The section row takes its place.
 - Sections, left to right: `Backpack`, `Community`, `Spells`, `Character`, `Quests`, `World`, `Settings`. `Backpack` has no pages and no page tab row.
@@ -45,7 +45,6 @@ Each of these pages keeps its own size, whichever window shows it, across page t
 | `tab_section` | Section tabs (`ready`, `hover`, `held`, `selected`) |
 | `tab` | Page tabs (`ready`, `hover`, `held`, `selected`) |
 | `tab_line` | Line at the foot of each tab row |
-| `winbtn_pin`, `winbtn_pin_on` | `Pin`, off and on |
 | `winbtn_close` | `Close` |
 
 - An unselected tab has the ground with an even black at 35% over its face. The selected tab shows the ground as it is, reaches 1 below its row and has no row line under it, so it stays open to the page.
@@ -61,9 +60,9 @@ Each of these pages keeps its own size, whichever window shows it, across page t
 - **Keys.** `Backpack` has a key (`B`). Every page of the other sections but `Keybinds` has its own key, set on `Settings`, `Keybinds`. Default keys: `L` opens `Fellowship`, `J` opens `Spellbook`, `K` opens `Skills`, `M` opens `Map`, `O` opens `Config`. The keys act on one window, the one the keys opened. A key whose page that window shows in front closes it; behind, it comes to the front. With no such window, one opens.
 - **Section gems** on the target window (`Community`, `Spells`, `Character`, `World`, `Settings`) are lit while any open window shows their section. A press on an unlit gem opens a new window on the page that section last showed; a press on a lit gem closes the window showing it. The keys never change a gem's window.
 - **Moving.** By the frame's top line and the empty part of the section row, by the rules of [Moving and sizing](../07_windows.md#moving-and-sizing). It snaps like the other windows ([Snapping](../07_windows.md#snapping)).
-- **Pinning.** Pinned, the frame, the tab rows, `Pin` and `Close` are hidden; their room is kept, so the page does not move. A 1 thin border runs along the left, right and bottom outer edges and along the row just above the page, with the ground out to it. Holding `Quick-Show Pinned Windows (Hold)` (Left Control) shows the whole window again. See [Pinning](../07_windows.md#pinning).
-- **Escape** closes a main menu window that is not pinned when it was opened last, after the small pop-ups; main menu windows count as any other window. See [Stacking and Escape](../07_windows.md#stacking-and-escape).
-- **Saved:** each window's place and pin, and the kept size of the three sized pages.
+- **No `Pin`.** A main menu window cannot be pinned, so its tabs, and `Settings` with them, are always in reach. See [Pinning](../07_windows.md#pinning).
+- **Escape** closes a main menu window when it was opened last, after the small pop-ups; main menu windows count as any other window. See [Stacking and Escape](../07_windows.md#stacking-and-escape).
+- **Saved:** each window's place, and the kept size of the three sized pages.
 - Feature pages: [Main menu window](../../guide/features/main_menu_window.md), [Inventory](../../guide/features/inventory.md), [Spells page](../../guide/features/spells.md), [Settings and keys](../../guide/features/settings_and_keys.md).
 
 ## Layout data
@@ -72,5 +71,4 @@ What the client draws for this window, element by element, in [`layouts/windows/
 
 | State | Layout files | Pictures |
 |---|---|---|
-| `pinned` | [100%](../../layouts/windows/main_menu_window/pinned.json), [80%](../../layouts/windows/main_menu_window/pinned_80.json), [120%](../../layouts/windows/main_menu_window/pinned_120.json) | [80%](../../layouts/windows/main_menu_window/pinned_80.png), [100%](../../layouts/windows/main_menu_window/pinned_100.png), [120%](../../layouts/windows/main_menu_window/pinned_120.png) |
 | `unpinned` | [100%](../../layouts/windows/main_menu_window/unpinned.json), [80%](../../layouts/windows/main_menu_window/unpinned_80.json), [120%](../../layouts/windows/main_menu_window/unpinned_120.json) | [80%](../../layouts/windows/main_menu_window/unpinned_80.png), [100%](../../layouts/windows/main_menu_window/unpinned_100.png), [120%](../../layouts/windows/main_menu_window/unpinned_120.png) |

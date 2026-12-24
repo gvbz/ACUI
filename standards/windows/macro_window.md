@@ -1,6 +1,6 @@
 # Macro window
 
-![Macro window on the Function tab with Auto Buff chosen: the Function Type row of fourteen cells, Casting Items with one caster marked Default, and Additional Spells and Items with three item rows](../images/macro_auto_buff.png)
+![Macro window on the Function tab with Auto Buff chosen: the Function Type row of fourteen cells, Casting Items with one caster marked Default and one not carried, and Additional Spells and Items with spells and an item](../images/macro_auto_buff.png)
 
 Sets what a [Shortcut Menu](shortcut_menu.md) slot does: a macro of chat commands, or one of fourteen functions with its options.
 
@@ -35,7 +35,7 @@ Heading `Function Type` at 50; 14 cells of 40 at 80 across the 572; the chosen f
 
 - **`Summon`:** `Essences` (essences only); the check box `Autofill Spirit` 20 under the buttons; `Autofill Spirit Below` 40 under that, a 140 slider from 1 to 49 (10 at first).
 
-![Function tab with Summon chosen: Essences with one essence marked Default, Autofill Spirit checked and Autofill Spirit Below at 10](../images/macro_summon.png)
+![Function tab with Summon chosen: Essences with one essence marked Default and one not carried, Autofill Spirit off and Autofill Spirit Below at 10](../images/macro_summon.png)
 
 ## Pieces
 

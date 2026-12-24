@@ -99,7 +99,6 @@
     {"kind":"piece","piece":"tab_line","draw":"nine-slice","set":120,"rect":[5,51,1046,5],"box":[5,51,1046,5],"margins":[2,0,2,0],"clip":[712,-46,1385,153]},
     {"kind":"piece","piece":"tab_section_selected","draw":"nine-slice","set":120,"part":"frame","rect":[620,15,97,42],"box":[620,15,97,42],"margins":[19,19,19,7]},
     {"kind":"text","text":"World","font":"Quattrocento-Bold","size":21.600000000000001,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[620,25,97,25.199999999999999],"align":"center","sample":false},
-    {"kind":"piece","piece":"winbtn_pin","draw":"whole","set":120,"rect":[967,3,48,48],"box":[977,13,28,28]},
     {"kind":"piece","piece":"winbtn_close","draw":"whole","set":120,"rect":[1001,3,48,48],"box":[1011,13,28,28]},
     {"kind":"piece","piece":"frame_thin","draw":"nine-slice","set":120,"rect":[-10,-10,1076,860],"box":[0,0,1056,840],"margins":[53,53,53,53]},
     {"kind":"piece","piece":"tab_line","draw":"nine-slice","set":120,"rect":[5,51,1046,5],"box":[5,51,1046,5],"margins":[2,0,2,0],"clip":[5,51,2,5]},

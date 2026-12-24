@@ -116,7 +116,7 @@
     {"kind":"game_art","what":"chess piece","rect":[322,502,53,53]},
     {"kind":"game_art","what":"chess piece","rect":[375,502,52,53]},
     {"kind":"game_art","what":"chess piece","rect":[427,502,53,53]},
-    {"kind":"text","text":"Chess","font":"Quattrocento-Bold","size":20.399999999999999,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[243,18,54,23.199999999999999],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Chess","font":"Quattrocento-Bold","size":20.399999999999999,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[243,18,54,23.199999999999999],"align":"left","sample":false},
     {"kind":"text","text":"A","font":"Quattrocento-Regular","size":13.199999999999999,"color":"#E0C77E","rect":[58,112.5,53,14],"align":"center","sample":false},
     {"kind":"text","text":"A","font":"Quattrocento-Regular","size":13.199999999999999,"color":"#E0C77E","rect":[58,560.5,53,14],"align":"center","sample":false},
     {"kind":"text","text":"8","font":"Quattrocento-Regular","size":13.199999999999999,"color":"#E0C77E","rect":[36,151.5,17,14],"align":"center","sample":true},

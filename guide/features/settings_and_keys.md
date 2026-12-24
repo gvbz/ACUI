@@ -8,13 +8,13 @@ The `Settings` section of the main menu window holds the client's options on fiv
 
 | Page | Holds | Saved |
 |---|---|---|
-| `Game Play` | `Leave World`, `Quit`, `Help`, `Plugin Manager`, `Reset Graphics` (the game's own steps); `User Interface Options` and `Shortcut Menu Options` | Per computer |
+| `Game Play` | `Leave World`, `Quit`, `Help`, `Plugin Manager`, `Reset Graphics` (the game's own steps); `Keybinds`, after `Help`, opens the `Keybinds` page; `User Interface Options` and `Shortcut Menu Options` | Per computer |
 | `Character` | The game's character options | By the server, per character; each check box sends its one option at the click, only when it changes it |
 | `Chat` | Channels per chat window, chat filters, chat opacity | Per computer |
 | `Config` | Sound, camera, graphics, rendering, input, screenshots | Per computer |
 | `Keybinds` | The AC++ key set | Per computer |
 
-- **Opening:** the Settings gem on the target window opens the page the section last showed (`Game Play` the first time); Settings: Config (O) opens `Config`; Escape with nothing left to close opens `Game Play`. The game's own options panel is never shown while AC++ is on.
+- **Opening:** the Settings gem on the target window opens the page the section last showed (`Game Play` the first time); Settings: Config (O) opens `Config`; Escape with nothing left to close opens `Game Play`, and its `Keybinds` button the `Keybinds` page, so the keys can always be reached. The game's own options panel is never shown while AC++ is on.
 - **Sliders** follow the drag. `Interface Scale` applies when the handle is let go or an arrow key moves it; the opacity sliders apply during the drag and are saved on release.
 - **Writing:** changes on `Character`, `Chat`, `Config` and `Keybinds` are written to the settings store once, 1 s after the last change, and at once when a Settings window closes, at a logout and when the client quits. The interface options on `Game Play` are written when set (a slider on release).
 - **`Defaults`** on `Character`, `Chat`, `Config` and `Keybinds` asks `Set every option on this page to its default?` with `Defaults` and `Cancel`, then sets each option of that page that differs from its default. `Game Play` has none. `Chat`'s `Defaults` also sets `Chat Font` to Arial and `Chat Font Size` to the default layout's size.
@@ -60,7 +60,8 @@ On `Game Play`, in this order. Each acts at once and is kept per computer.
 - **Escape** ends the wait with no change. **Backspace** alone clears the cell.
 - **One chord, one command per context.** Contexts are: general, melee, missile, magic, Auxiliary Menu shortcuts and the alternate camera. If another command in the same context has the chord, a question asks "<key> is used by <command>. Use it for <command> instead?"; `Yes` moves the chord, `No` leaves both. A held key that is itself another command's key is asked about the same way.
 - **In effect at once:** each change is saved as the AC++ set and made the active keys.
-- **While the page is shown** (pinned or not), game keys do nothing and clicks in the world are ignored.
+- **While the page is shown,** game keys do nothing and clicks in the world are ignored.
+- **Quick-show always has a key.** `Quick-Show Pinned Windows (Hold)` shows the pinned windows, so it is never left without one. When it has no key in `Key 1` or `Key 2`, nor a kept third one (its last key cleared, a loaded set or an imported game keymap without one), `Key 1` becomes Left Control, taken back from another command of its context or from the keys marked to do nothing. A mark to do nothing on one of its own keys is removed, whichever group of keys it is in; marks on a key with a modifier, as Ctrl+1, stay. The player may move the command to another key. The game's own set is not touched.
 - **`Defaults`** puts back the AC++ default set below. **`Save As...`** writes the set to a named file (asking before it overwrites one); **`Load File...`** lists the files in a drop-down and loads one at once. A file that is not an AC++ key file (the game's own key files included) is refused, with a line in the chat log saying why.
 - When a whole set is applied (switching AC++ on, `Defaults`, `Load File...`), an Auxiliary Menu shortcut key that a Shortcut Menu slot also has is cleared from the shortcut.
 - The AC++ set never changes the game's own set. AC++ removes some of the game's commands from its set: the spell bar commands, the game's panel keys it replaces, World Panel, and the client's own Show / Hide Interface (its Alt+Z is blocked and does nothing).

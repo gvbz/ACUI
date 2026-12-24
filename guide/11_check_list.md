@@ -12,7 +12,7 @@
 
 - [ ] Every clickable piece has its hover and held look.
 - [ ] A control acts on release, and not after the pointer was dragged off it.
-- [ ] A control that cannot be used looks not available and stays in place.
+- [ ] A control that cannot be used looks not available and stays in place; a button that waits for an entry looks the same.
 - [ ] A scrollbar shows only when there is something to scroll.
 - [ ] Tooltips follow the one standard and never sit under the cursor.
 
@@ -24,7 +24,7 @@
 - [ ] It sizes only on the edges it should.
 - [ ] `Close` hides it and keeps its state; Escape closes it in the right order.
 - [ ] Its place and size come back after a restart.
-- [ ] Pinned, nothing moves, the ground included.
+- [ ] Pinned (the Shortcut Menu and the plugin bar), nothing moves, the ground included.
 
 ## Pop-ups
 

@@ -48,6 +48,6 @@
     {"kind":"piece","piece":"sym_shortcut_menu_xs_off","draw":"whole","set":80,"rect":[137,4,27,27],"box":[140,7,21,21]},
     {"kind":"piece","piece":"sym_world_xs_off","draw":"whole","set":80,"rect":[163,4,27,27],"box":[166,7,21,21]},
     {"kind":"piece","piece":"sym_settings_xs_off","draw":"whole","set":80,"rect":[189,4,27,27],"box":[192,7,21,21]},
-    {"kind":"text","text":"Peerless Sparking Atlan Sword","font":"Quattrocento-Bold","size":9.5999999999999996,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[76,38,126,11.800000000000001],"align":"left","sample":true,"clip":[76,38,126,11],"ellipsis":true}
+    {"ellipsis":true,"kind":"text","text":"Peerless Sparking Atlan Sword","font":"Quattrocento-Bold","size":9.5999999999999996,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[76,38,126,11.800000000000001],"align":"left","sample":true,"clip":[76,38,126,11]}
   ]
 }

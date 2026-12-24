@@ -1,6 +1,6 @@
 # Settings
 
-![The Settings section on its Game Play page: five menu buttons at the left, the interface options in a scroll box at the right](../images/settings_game_play.png)
+![The Settings section on its Game Play page: six menu buttons at the left, the interface options in a scroll box at the right](../images/settings_game_play.png)
 
 The `Settings` section of the [main menu window](main_menu_window.md) holds the client's options on five pages: `Game Play`, `Character`, `Chat`, `Config` and `Keybinds`. Every option takes effect at once; there is no `Apply` button.
 
@@ -10,7 +10,7 @@ The section fills the main menu window: 880 by 700 outside, the section tab row 
 
 ### Game Play
 
-The content area is split into two halves of 412, 16 apart. Left: `Leave World`, `Quit`, `Help`, `Plugin Manager`, `Reset Graphics`, menu buttons of 276 by 32, 42 apart, centered in the half. Right: one scroll box, 412 by 582, with the group `User Interface Options` (`Chat Font`, `Chat Font Size`, `Lua Plugin Text Scale`, `Interface Scale`, `Background Color`, `Main Window Opacity`, `Pack Window Opacity`, toggles such as `Snap Windows`, check boxes such as `Self Hosted Wiki Page` with the wiki's address under it, and `Enable Autopack`, `Enable Global Inventory`, `Enable Find Target`) and the group `Shortcut Menu Options`. Game Play has no `Defaults`.
+The content area is split into two halves of 412, 16 apart. Left: `Leave World`, `Quit`, `Help`, `Keybinds`, `Plugin Manager`, `Reset Graphics`, menu buttons of 276 by 32, 42 apart, centered in the half. Right: one scroll box, 412 by 582, with the group `User Interface Options` (`Chat Font`, `Chat Font Size`, `Lua Plugin Text Scale`, `Interface Scale`, `Background Color`, `Main Window Opacity`, `Pack Window Opacity`, toggles such as `Snap Windows`, check boxes such as `Self Hosted Wiki Page` with the wiki's address under it, and `Enable Autopack`, `Enable Global Inventory`, `Enable Find Target`) and the group `Shortcut Menu Options`. Game Play has no `Defaults`.
 
 ![The Character page: check boxes in groups over two columns](../images/settings_character.png)
 
@@ -28,7 +28,7 @@ Left: a table 516 wide that fills the content area's height. Its head (two rows 
 
 ### Config
 
-One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 412.14. Left: `Sound Options`, `Camera Options`, `Rendering Quality Options`, `Input Options`. Right: `Graphics Options`, `Screenshots`. `Defaults` at the bottom right.
+One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 412.14. Left: `Sound Options`, `Camera Options`, `Rendering Quality Options`, `Input Options`. Right: `Graphics Options`, `Screenshots`. `Defaults` at the bottom right. Among the check boxes of `Graphics Options`: `Terrain Shadows`, `Sky Visibility` and `Far Lights`, one under the other, all on by default.
 
 ![The Keybinds page: the group list, the key table, the key file row and Defaults](../images/settings_keybinds.png)
 
@@ -47,8 +47,8 @@ One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 
 | Family | Used for |
 |---|---|
 | `frame_thin`, `shadow_panel`, `tile_stone`, `tile_grain`, `tile_cloud` | The main menu window's frame and ground |
-| `tab_section`, `tab`, `tab_line`, `winbtn_pin`, `winbtn_pin_on`, `winbtn_close` | The section row, the page row, Pin and Close |
-| `button_menu` | Game Play's five buttons |
+| `tab_section`, `tab`, `tab_line`, `winbtn_close` | The section row, the page row and Close |
+| `button_menu` | Game Play's six buttons |
 | `button_red` | `Defaults`, `Load File...`, `Save As...`, and Config's `Browse...` and `Import` |
 | `button_red_low` | Keybinds' key cells |
 | `list_box` | Every scroll box, the table box and the Keybinds group list |
@@ -62,12 +62,12 @@ One scroll box, 840 by 538, two columns: 378.14 wide from 10, and the rest from 
 
 ## Behavior
 
-- The section's key opens `Game Play`; O opens `Config`. A Shift-click on a page tab opens the page in another main menu window.
+- The section's key opens `Game Play`; O opens `Config`; the `Keybinds` button on `Game Play` opens the `Keybinds` page. A Shift-click on a page tab opens the page in another main menu window.
 - A slider follows the drag; `Interface Scale` applies when the handle is let go or an arrow key moves it.
 - `Defaults` asks `Set every option on this page to its default?` with `Defaults` and `Cancel` ([Question windows](../07_windows.md#question-windows)), then resets only that page.
 - Of the Settings pages only `Config` makes the window taller, by its bottom edge; its scroll box grows and `Defaults` stays on the bottom line.
 - `Character` options are kept by the server per character, sent at the click. Every other page is saved per computer.
-- Keybinds: a click on a key cell shows `Press a Key` in the cell's held look and takes the next key; Escape cancels, Backspace clears. A key already in use asks whether to move it. A click on a row selects it. Game keys and clicks in the world do nothing while the page is shown. `Load File...` and `Save As...` ask in a question window with a drop-down or a field.
+- Keybinds: a click on a key cell shows `Press a Key` in the cell's held look and takes the next key; Escape cancels, Backspace clears. A key already in use asks whether to move it. A click on a row selects it (ground `#41321A`); rows have no hover look. Game keys and clicks in the world do nothing while the page is shown. `Load File...` and `Save As...` ask in a question window with a drop-down or a field.
 - Feature pages: [Settings and keys](../../guide/features/settings_and_keys.md).
 
 ## Layout data

@@ -1,6 +1,6 @@
 # House window
 
-![House window on the Buy tab, cut below its owner line: Clear List at the left, six requirement lines met, an empty row of slots](../images/house_buy.png)
+![House window on the Buy tab with nothing added: Clear Item, Clear List and Buy House not available, the owner line and three requirement lines, an empty row of slots](../images/house_buy.png)
 
 Buys a house or pays its maintenance at the covenant crystal outside it. The player gives the items the house needs, then pays.
 
@@ -26,7 +26,7 @@ Text lines:
 
 ### Maintenance
 
-![House window on the Maintenance tab, cut left of its owner line: the tabs, Clear Item and Clear List, the row of slots](../images/house_maintenance.png)
+![House window on the Maintenance tab: Clear Item not available, Clear List, the owner line and one requirement met, Pay Maintenance, one item in the row of slots](../images/house_maintenance.png)
 
 The same parts, with `Pay Maintenance` in place of `Buy House` and the upkeep's requirements.
 

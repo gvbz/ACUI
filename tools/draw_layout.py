@@ -315,10 +315,36 @@ class Fonts:
         return self.cache[key]
 
 
-def draw_text(canvas, fonts, e):
-    """A line of text in its box: placed by its alignment, centered on the box's height, cut with an ellipsis when marked and too long."""
+def text_size(fonts, e):
+    """The font size in pixels. A size taken from the line's height (size_from: the game's own chat font, drawn here with a stand-in) is
+    brought down until the stand-in's line is as high as the client's and its text no wider than the client's glyphs (ink)."""
     size = max(1, int(round(e['size'])))
-    font = fonts.get(e.get('font', 'Quattrocento-Regular'), size)
+    if e.get('size_from') != 'line height':
+        return size
+    name = e.get('font', 'Quattrocento-Regular')
+    width = e['ink'][2] if e.get('ink') else None
+    while size > 1:
+        font = fonts.get(name, size)
+        if sum(font.getmetrics()) <= e['size'] + 0.5 and (width is None or font.getlength(e['text']) <= width + 0.5):
+            break
+        size -= 1
+    return size
+
+
+def ink(size, at, text, font, fill):
+    """A picture with a text's glyphs in one color; the color's own alpha (a text that is not available) scales their cover."""
+    cover = Image.new('L', size, 0)
+    ImageDraw.Draw(cover).text(at, text, font=font, fill=255, anchor='ls')
+    r, g, b, a = color(fill)
+    out = Image.new('RGBA', size, (r, g, b, 0))
+    out.putalpha(cover.point(lambda v: v * a // 255))
+    return out
+
+
+def draw_text(canvas, fonts, e):
+    """A line of text in its box: placed by its alignment, centered on the box's height, cut with an ellipsis when marked and too long,
+    and cut to its clip (a list's cell). A wrapped text is one element per line."""
+    font = fonts.get(e.get('font', 'Quattrocento-Regular'), text_size(fonts, e))
     text = e['text']
     x0, y0, x1, y1 = canvas.box(e['rect'])
     width = x1 - x0
@@ -331,31 +357,22 @@ def draw_text(canvas, fonts, e):
     length = font.getlength(text)
     align = e.get('align', 'left')
     x = x0 if align == 'left' else (x1 - length if align == 'right' else x0 + (width - length) / 2.0)
+    # The shadow first, then the text, each over what is there.
+    runs = [(0, 0, e['color'])]
+    if e.get('shadow'):
+        dx, dy = e['shadow']['offset']
+        runs.insert(0, (dx, dy, e['shadow']['color']))
     if e.get('rotate'):
         # Drawn in its own box, then turned about the box's center.
-        box = Image.new('RGBA', (max(1, x1 - x0), max(1, y1 - y0)), (0, 0, 0, 0))
-        d = ImageDraw.Draw(box)
-        if e.get('shadow'):
-            dx, dy = e['shadow']['offset']
-            d.text((x - x0 + dx, baseline - y0 + dy), text, font=font, fill=color(e['shadow']['color']), anchor='ls')
-        d.text((x - x0, baseline - y0), text, font=font, fill=color(e['color']), anchor='ls')
+        size = (max(1, x1 - x0), max(1, y1 - y0))
+        box = Image.new('RGBA', size, (0, 0, 0, 0))
+        for dx, dy, fill in runs:
+            box.alpha_composite(ink(size, (x - x0 + dx, baseline - y0 + dy), text, font, fill))
         paste_turned(canvas, box, e['rect'], e['rotate'], e.get('clip'))
         return
-    layer = Image.new('RGBA', canvas.image.size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(layer)
-    shadow = e.get('shadow')
-    if shadow:
-        dx, dy = shadow['offset']
-        draw.text((x + dx, baseline + dy), text, font=font, fill=color(shadow['color']), anchor='ls')
-    draw.text((x, baseline), text, font=font, fill=color(e['color']), anchor='ls')
-    if e.get('clip'):
-        cx0, cy0, cx1, cy1 = canvas.box(e['clip'])
-        mask = Image.new('L', canvas.image.size, 0)
-        ImageDraw.Draw(mask).rectangle((cx0, cy0, cx1 - 1, cy1 - 1), fill=255)
-        cut = Image.new('RGBA', canvas.image.size, (0, 0, 0, 0))
-        cut.paste(layer, (0, 0), mask)
-        layer = cut
-    canvas.image.alpha_composite(layer)
+    whole = [-canvas.origin[0], -canvas.origin[1], canvas.image.size[0], canvas.image.size[1]]
+    for dx, dy, fill in runs:
+        canvas.paste(ink(canvas.image.size, (x + dx, baseline + dy), text, font, fill), whole, e.get('clip'))
 
 
 def draw_game_art(canvas, e, art=None):

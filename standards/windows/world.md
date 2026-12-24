@@ -54,7 +54,7 @@ Two boxes in the look of the `Information` page ([character.md](character.md)): 
 | `scroll_track`, `scroll_cap_up`, `scroll_cap_down`, `scroll_thumb`, `scroll_thumb_ridges` | Scrollbar, only when there is something to scroll |
 | `tooltip` | Gem names |
 
-The map, its border and its marks are drawn, not pieces. Rows follow [Lists and tables](../05_controls.md#lists-and-tables).
+The map, its border and its marks are drawn, not pieces. Rows follow [Lists and tables](../05_controls.md#lists-and-tables): under the pointer `#261E13`, selected `#41321A`, in the `Waypoints` list and the Atlas table.
 
 ## Behavior
 

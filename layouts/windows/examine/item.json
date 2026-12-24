@@ -13,7 +13,7 @@
     {"kind":"fill","color":"#00000073","rect":[4,44,360,1059]},
     {"kind":"drawn","what":"vertical gradient","rect":[4,44,360,1059],"colors":["#000000","#000000C7","#00000000","#00000000","#000000E0","#000000","#000000"],"stops":[[0,"#000000"],[58,"#000000C7"],[170,"#00000000"],[360.06,"#00000000"],[783.65999999999997,"#000000E0"],[1016.64,"#000000"],[1059,"#000000"]]},
     {"kind":"piece","piece":"titlebar","draw":"nine-slice","set":100,"rect":[4,4,360,40],"box":[4,4,360,40],"margins":[12,0,12,0]},
-    {"kind":"text","text":"Item Name","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[140,14,88,20],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Item Name","font":"Quattrocento-Bold","size":17,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1]},"rect":[140,14,88,20],"align":"left","sample":false},
     {"kind":"piece","piece":"titlebar","draw":"nine-slice","set":100,"rect":[4,941,360,40],"box":[4,941,360,40],"margins":[12,0,12,0],"clip":[4,979,360,2]},
     {"kind":"piece","piece":"winbtn_close","draw":"whole","set":100,"rect":[324,3,40,40],"box":[332,11,24,24]},
     {"kind":"piece","piece":"scroll_chain_track_tile","draw":"tile","set":100,"rect":[348,983,14,96],"box":[348,983,14,96]},

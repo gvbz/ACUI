@@ -50,6 +50,6 @@
     {"kind":"piece","piece":"sym_settings_xs_off","draw":"whole","set":80,"rect":[189,4,27,27],"box":[192,7,21,21]},
     {"kind":"piece","piece":"toolbar_meter_mana_empty","draw":"whole","set":80,"rect":[76,44,126,9],"box":[76,44,126,9]},
     {"kind":"piece","piece":"toolbar_meter_mana_full","draw":"whole","set":80,"rect":[76,44,126,9],"box":[76,44,126,9],"clip":[76,44,93,9]},
-    {"kind":"text","text":"Orb of the Ironsea","font":"Quattrocento-Bold","size":9.5999999999999996,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[76,33,126,11.800000000000001],"align":"center","sample":true,"ellipsis":true}
+    {"ellipsis":true,"kind":"text","text":"Orb of the Ironsea","font":"Quattrocento-Bold","size":9.5999999999999996,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[76,33,126,11.800000000000001],"align":"center","sample":true}
   ]
 }

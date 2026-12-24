@@ -21,7 +21,7 @@
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"frame","rect":[4,12,177,34],"box":[4,12,177,34],"margins":[16,16,16,6]},
     {"kind":"text","text":"Appraise Items Automatically","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[48,63,201,17],"align":"left","sample":false},
     {"kind":"text","text":"Search Containers While Open","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[48,97,210,17],"align":"left","sample":false},
-    {"kind":"text","text":"Import VGI Database...","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,1]},"rect":[20,140,210,18],"align":"center","sample":false},
+    {"kind":"text","text":"Import VGI Database...","font":"Quattrocento-Regular","size":15,"color":"#F9F9F373","shadow":{"color":"#00000073","offset":[0,1]},"rect":[20,140,210,18],"align":"center","sample":false},
     {"kind":"text","text":"Global Inventory","font":"Quattrocento-Bold","size":18,"color":"#A8A49A","shadow":{"color":"#000000","offset":[0,1]},"rect":[4,20,177,21],"align":"center","sample":false},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"face_mask","rect":[181,12,120,34],"box":[181,12,120,34],"margins":[16,16,16,6],"tint":"#FFFFFF59"},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"frame","rect":[181,12,120,34],"box":[181,12,120,34],"margins":[16,16,16,6]},

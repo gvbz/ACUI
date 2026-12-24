@@ -4,7 +4,7 @@
 
 - A framed window has the title bar, 40 high, with the title in gold, bold 17.
 - `Close` (×) is on every framed window, 8 from the frame, the same place on all. It hides the window and keeps its state.
-- `Pin` is only on the windows whose look changes when pinned: the main menu window, the Shortcut Menu and the plugin bar. On the main menu window it sits before `Close`.
+- `Pin` is only on the windows whose look changes when pinned: the Shortcut Menu and the plugin bar. The main menu window has `Close` only.
 - There is no minimize on framed windows.
 - Narrow list windows (examine, effects) are one width: 368 outside.
 
@@ -19,10 +19,10 @@
 
 ## Pinning
 
+- Only the Shortcut Menu and the plugin bar can be pinned. A window that holds pages must not be: its tabs would be hidden, and with them the way to the settings.
 - Pinned, a window's head and window buttons are hidden and its content stays exactly where it was. It cannot be moved or sized.
-- Quick-show shows the head again around the unmoved body.
+- Quick-show shows the head again around the unmoved body. Its key command, `Quick-Show Pinned Windows (Hold)`, always has a key ([Settings and keys](../guide/features/settings_and_keys.md#keybinds)): without one, a pinned window could not be unpinned.
 - A pinned window sits flush against a screen edge or a snapped window, with no gap.
-- **Main menu window, pinned:** one thin line in place of the frame and tab rows.
 - **Shortcut Menu, pinned:** slots only, with no border and no ground. The page arrows and page number stay in place. `Shortcut Menu Opacity` has no effect.
 - Every slot of a pinned menu blocks the world behind it, and so does the gap between slots. The unseen band around them lets presses through to the world.
 
@@ -36,7 +36,7 @@
 
 - A press brings a window to the front. Each window is drawn whole above the one under it.
 - Escape first ends a pending use and closes a small pop-up: an open menu or list, a slot area's selection, a text being written. Then it closes the window opened last, then the one before.
-- Escape never closes the main pack's window.
+- Escape always closes a main menu window when its turn comes. It never closes a pinned window or the main pack's window.
 - With nothing left to close, Escape clears the selected object, then opens the `Game Play` page of Settings.
 
 ## Question windows

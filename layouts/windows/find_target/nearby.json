@@ -24,7 +24,7 @@
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"face_mask","rect":[93,12,103,34],"box":[93,12,103,34],"margins":[16,16,16,6],"tint":"#FFFFFF59"},
     {"kind":"piece","piece":"tab_section_ready","draw":"nine-slice","set":100,"part":"frame","rect":[93,12,103,34],"box":[93,12,103,34],"margins":[16,16,16,6]},
     {"kind":"text","text":"Filter by Name","font":"Quattrocento-Regular","size":15,"color":"#F9F9F359","rect":[31.359999999999999,66,100,17],"align":"left","sample":false},
-    {"kind":"text","text":"Sort by Relevance","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[30,108,123,17],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Sort by Relevance","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[30,108,123,17],"align":"left","sample":false},
     {"kind":"text","text":"Expand All","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[280,107,73,17],"align":"left","sample":false},
     {"kind":"text","text":"Players","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[48,144,48,17],"align":"left","sample":false},
     {"kind":"text","text":"Monsters","font":"Quattrocento-Regular","size":15,"color":"#F9F9F3","rect":[178,144,65,17],"align":"left","sample":false},

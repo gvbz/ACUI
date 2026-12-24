@@ -18,7 +18,7 @@ Tops are from the inside's top, lefts from its left. `Filter by Name` (420 by 32
 
 `Filter by Name` at 54, the list from 96 to the bottom: every object in range whose name matches a watched name that is on, nearest first, with its distance.
 
-![The Watch List tab: the Name field with Exact Name, one watched name, and the three buttons](../images/find_target_watch_list.png)
+![The Watch List tab: the Name field with Exact Name, the watched names, and the three buttons, Add Name and Add Selected Target not available](../images/find_target_watch_list.png)
 
 ### Watch List
 

@@ -48,5 +48,5 @@ Run every size through the rule of section 4 and pick the set. Check the window 
 
 - **Thin-border window** (chat, pack window, target window): no frame and no title bar. Draw the 1 px line in `thin_line` with a 1 px dark edge outside it, and round the outer corners at 2 px. `tokens.json` gives the mix for the corner pixels under `frame.thin_border.corner_mix`.
 - **Tabs in the title line:** `tab_section_ready`, `tab_section_hover`, `tab_section_held` and `tab_section_selected` in place of the title, placed as on the main menu window.
-- **Pinned:** hide the head and buttons and leave the content where it was. Do not move the ground.
+- **Pinned** (the Shortcut Menu and the plugin bar only): hide the head and buttons and leave the content where it was. Do not move the ground.
 - **Sizable:** only on the edges the window's page in the standards allows. Slot windows size by whole slots.

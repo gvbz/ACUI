@@ -17,7 +17,7 @@
     {"kind":"piece","piece":"dot_yellow","draw":"whole","set":80,"rect":[12,109,18,18],"box":[17,114,8,8]},
     {"kind":"piece","piece":"dot_red","draw":"whole","set":80,"rect":[12,131,18,18],"box":[17,136,8,8]},
     {"kind":"piece","piece":"hairline","draw":"nine-slice","set":80,"rect":[3,201,264,2],"box":[3,201,264,2],"margins":[3,0,3,0]},
-    {"kind":"text","text":"Link Status","font":"Quattrocento-Bold","size":13.6,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[100,11,71,16.800000000000001],"align":"left","sample":false,"ellipsis":true},
+    {"ellipsis":true,"kind":"text","text":"Link Status","font":"Quattrocento-Bold","size":13.6,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[100,11,71,16.800000000000001],"align":"left","sample":false},
     {"kind":"text","text":"The link indicator shows the connection to","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","rect":[14,47,227,13],"align":"left","sample":true},
     {"kind":"text","text":"the game server.","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","rect":[14,64,88,13],"align":"left","sample":true},
     {"kind":"text","text":"Good","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","rect":[32,91,30,13],"align":"left","sample":false},

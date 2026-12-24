@@ -69,15 +69,15 @@ A picture from [`assets/`](../assets).
 |---|---|
 | `text` | The text as drawn. |
 | `font` | `Quattrocento-Regular` or `Quattrocento-Bold` ([`fonts/`](../fonts)), or `chat`: the chat's own font, the game's, set by the `Chat Font` and `Chat Font Size` options. |
-| `size` | The font size in pixels. |
-| `size_from` | `line height` when present: the size is the line's height, for the chat font and text whose font the client does not name. |
-| `color` | The text's color. `colors`, when present: every color in the line (a chat line can show the sender in another color). |
+| `size` | The font size in pixels, not the line's height: `rect` gives that. |
+| `size_from` | `line height` when present: the size is the line's height, for the chat font. |
+| `color` | The text's color as drawn. On a control that is not available its alpha is lower: `#F9F9F373` is `#F9F9F3` at 45%, on a button's label and its `shadow`. `colors`, when present: every color in the line (a chat line can show the sender in another color). |
 | `shadow` | When present: the same text drawn first in `color`, moved by `offset` (x, y). |
 | `outline` | Chat font only, when present: the color of the glyphs' outline drawn under them. |
-| `rect` | The line's box. With `align` `left`, the text starts at the box's left; `center`, it is centered in the box; `right`, it ends at the box's right. Its glyphs are centered on the box's height. |
+| `rect` | The line's box. A text wrapped over several lines is one element per line. With `align` `left`, the text starts at the box's left; `center`, it is centered in the box; `right`, it ends at the box's right. Its glyphs are centered on the box's height. |
 | `ink` | Chat font only: the box the glyphs cover. |
 | `ellipsis` | When present: a text too long for its box is cut and ends with an ellipsis. |
-| `clip` | When present: only this part is drawn. |
+| `clip` | When present: only this part is drawn, as in a table's cell narrower than its text. |
 | `rotate` | When present: as for pieces; `rect` is the box before the turn. |
 | `sample` | `false`: a fixed label of the interface, drawn as written. `true`: data the client fills in (a name, a number, a line of chat, a key); the file shows test data there. |
 
@@ -157,7 +157,7 @@ Each window:
 | [Scrolling Combat Text and health bars](../standards/windows/combat_text.md) | [`health_bars`](windows/combat_text/health_bars.json), [`numbers`](windows/combat_text/numbers.json) |
 | [Compass](../standards/windows/compass.md) | [`holtburg`](windows/compass/holtburg.json) |
 | [Chat windows](../standards/windows/chat.md) | [`main`](windows/chat/main.json), [`main_filled`](windows/chat/main_filled.json), [`window_1`](windows/chat/window_1.json), [`window_1_filled`](windows/chat/window_1_filled.json), [`window_2`](windows/chat/window_2.json), [`window_2_filled`](windows/chat/window_2_filled.json), [`window_3`](windows/chat/window_3.json), [`window_3_filled`](windows/chat/window_3_filled.json), [`window_4`](windows/chat/window_4.json), [`window_4_filled`](windows/chat/window_4_filled.json) |
-| [Main menu window](../standards/windows/main_menu_window.md) | [`pinned`](windows/main_menu_window/pinned.json), [`unpinned`](windows/main_menu_window/unpinned.json) |
+| [Main menu window](../standards/windows/main_menu_window.md) | [`unpinned`](windows/main_menu_window/unpinned.json) |
 | [Backpack](../standards/windows/backpack.md) | [`page`](windows/backpack/page.json) |
 | [Community](../standards/windows/community.md) | [`allegiance`](windows/community/allegiance.json), [`allegiance_filled`](windows/community/allegiance_filled.json), [`fellowship`](windows/community/fellowship.json), [`fellowship_filled`](windows/community/fellowship_filled.json), [`friends`](windows/community/friends.json), [`friends_filled`](windows/community/friends_filled.json), [`squelch`](windows/community/squelch.json), [`squelch_filled`](windows/community/squelch_filled.json) |
 | [Spells](../standards/windows/spells.md) | [`components`](windows/spells/components.json), [`components_filled`](windows/spells/components_filled.json), [`spellbook`](windows/spells/spellbook.json), [`spellbook_filled`](windows/spells/spellbook_filled.json) |

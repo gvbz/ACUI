@@ -35,7 +35,7 @@
     {"kind":"piece","piece":"slot_empty_ready","draw":"whole","set":80,"rect":[584,30,54,54],"box":[595,41,32,32],"clip":[17,41,610,32]},
     {"kind":"text","text":"Warning:","font":"Quattrocento-Bold","size":11.199999999999999,"color":"#F76657","rect":[14,15,48,12],"align":"left","sample":false},
     {"kind":"text","text":" items in this panel will be destroyed.","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","rect":[14,15,244,13],"align":"right","sample":false},
-    {"kind":"text","text":"Salvage","font":"Quattrocento-Regular","size":12,"color":"#F9F9F3","shadow":{"color":"#000000","offset":[0,0.80000000000000004]},"rect":[635,52,77,13.800000000000001],"align":"center","sample":false},
+    {"kind":"text","text":"Salvage","font":"Quattrocento-Regular","size":12,"color":"#F9F9F373","shadow":{"color":"#00000073","offset":[0,0.80000000000000004]},"rect":[635,52,77,13.800000000000001],"align":"center","sample":false},
     {"kind":"piece","piece":"frame_thin","draw":"nine-slice","set":80,"rect":[-6,-6,738,103],"box":[0,0,726,91],"margins":[35,35,35,35]}
   ]
 }
