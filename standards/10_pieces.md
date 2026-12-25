@@ -18,13 +18,13 @@ In `assets/<set>/`. Signs are in [Signs](#signs).
 | `tile_grain` | - | tile | 160 x 160 | 160 x 160 | - | Grain over the stone ground |
 | `tile_cloud` | - | tile | 600 x 600 | 600 x 600 | - | Clouding over a framed window's body |
 | `button_red` | ready, pressed, hover, disabled | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | The usual button |
-| `button_red_low` | ready, pressed, hover | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Button with a 2 px frame; the Keybinds page's key cells |
+| `button_red_low` | ready, pressed, hover, disabled | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Button with a 2 px frame; the Keybinds page's key cells |
 | `button_grey` | ready, pressed, disabled, hover | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Grey button; no window uses it at present |
 | `button_menu` | ready, pressed, hover | nine-slice | 224 x 56; hover 228 x 60 | 200 x 32 | 8, 6, 8, 6 | The `Game Play` page's menu buttons |
 | `winbtn` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | Plain window button: the Shortcut Menu's `Smaller` and `Larger`, the chat windows' jump button |
 | `winbtn_close` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Close` |
 | `winbtn_minimize` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Minimize` on the main chat window and the plugin bar |
-| `button_grey_low` | ready, pressed, hover | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Grey button with a 2 px frame; no window uses it at present |
+| `button_grey_low` | ready, pressed, hover, disabled | nine-slice | 144 x 56; hover 148 x 60 | 120 x 32 | 8, 6, 8, 6 | Grey button with a 2 px frame; no window uses it at present |
 | `winbtn_expand` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | Expand button of the main chat window |
 | `winbtn_pin` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Pin`, off |
 | `winbtn_pin_on` | ready, hover, held | whole | 40 x 40; hover, held 52 x 52 | 24 x 24 | - | `Pin`, on |

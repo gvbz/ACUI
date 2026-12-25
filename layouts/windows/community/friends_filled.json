@@ -26,7 +26,7 @@
     {"kind":"piece","piece":"heading_marker","draw":"whole","set":100,"rect":[554,176,19,32],"box":[560,182,7,20]},
     {"kind":"piece","piece":"heading_line","draw":"whole","set":100,"rect":[699,191,161,2],"box":[699,191,161,2]},
     {"kind":"piece","piece":"input","draw":"nine-slice","set":100,"rect":[568,237,180,40],"box":[572,241,172,32],"margins":[12,12,12,12]},
-    {"kind":"piece","piece":"button_red_low_pressed","draw":"nine-slice","set":100,"rect":[740,229,120,56],"box":[752,241,96,32],"margins":[20,18,20,18]},
+    {"kind":"piece","piece":"button_red_low_disabled","draw":"nine-slice","set":100,"rect":[740,229,120,56],"box":[752,241,96,32],"margins":[20,18,20,18]},
     {"kind":"piece","piece":"check_off","draw":"whole","set":100,"rect":[560,281,44,44],"box":[572,293,20,20]},
     {"kind":"fill","color":"#070708","rect":[20,127,502,638],"clip":[20,98,502,582]},
     {"kind":"fill","color":"#41321A","rect":[20,185,502,29]},

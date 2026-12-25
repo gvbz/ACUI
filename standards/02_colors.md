@@ -64,5 +64,5 @@ The player picks one `Background Color`. It sits under the stone and grain textu
 ## Rules
 
 - A red button stays red wherever it is used, as long as it can be pressed.
-- A piece that is not available is drawn dimmed and stays in place. Gem signs and page arrows are drawn at half strength; a check box, radio button or toggle uses its own not-available picture, and so do `button_red`, `button_grey` and `targetbar_split`: grey, not a darker red. The button families without one show their pressed picture ([Buttons](05_controls.md#buttons)).
+- A piece that is not available is drawn dimmed and stays in place. Gem signs and page arrows are drawn at half strength; a check box, radio button or toggle uses its own not-available picture, and so do `button_red`, `button_grey`, `button_red_low`, `button_grey_low` and `targetbar_split`: grey, not a darker red. `button_menu` has none and shows its pressed picture ([Buttons](05_controls.md#buttons)).
 - Game icons keep the game's own colors.

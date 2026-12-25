@@ -12,13 +12,13 @@
 | Family | Use | States |
 |---|---|---|
 | `button_red` | The usual button, 32 high, at least 96 wide, 16 padding at the sides | ready, hover, pressed, disabled |
-| `button_red_low` | The same with a 2 px frame in place of 3; the Keybinds page's key cells draw it 24 high | ready, hover, pressed |
-| `button_grey`, `button_grey_low` | A grey button; no window uses it at present | ready, hover, pressed (and disabled for `button_grey`) |
+| `button_red_low` | The same with a 2 px frame in place of 3; the Keybinds page's key cells draw it 24 high | ready, hover, pressed, disabled |
+| `button_grey`, `button_grey_low` | A grey button; no window uses it at present | ready, hover, pressed, disabled |
 | `button_menu` | The menu buttons of the `Game Play` page (`Leave World`, `Quit`, `Help`, `Keybinds`, `Plugin Manager`, `Reset Graphics`) | ready, hover, pressed |
 
 Buttons side by side are 12 apart. Text above a row of buttons is 16 from them.
 
-**Not available.** `button_red`, `button_grey` and the split box's `targetbar_split` have a grey picture of their own, `disabled`. `button_red_low`, `button_grey_low` and `button_menu` have none and show `pressed`. The label is drawn at 45%, its shadow too. A button that waits for an entry (`Create Fellowship` with no name typed, `Salvage` with nothing in the row) looks exactly the same, label included, and does nothing.
+**Not available.** `button_red`, `button_grey`, their low-profile ones and the split box's `targetbar_split` have a grey picture of their own, `disabled`. `button_menu` has none and shows `pressed`. The label is drawn at 45%, its shadow too. A button that waits for an entry (`Create Fellowship` with no name typed, `Salvage` with nothing in the row) looks exactly the same, label included, and does nothing.
 
 ### Compact rows
 

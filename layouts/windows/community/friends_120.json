@@ -24,7 +24,7 @@
     {"kind":"piece","piece":"heading_marker","draw":"whole","set":120,"rect":[665,212,23,38],"box":[672,219,9,24]},
     {"kind":"piece","piece":"heading_line","draw":"whole","set":120,"rect":[840,230,192,2],"box":[840,230,192,2]},
     {"kind":"piece","piece":"input","draw":"nine-slice","set":120,"rect":[682,285,216,48],"box":[687,290,206,38],"margins":[14,14,14,14]},
-    {"kind":"piece","piece":"button_red_low_pressed","draw":"nine-slice","set":120,"rect":[889,276,143,66],"box":[903,290,115,38],"margins":[24,22,24,22]},
+    {"kind":"piece","piece":"button_red_low_disabled","draw":"nine-slice","set":120,"rect":[889,276,143,66],"box":[903,290,115,38],"margins":[24,22,24,22]},
     {"kind":"piece","piece":"check_off","draw":"whole","set":120,"rect":[673,338,53,53],"box":[687,352,25,25]},
     {"kind":"text","text":"Friend Name","font":"Quattrocento-Regular","size":18,"color":"#F9F9F3","rect":[687,260,105,20],"align":"left","sample":false},
     {"kind":"text","text":"Add a Friend","font":"Quattrocento-Bold","size":21.600000000000001,"color":"#F6EAB3","shadow":{"color":"#000000","offset":[0,1.2]},"rect":[690,219,145,25.199999999999999],"align":"left","sample":false},

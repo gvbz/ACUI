@@ -12,7 +12,7 @@ Every clickable control has the same three looks and one rule:
 
 The control acts on release, and only if the pointer is still on it. Dragging off and letting go does nothing.
 
-A control that cannot be used shows `disabled` where the family has one. A button family without one (`button_red_low`, `button_grey_low`, `button_menu`) shows `pressed`; other controls draw their plain picture at half strength. It stays in place. A button's label is then drawn at 45%, and a button that waits for an entry looks the same as one that is not available.
+A control that cannot be used shows `disabled` where the family has one. `button_menu`, the button family without one, shows `pressed`; other controls draw their plain picture at half strength. It stays in place. A button's label is then drawn at 45%, and a button that waits for an entry looks the same as one that is not available.
 
 ## Controls that are on or off
 
@@ -24,8 +24,8 @@ A gem's sign is a second picture on top: `sym_<name>_off` while the gem is off, 
 
 | Family | Draw | States |
 |---|---|---|
-| `button_red`, `button_grey` | nine-slice | ready, hover, pressed, disabled |
-| `button_red_low`, `button_grey_low`, `button_menu` | nine-slice | ready, hover, pressed |
+| `button_red`, `button_grey`, `button_red_low`, `button_grey_low` | nine-slice | ready, hover, pressed, disabled |
+| `button_menu` | nine-slice | ready, hover, pressed |
 | `winbtn`, `winbtn_close`, `winbtn_pin`, `winbtn_pin_on`, `winbtn_minimize`, `winbtn_expand` | whole | ready, hover, held |
 | `winbtn_clear` | whole | ready, hover, held, disabled |
 | `gem`, `gem_sm`, `gem_xs` | whole | off, off_hover, held, on, on_hover, on_held, disabled |
